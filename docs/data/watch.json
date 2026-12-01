@@ -1,0 +1,957 @@
+{
+ "updated": "2026-12-01 20:45",
+ "quotes": {
+  "NVDA": {
+   "name": "輝達",
+   "price": 152.55,
+   "chg_pct": 0.36
+  },
+  "TSM": {
+   "name": "台積電ADR",
+   "price": 365.37,
+   "chg_pct": -0.31
+  },
+  "^SOX": {
+   "name": "費城半導體",
+   "price": 9438.71,
+   "chg_pct": 2.74
+  },
+  "NQ=F": {
+   "name": "那斯達克期貨",
+   "price": 27352.25,
+   "chg_pct": 0.67
+  },
+  "^GSPC": {
+   "name": "標普500",
+   "price": 7344.73,
+   "chg_pct": 0.65
+  },
+  "^DJI": {
+   "name": "道瓊",
+   "price": 50823.73,
+   "chg_pct": 0.1
+  }
+ },
+ "items": [
+  {
+   "title": "Why Nvidia stock is surging 4% ahead of Jensen Huang’s congressional grilling?",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQODJ5ZGZfTkZFTDlmazFnRmZwNkpTWmVIVk9zMlFzVm9VeVZfaERjaU02NXhrSS11a2pET1lHUmNHM0F1TnpUR0hQZ3EtRlBzajFXak00a1ZZNkVFOVgwaS1xZXdGWHRPZ3pXQ3NONTBic0NGVE1SWkVuSkg1dzJNb1F2TkpmUkF5a2J1czFHVVJhZU92czB1d3A0NC1HQUN0S0lNd2FwZnFLbUVlakpXMHJkZ3BnbGd6QXRPb1Vn?oc=5",
+   "source": "Invezz",
+   "time": "2026-12-01T12:43:18+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "傳美政府擬入股輝達、SpaceX助攻！盤前股價飆破4％",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iVTM5WTVfU3J3WEdDb3RSWHNpNnlCZEYzSUlZNjIwNWkwOHY1aWg0YVVydXBvYzRRTDVFVEtDRWd5cDM5SUN1UWlDSWdrTHU2TWlobzcyVGdTbGdxZ2k5SGJ3ZlRsYjhwbGZ0dld3?oc=5",
+   "source": "中時新聞網",
+   "time": "2026-12-01T12:41:03+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "輝達與 SpaceX 共同設計 Kyber Galaxy 軌道運算系統！規劃打造軌道資料中心",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYnVTbE40MVNZQlp6UjIzX0Z6YUVrVEVWbnBjUlFkRzkzQWxPVldxLXRvZzU0NkJGNnpFekZCRHZxcnhWNm9hN1hFbWxUcXY2b3ZxcGVHVEVlQXFQandoM1hnT0NGM1ZDVDdpazNsWWpzTmdleGNOVDZUZEtGdmtId0ZtX3dKMXkx?oc=5",
+   "source": "動區動趨",
+   "time": "2026-12-01T12:39:12+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Jensen Huang set to face national security questions for affair with alleged spy",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVUFFMzJZd0RTT1lrVzBnd284NHM2cVN1VmZiMGgtdTd2R19rcDJuZW1tQkpJT0E1akl3T1gzMmwtckdYTkdYbG9Lckx0dTBQdUVtRXpkUWJfVkE4dC14RFNQSGN2UW1GNWtsNEszLVBNdkxneEdQMjNVMmh5X3h1dHVGVFkwTW1YSG5zRW52eUlxcTRZQlQ3c3NaU0xvUnpjTi1mNk5aMy1hRWluQ0p1Q3pTRGY2bXpWbFRmcXA2RmdBOE9FeElPc2g4QTF1WXFIS3BadjAwa0NKQU5TaVBabV8tODhyN2hKNGxpajc1RlpwV3hNX0c1ZEJsN1ptZ1lCNVE?oc=5",
+   "source": "kcentv.com",
+   "time": "2026-12-01T12:38:17+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Nvidia expands open-model ambitions with Nemotron 4, targets next generation of AI agents",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONDh4WHJkSmtSaDRDalJmbTVWOFFNaXVKRC1zRm85aThwUzRvOW5PMG1iZFZuQkhNLTFYZWdsVHpSOUl2YzY3TFhCMENZSjQ5bElzTkZFNVQzbTNJWGkzRTFjZTdlU1lxaS1UZHgyWmJjd3NHTTBSTUZ3RG1JR2lTQm83WlpXSnI2VU56dXJIV1NmbFgtUUtXVzdwN0NVV0lFa2lkX3pvN05ZN04tRzBxd0ViUHBOWU9rYmRaY0tzZm5uZ1JzOVJMVmFRNzAyZ9IB0wFBVV95cUxNNUVNeFJ2YzhxWk5xTERpRTFoTzR2cE1iQlMzeWRqa2ZvZzRSVFVwUm5WbWJGcTIxUkdOb3lnOWtmRzZwSURlMmxHTUdOeVo4bHBWQkJ0OXhSVEpRdzg2WWkwRlVLQjBjTWJELS1PaDcyQnFBclJ5Y3VTOVRBcTFZQ2RqanpPUmtVcWR2X21sUy1CMXhpWXduNmtoTklmMHh1VWdzVzd6cHhJbVVhRUdoNS12UW5ZN3Vmc2ZKNzBHajNiWU8xUUoxSl9XSmhBUlpkb0Nj?oc=5",
+   "source": "Firstpost",
+   "time": "2026-12-01T12:38:05+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "快訊／台指期夜盤衝高！狂飆544點重返42K 輝達盤前大漲逾4%",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JMkRsajlmQ3d5U2pnSmkxbzhmNi1VN3o1TG9td2IwTE53NGl2czhUOTFVMlNKbnQzUVRzMWh4XzJkVEpnWjlBUmloT2RBbkE?oc=5",
+   "source": "TVBS新聞",
+   "time": "2026-12-01T12:36:00+00:00",
+   "topic": "黃仁勳",
+   "label": "利多",
+   "score": 3,
+   "hits": [
+    "大漲",
+    "漲逾"
+   ],
+   "key": false
+  },
+  {
+   "title": "Jensen Huang in the hot seat with lawmakers",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPdTEtMnhTZGRhVnBqR0V0dXRaM1pvUTFqaUhfdExFNnRqM2tVOEFqM0dpaDlyb0N2QnByZk1ucWpKWG54RmgyVThpNE5BcXFadnlMN1RtLUJzbXkzRGZKejQ1VS1iZE1UU0VoaE02elJmNkNfOTJKUU5iTVkxQ3paY0pIaFlFajlFZEpBS1d3aFhNY0Q3LVdWYUVmS2N0dC1PLUYzNkhHWkVxQ2pRY3A1Y3ozQklrRW14WHh2SXE1bklDRk1PeVhIOUg0QlQ3N3dwRjBEZ0ZETDVOc1lyLUlNbllJNHp4ZUNPTTFQSkYxV3U2bVRTQ2g1MzdLNlFTV2N1NEYtTXd0TjhwSEo0elMxV29Tc3VzWEtjVmc?oc=5",
+   "source": "Trending Now Infrastructure",
+   "time": "2026-12-01T12:35:15+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "傳川普認真考慮政府入股輝達　白宮關注黃仁勳國會約談",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RdnA3WU0teGN0UXM0UFVUR0F6ZzdEazNDcDl0NzVoV00wRTZSbExfYnU4ZE9vdnJKVkVjMTRpVUwySkRxUkV6OE02M3IxcGFQMjhBMDJuSzItZVZJZkYyZnExU1NsNjJaSkQ2eG1pY3o3UXlLYUdR0gFfQVVfeXFMTWxKcncweC1ITGpGRm5kWTU1SThTMlZpWHdZTDF1aUhIejZaRjRrclkzLW1GRmp1M3dBVnl5eHRGN205Y2hjSkkzMENHR0ZkNmtua1hFNUp6SC1zbUVYaXM?oc=5",
+   "source": "經濟日報",
+   "time": "2026-12-01T12:33:14+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "White House Nvidia Stake: Trump's Interest and Congressional Hearing",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HbXFzRnhOaWo2MFd6QmtzTElvSUl2RlVMbXR3UHYweWNZdXNGOVdXQ0ZlclY2VmNySjhtSlBRbm50aGNIQUx1VXEtNy14UEROcG5pTWdKUVl0Z1dTMmVGNy15Y2xPTVRDU0hTU2N4S1M?oc=5",
+   "source": "The Cryptonomist",
+   "time": "2026-12-01T12:32:56+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "GOP Rep Torches Trump Team Over Sex-Mad CEO ‘Embarrassment’",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUEthaTJZRG9VUGcxQTd6RTg0UmUyVzQyaWYtYTdxdDNrWDM4XzdxMWdReU5wOGczTTd3T2FhNThYV05QOGgyZm5yOEZMWmx3cnJZSGNFTjd4dXpYWGdXU1JGM3ZDYWFXYmMtSzJPZGpydUJydmg3TVRQMHRnU0wxSHhnZktIM1RSdmc?oc=5",
+   "source": "The Daily Beast",
+   "time": "2026-12-01T12:31:52+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "黃仁勳缺席GTC大會轉赴國會作證！英偉達(NVDA.US)聚焦太空數據中心、AI安全與美國本土製造作者智通財經",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4aU1UbXlwUmotNW9zWmRjX3ZMYW1GcnUyTUpYLUpmLTZsc0tmSnVPUm82UjQ2SEt3LXN1bFg4MWhlV3BFZXZaYnZjSlFVdlpKMHMtdnFVYWlJcEFCdVN6aEtLU3YzdTBpeXUyZnFpVS0?oc=5",
+   "source": "Investing.com 香港 - 股市報價& 財經新聞",
+   "time": "2026-12-01T12:31:19+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "不打了！輝達拉攏昔日勁敵Cerebras 聯手搶AI大餅",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MV09lMHVFckFBN3RVM3hiUzlfUDE0eVFsTUlJRmFvX1hFeERmdlZrWmpkZW5uLWQtQjh2OVBNWDFVUmhkUDhCX1d0RE84V0ItclJZ?oc=5",
+   "source": "鏡報",
+   "time": "2026-12-01T12:31:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "美股盤前要點｜特朗普考慮讓美國政府入股英偉達？“大空頭”做空蘋果、可口可樂",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ3RGd211eWhGVmZiSTZINWRueFdWZm0zMFpmcUxnQmpKWXVkYTYwdVd4ZU0td3NLX0l6eHdjcWlDSDJ2RVUwRnBMTW9NUVM3YVFvVTZTWEl1YVlWQzBqd2tiNEZ4a0oxUjJ4dUZZRDRRRlhvLURPWnJpOGU2NC1DNWo2cE0yU2tCV0E?oc=5",
+   "source": "AAstocks",
+   "time": "2026-12-01T12:31:00+00:00",
+   "topic": "美股",
+   "label": "偏空",
+   "score": -1,
+   "hits": [
+    "空頭"
+   ],
+   "key": false
+  },
+  {
+   "title": "‘Garam Masala 2’ With Jensen Huang? Akshay Kumar’s Pitch Leaves Ajay Devgn Stumped | Watch",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeXdIbjhkNXJQSFI3bmV1eHVpbm81V0hNVmwzUEc4S1A1TUVqS2hhYXhoeEcxcWo3cThGZWpnWDVpakNBRWZqQkkxNmlMUks2MldFalc3SnlmZzMzODBkemtYM3NIU0lmczVZTkRFX0xGcl81SEdTRm5MdEpjX0x4WS1MYi15S3lWMEpEaEw0cThLV3dlSEE5T05VOEhjNlpOUUY0MXNJNDVqRFF5NlFEVHlvUE9wMjRyNlpJWGk4am1ZWGhPelR2TE81VdIB2AFBVV95cUxNbEhqY0hhOTZuYXNpUEhNRDhUSDFSNXY4YzZRRzdWMHJXVXR1TkZTWHVhQmVWd2xEdnZqcUpabWJXSDk1akdHY19CQUVoU1JoQi1Va2pHU2dYQlo3cFNjTVVieFBkWEdMRDhCWlg3YmVzZzcyckFBdTBRa0pBQmdmelhoNnF6TFZ0TlEwNGY3ZllYd01iVmhPYS1BUWlGX0NNNnR3dGc2Q1h2RUFzdWp1TXFDbHQwNnRqV1RRV2FscDFXd3J6R2dmZ09SMDhySXo4aXF4TkFKSDM?oc=5",
+   "source": "Outlook India",
+   "time": "2026-12-01T12:30:48+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "全球股市12月開局走高 美元高檔回落市場靜待聯準會決策",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jZDVPUTRiNWY2RGgyZ1RBZjN4VmQyUFo2YzFzdWhCVFlHeUMzUXRNSW4yUWZnZE5SLTVheVJ0a1ZqSlJSRXhsSm5LekNOZjFIV0p2NTN0bHZ6WVBWWjBQU3diNVdMQQ?oc=5",
+   "source": "民視財經網",
+   "time": "2026-12-01T12:30:46+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "防走私 Nvidia加強AI晶片出口管控 靠這一招追蹤海外GPU流向",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43RTZkdmh4ZkpvZGNsR2NMSFpYTXBmVEhKcXNTOWkxVDgzNFk1VDhhX3VFUTlDR3VoSHp2dVlLdEtmblFMRENST1BSRVN5Y2Q4WnJqVE5aejVUeFJSdFVSTUhR0gFnQVVfeXFMTjAyV2w4dFRpcUJVV3I2R2RDVVBCYXhremlvLTF4RkZLZ1J1dXcyZ240UlF3SnE4dGJOYTJyRmJTR0hLbTQtLU9JOFRpZGp2VmVzSkUzUjlZcVhRaXZiLWlrWkdEX3NMQQ?oc=5",
+   "source": "世界新聞網",
+   "time": "2026-12-01T12:30:17+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "AI股愈漲愈危險？黃仁勳回鍋帶動反彈 債市押注Fed明年3月前升息3次",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ocEF1TFotSkwwZmNZb2ZTZnpraWlIaW9TZi1EWnU3N2NrVUFTMEZKWVhaMEFxZHdJV3A2Zjh0RjJYYmI5THFvZ3BDQi1uS1E?oc=5",
+   "source": "鉅亨網",
+   "time": "2026-12-01T12:30:05+00:00",
+   "topic": "黃仁勳",
+   "label": "偏空",
+   "score": -1,
+   "hits": [
+    "反彈",
+    "升息"
+   ],
+   "key": false
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang is set to testify behind closed doors. But the House Intel Committee has been removed from the hearing",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMDR5eHRmdWl5Qk5telhOaGEzNE1KcmZRZ256RVVGREdteGh1Vlh6ODhsYkEtdWJvaWd5ZWIwRG83OVByWG1WTktjQXI4bjFOSkJUMjJOcjF2ZTIzQ0JDdk0yV3N4VWdBQzBNaWMyZWE3Q0RKYU5lWVVybVViZDl3Wk0tLUJ2Q2lfUHdSempYV1ZRT2VncVFyNENYZFZHMVdHWXU2ZmtNSGFUdmFlSENWWFRja3BlSmJkVDBLNU5felV0UmJ5cXIxc3M4U2hVWl9NOXdQMVFvTGFqTjJlSnRwRk5pZ1J2N2J5c3RRbVVXSFBpNUk?oc=5",
+   "source": "Attack of the Fanboy",
+   "time": "2026-12-01T12:30:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "黃仁勳至少3度求見不成 盧比歐如何保持距離同時效忠川普",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBId0NXVTk1Y2VMRG9ubDgtUERqYmVodG5KYjUtZ0UxRExvRWdfVWlhbkhQcUFjc0I2czE5LUVWNXNRS0xNcTlOLUdqVWNLYjNiWHhvMGlETWllMHdybzJNLU5kQVc0NHlkWFBaeXZB?oc=5",
+   "source": "中時新聞網",
+   "time": "2026-12-01T12:26:57+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "輝達Groq 3 LPX晶片發威，量子位元需求大減逾20%",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BZmd1TWtHQm1qdzM4azFQSWN3QlZfeVdkTGRzUHFvQUF3RGQzM2lMWnpPbXJjQktCNFJ2RWFTNDlVZU9VTm9kVTZfTGdhX0FxLTBLSDZPMWo4bjBfVGFZV25tVDRYdGFhd0VoQXpPSUFwZmp5ODZEMkJR?oc=5",
+   "source": "BigGo 財經",
+   "time": "2026-12-01T12:25:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "馬克龍：正等待美國澄清黃仁勛是否構成安全風險美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNE5kODFqbThiSUNxV0d5cWJRYUlBMEl6OHFaOEJrUzEyTzJmeS1fcVp1ME9MMzJZZzd5cG1PVS1LY25rSDFlaERrNk9OemtpZlZwNTJ0MlhaSDdtTks4cEowejNTWjh6RUNaNjFrc083VG56dmFnX0l2VE9Ja2FhZldHZENJUDNOUUE?oc=5",
+   "source": "AAstocks",
+   "time": "2026-12-01T12:25:00+00:00",
+   "topic": "美股",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Video Jensen Huang to testify on Capitol Hill",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXUnpuNG93emNHRlNlSUZyeTE3aTQzS0FwUHluMFBtVGNRV1NwVnZlUWd3UFhVRnh4bmFGWUQzZlFEcnhnTnY0SjN1VHg?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-01T12:24:48+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "輝達攜台積電鴻海擴大美國AI製造 估支撐逾30萬製造業職缺",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VRElrS0NYamFVbU52VmhSYV8xU0lCZFFwNG5pVjZjYVVYYUNXZ3R4TndFRGRXc1k0Z0F0dzVabTZrVzNnNWthMHJtRExER0psZ2hNanRSV3BwaTBYNldWc25QdjUzQ1lqVjJzWGxOWnpVczVpTk5B?oc=5",
+   "source": "VOCO News",
+   "time": "2026-12-01T12:24:31+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "House Intel Committee Removed From Jensen Huang Hearing",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMXYtZ0lWdTFhYWhQdXRxZzJXcVpzZDFYUDRpNUVHMWIwdUxGUUVFbzZ3Rl9fNkpvbXpPOWFHZWNfcHJJbXk4WEZxVkRJNEdGcGdiQTdqSDNtTWxNTkZjdzdvV2pSaVVMQlVrS3VhX3lsb3pCeFFwYWxrX0RNaVVBaGpScVVYQlJNMk50NVZsVXlCQkRlLTBPc3ZqSVhLYXFzQ3c?oc=5",
+   "source": "TODAY.com",
+   "time": "2026-12-01T12:23:39+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "科技巨頭競逐算力新戰場！輝達聯手馬斯克送資料中心上太空- 國際",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QbnRSSk5tbjdPMGZRaG1YbVdvY01mVUdOb0pSZ2pWVWh6OUt2VXllQ1VxbjIwaGR5dlRKZG9NNENMQUpHMHFhdU53WjBSeE5yQ0RMMFhQMnFEX09tZHdaVngzVVZueElid3c?oc=5",
+   "source": "旺得富理財網",
+   "time": "2026-12-01T12:22:42+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Investors await Huang's hearing with stock futures cautiously higher",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYzZmMEVPbnZkSzBvZVRYeTJiME5tbkFHNTBVeVFua1RFNnRuTnBXTWEwcTBqWS1wR2xCOEhYLVp3blhmS0Y0U0FGbDFid2ZVUFc2dlpadlZ5T1M1Zk1CMTBpZEdtXzZodmh3QlJhbDlfaTNFNG9iaEkwLU9OUTQtWUhQaGhoWk4wRW5SdTdVc1J0Szh6b0YtQ0VRdkRJT0NBVGNkcGl3Y9IBrAFBVV95cUxOTDNzX3YyZ1dYZ21VOUFuU1VNOGFWMlF5Ui1qSFVEdXNiRGR0QVoyYV82QlNpMzlQRjhfRUhDTkFpTkFoZUlTdC1vcjBkUS1xalpFNzNYM2dVX0JwT0lsQkNuVkM4MXgtc3pqRmlXMFhwYk1ILUZZR2k3azE0bUZha1hsMzFQZnhBSHJyZGI0WkgxTFZab3dSLTZEX1B4eGg0VkJjSlpxTWhnNW9v?oc=5",
+   "source": "CNBC",
+   "time": "2026-12-01T12:22:21+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "Jensen Huang to testify behind closed doors in Congressional hearing",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVEFCYV9CcWlCZlM5dm9XenR6eTByWDd4dWFFU2hUSjF3eXVjYnhFOWt1SnduYUkwazVFTEotSUxyQXUyR1pySlZ1bGVEazFseVZVcDVXTmZQZjlFcmQxb1FKQno2SGNUV25zbVhlQWM0d2psWGZnczBEMnFxc0dZVUU1dHZDTmQ0SkxQLWxGeU1DdVVSbVVqelJ2c3pTbzlPR2thQVloM2JWNkNfVXdrMXZJelluUllmdVQ2LUh3dmtVUzE3YU5OcXVnM3E5czV4MTJiTUdMRk84QQ?oc=5",
+   "source": "WFAA",
+   "time": "2026-12-01T12:22:07+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "盤前異動：輝達公司、美國超微公司AMD、Broadcom Inc上漲；Rubrik Inc暴跌20% 作者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OYU1MWU1WSFlacGo4OVE4LXdqWTh3YlhRRkVicmJlbFNOck1FYzd6RzJveV9lUTRvNmQ1cnlRUkZqekRBOVlMT0R1M2VrR3dyenBfZURySnZGaXNiWEpYbGlzdlprdWZzOTBmRG9rbGU?oc=5",
+   "source": "Investing.com 香港 - 股市報價& 財經新聞",
+   "time": "2026-12-01T12:22:03+00:00",
+   "topic": "黃仁勳",
+   "label": "偏空",
+   "score": -1,
+   "hits": [
+    "上漲",
+    "暴跌"
+   ],
+   "key": false
+  },
+  {
+   "title": "Nvidia’s New Compliance Chief Will Report to Jensen Huang",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOREVTTkNUZHQ3TEhPZVVfZmhDWTd1ZDdmcHR4MmFMT0psNk9FcGJ6TnpWOU02ZDJ4VkV5UzUyaWNWQkpBcnktX0FpN1NtOVZWRko1WUhiXzBGVmRIeElma1AwcVRIWlpEMDh3OVhudnJTbDNpQVNwTUxjQkV5bVRiN054R2N1TGNWLWM3Mjh4WVVEeWxjRTktNkZRZ3U0X0ZSUHc?oc=5",
+   "source": "24/7 Wall St.",
+   "time": "2026-12-01T12:22:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "輝達擴大美國製造　鴻海：模組化AI工廠明年初交付",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uVnFVNHdXX1kwcnhCZkRET0ZlbkI1VzYwT0ZpZWRidzhGWEpmRFR3a0VqN3c3UU9ycXlOWU1EMDc5akVHN2xqRVVRSzFGUDAwaWlHQTZRalI0UdIBX0FVX3lxTFA4TnltSU55VDF0TWRteFpiVUwtYVVxejhEeUdKMFRPNmRLcnBsYkFwZEV6UVpRT2JDMWhQWkZHSDJFY0lHT2dlclFRM25CV19VcnAtU184Z2thOWpTQkNr?oc=5",
+   "source": "經濟日報",
+   "time": "2026-12-01T12:21:39+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Jensen Huang To Face US Lawmakers At Capitol Hill After Chinese Spy Scandal",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdmcxdUx0bUQtZmEzbGRUVGJuanVWQ2VzM1hHYV8wa0E1akNQNUhMVnFxS0lJdG5UbkdpS0RYaHJBN01XZFFXbVU1WlJmWUpVUmIxLWdwTFFGaGd2bjJTSncxVUkxVGlybmhrZzBpME1VQkNPajFid1FiWXNzTkt5Tm5weE9kNWtnWVpBUHJEYnZqTGdFbkxWWTk3Z0NBSmVHV3FDOXZTZnBzUGE1aE1YWXp3ZmJ5WjDSAb8BQVVfeXFMUF91MGxfcXlrdVU4UzR3LXAwOGdGb091ODUtUUZEQjkxYVBHN1Y2REdVMy1hcWdXZUE0bjNGeGdYVEN0SEdWLVp5ZGNrM0JJUXkxWktMNFNIM1Jvb1JRRUFHTVBJaFBMUTNHVWNJckNYdUozYmJRYUtoVmtvVW5BZGxFNnVEOU5VMHpndVdyT2lsN0VHSmNhLVhlaVRSWFRqeDVlbkt4SlpmZkVZWjBpTGxsRmRveExFRVB0SFVvVUE?oc=5",
+   "source": "NDTV",
+   "time": "2026-12-01T12:20:51+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "國安疑慮後黃仁勳首場國會聽證 有哪些看點？",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fb3RpZ0hRZ25TcE5odFZ6VkwyMVJzR2FpYmRXazJFRWhNOUpSeXppSzIxb09ldFBleldZd1E0WkdKbXVkZlZ2R0dMOVZIQXdKWDNLcEVpTHB2VnNLUld0WHpXWVFYN0FKcURRVTNn?oc=5",
+   "source": "中時新聞網",
+   "time": "2026-12-01T12:20:04+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "Jeff Bezos' father asked 'What's the Internet' before pouring his life savings into Amazon, but Jensen Huang's parents went even further still, selling almost everything they owned just to send their son to America who then built a company worth twice of Saudi Ar",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2EtdE0xODYwNDY2TzNhS0ZFOXYzeHN0UFRrbGlodXRkV1BfaG55Ylhha1lkZ0FOYjdDZGxuVFIxMnM0dHlfQ0FRNzhUR0VSVklYRl9xODgtczJjQVRwVTZjSl81M1FLZFNxOXAwRkFXUnIxdHlLbzFNa1ZCUFFlT3Z1aUtKay1kNmN6blU5TEp6RWhYNHdtcnNONHV6OGVWdnFMSnZuZw?oc=5",
+   "source": "Luxurylaunches",
+   "time": "2026-12-01T12:19:29+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang faces congressional scrutiny over China allegations",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSXhjS1FST3dsQ21oVmZpWDdVckJlaHZJa0hlT1BIbXpWWmpSN2hoYzNOczRtSE1qZzJ3OWVzTDZ3ZVNKSC1IdExsR2lnUUh2NXNhb0JadzdwckJCM2x5TEdyX25CMzhPWXRZWl9rNWNpQ2MtcmY3SVZSVXlBZVRLSW4tNzZ6alFoaFM1eEJaRzI0dzRvOXpLWGJQRGprWnJ1clo3dzRkMXZwSXhPRTJkVE9vZDJvaVJBdmFRZ2tlOWYzZkxsTVdndDgwN1NocjRvSjVHS0ZyRlM2OHU2WVNEdHhkRXpMQWZweXc?oc=5",
+   "source": "cbs19.tv",
+   "time": "2026-12-01T12:18:18+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "淡水河谷預計2026財年資本支出54億美元美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDZfbFQxZW04NmlrVFJwOUMtWXlyaVpvNnBQRm5BckF4bVM1R3RvNTlXS21ldUJjazc4bjJ1X3c5eGhlMjVWVUJ4bThyVmFieEd5blYyQkhMTnpTTnVUc2MwT2xnMGVsWkpFX2dxZDZPai1NUVpDM3lwZ1hnYXNOcE1MeFpsandGM2c?oc=5",
+   "source": "AAstocks",
+   "time": "2026-12-01T12:18:00+00:00",
+   "topic": "美股",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Cement industry news and events from World Cement with the latest news updates",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcWZjRlBabGVWYlB2MV9zWjUzU0xSTXc4ZjZuaE4zOG5PUFhzVjVDY09PQ1V4c0E4cV9EeFpaVGJBSWNlWV9YUVg5blRZSTJCRG1ZX1pWVkhmbE5NTm9VemJCQ2dlNE1jaFhiSmhYV2JUY2ZFSE1INzJBLWlkVWlZbXM2NGhxa3lmcVE?oc=5",
+   "source": "World Cement",
+   "time": "2026-12-01T12:17:31+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Nvidia’s Jensen Huang to appear for questioning on Capitol Hill as probes begin",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tejZPOWwtRzNkVXE1a0tCZUtoYUM1aExZQlp6ckFROTNqckVpcUdHekdFVEhoYkY5LTFnZDQ4Sm9TVDhuME9KMWZWNnlJMk5rdlFCWWxMUXhPTXVkbWhOa092UXRlZHNMR01SY3M4Z1VfdW5QQUhZemtQbm9sQQ?oc=5",
+   "source": "Baltimore Sun",
+   "time": "2026-12-01T12:17:21+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "輝達公司股價今日為何大幅飆升？ 作者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zQjFJLTZRUUs1ak5oYkRyazZsenhmblJmRnowbE9RRi1kT1pmc1UwRFRDODZYT2NFbV95MlZIQW5HNnUxRXhHZWJ5bE9ESWZGbWlaSXlwVXlULXNaQ1RFbk9zOFBzM1JkZVpDWGJTS3RQaVg1RUxz?oc=5",
+   "source": "Investing.com 香港 - 股市報價& 財經新聞",
+   "time": "2026-12-01T12:17:14+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Jensen Huang begins busy week in Washington with closed-door testimony on Capitol Hill",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYzRJbjFtbUFaN0ZOSXVLRGZnbGxTS0t0bHJTck1hU1hvNElxWlFJWkh5clNuM09TRjgtcUNaa19EeHVXWDNRS000S3owRjNjcVlsWTdIWXVqZzQzeTg4cnVKaWNyVm5zdjliRGZlTkxvVFVuQ1A3MkplU0JfZ2cyRHROYmkta05hUXZTTS1wc2RwMHVCU05yUENZZkNhTUZKWWx0SDZ0ZVVUZzF1MmZ6dFNCNVhoZXFPaGZpWVNjbXJiUnJVSzRQUQ?oc=5",
+   "source": "CNBC",
+   "time": "2026-12-01T12:17:04+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Jensen Huang faces lawmakers over alleged affair with Chinese spy and AI chip sales",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSlBsekZkRzNFVmV3ZjRoVE80WkZjaUVIRmpLeW9SN3ZRcVRHbHVTbENrUXZXck5tbVczd0YtSHBVS1g0bXdHOVJkOFVsYzN1aVBIZmU1VmZWRVRhSUVUQV91dUEtVElLTlRNUVhaRVJaQWRFaEsyQ2tMdVFWLW1ya203NC1ISmFUbXNuQXE0XzhCRkx3MzFXYlBLeDZuQWY1LVhGWGZxT1JRNEN2UEtUTnh1eGxDQWs2X2F3anROb0RzTGJVcVdncWNtUU5XWkhRZHV3QUVQTFNLV053VExpcFFERmRWbl9xR19MbHBpYUJObThVOXZv?oc=5",
+   "source": "WKYC",
+   "time": "2026-12-01T12:15:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Jeffries Goes After Republicans, Vows Major Probe Into Jensen Huang & NVIDIA Controversy",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOanBHYTZkZUk1QWdEOTZMRExuNkxyU1FJQWU3RE9jRF9sdC05c0F6TTBZSWp0ZGk4NmtQemVNeDhKNVhLdzRVUGlmdXhrdTFoSUFWNDB3MnlBdWdJY2Z0ZGtIRXM5NGkwRUg3MnVjbnJrbkhfenpQbno2ZDdvMy1NT0RFRXRRci1XN2w2aW96ZkpDRnNJU3UwMy05YWJEQWhtX0NaeHpYMTI5aFQzYlVrb2I4R2ZndVVweHJwWHliem41ajB2ckZLb21zU0FOUy1NQkpVVEpzenJRMklweGJTRlZNbUV3dDY2SG9NR2t6Y2pfeGd3SWdzVlBn0gH_AUFVX3lxTFA4UmJRNHhkdFpuZS1zNG9BaDBUaTRtUUs3cWpPdUtBdlBieW91endTNHA5a1MtSUR2SVRvRWdIRDJ1NE5qODhyX0VtUFJmSXpWaWNDTUpOX1NGYVRqdm04QzIzdVlzS2xJUjJZUVRTbnVoaFYyQnRHREFDaGo5bmg3UHJPRnczWTA1dmRtRi1DazJUS25IMUx6eHcyaTg5Q3NuUVZYUlhMTG51YXpjQzl4emZ6VkhObmNYRjdva0xxS2ttNHV6T2VDMDRuN2loUzFGX1pLSXdLZVM3T005MXhZbms3MktCdEtFQ3ZwNWZYemxudVFHdXNEVTNGckF6UQ?oc=5",
+   "source": "The Times of India",
+   "time": "2026-12-01T12:15:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "Trump is weighing a U.S. government equity stake in Nvidia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VQ3ctQmVNSDVZYTdJOGN0YmxobUpmdkVCMW83Zl9uanFESnJiVXltQ3FYRU5jblJ0a1JZVElVQ3dmaVhLTjZXYjEwRWtWZ01yMFhhN0l3M255TnAwd1dvS09sR0FUVF9DRXNOZmhVNnJNUQ?oc=5",
+   "source": "Quartz",
+   "time": "2026-12-01T12:14:41+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "輝達攜台廠進軍美國擴大AI製造！台積電、鴻海全加入　估創30萬工作機會",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE15X3BoMWJLNzc3eExqY21mNDh0Uk1UbGF6YlF5Tm40ZXhBd2NSTFlxZ2JqOVZVVnJYbDl4eWx1eG9PSDkzc3ZVa9IBTEFVX3lxTE15ejNlSnZzNkUtX2EyUFlpT2JpSDhQbGM1SmJJMWt3aWY0dWpnZ1dvbFN3ZGQ4ZkhFX0VPQWhjRVhxY2x6anJnLUppS0U?oc=5",
+   "source": "三立新聞",
+   "time": "2026-12-01T12:14:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "美股異動丨亞馬遜盤前轉跌 擬發行130億美元可轉換優先票據",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53aXZuM1NfdnY1d2Q2UHc4Nnl3Y2RPM0h0YTN6dlBuNW1FS0d1eVdFQ2QwQVR4d0taR3ZaaUhNZVQ2V2R3NXlBdlN6S3VKU2tmT013SHJITmtHVm43LXIwN1Z4OV8yNmU4RHc?oc=5",
+   "source": "TradingView",
+   "time": "2026-12-01T12:13:27+00:00",
+   "topic": "美股",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "華爾街看美股上漲17%！盛寶「超狂預測」：科技巨頭恐拖大盤入熊市",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oNmJ2ZWptbTZCWk9yMUI5SFdWTHdqa2hLUVIxUkdLWGcyZ0xZdHdDM0xpN2ZDN0tXaVZDck10UVdCakE4QUdaMWltMA?oc=5",
+   "source": "鉅亨網",
+   "time": "2026-12-01T12:13:09+00:00",
+   "topic": "美股",
+   "label": "偏多",
+   "score": 1,
+   "hits": [
+    "上漲"
+   ],
+   "key": false
+  },
+  {
+   "title": "Nvidia Faces Congressional Scrutiny as Jensen Huang Prepares to Meet Lawmakers (NVDA)",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEU2N2lhQXByZlBNR0toQjVMOUlhMThFdV9wTHFvcjdGWXdSRkNtLXlzTHNpWkJjQWFaQ1F3WU9VMDV6YUZIa2FFLVFkOG9sbURZT3lBenROZklaZWwwV1RjemM3aS10UC1kVHlkdjNkZlVoYmxPSl9aRG9wTlEtb2N6UkJucF85SEl6Uk1hdGo2ZXJPNVcwMDR4Q1ZXaHhnY3p6a1V3bFdnRlhodGFCWC1qMWZLR3NkYmFfVFZPTQ?oc=5",
+   "source": "GuruFocus",
+   "time": "2026-12-01T12:11:24+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "輝達在黃仁勳聽證會前夕加強防杜晶片走私應用工具追蹤定位海外GPU 已涵蓋逾10萬顆｜鏡轉全球｜#鏡新聞",
+   "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxNOE9MeTBhdXJTQWdsUlBneHdxY3U3d3ZCTExDdHNoYnpVODNGdFo3LVQ4amdpQ2VqeGZSeEZzTm0wR0lucnZ3RXh4MndCWHFvYTZhM25YX2NBd05BWGZSZ0hCMUc0U1EtMHhSdi1RemZWal9tbFRMTThENXJ3bG9BM0xHaHZEZXNUS0ZmekdiRWtKMmNqdWVIb2N6dFJUTjBBcEhRX0NfZWRCX3NRYzd3TjVXSTZKRm8xT0RJakcxck92Q2VfYXNXZnNWcjVKWDM5c29FNVdGZmV6aU12dkk3WF9MdmFUbjRmSVp1c1ZzaDMyZTltX2k3VjBfcVVkVkpLbXExaUR5aFJuNUI3c2NyV2R5ZDZwcWtNLTdtMVFOdV9XM2JrRURhV1pFM0pWNmZhMnY5LWNFUVA5VUlFejU3R2txVy1rdVVrUkp4eDk1ek1UX19yLUVGNURjblRNeUZEbXV1ejRzaXN6WTZrNU1za3JrVHZnelQ3eXVaNkp2LVJkbUM5MHpQQ1VCeWZsNHB5Umh2YmEtWjJWVDNNZ24xSU02SEt6cm9mbDVvOGJuNHdlemZKRVNBbTZCdVRVQWNXTWY0X2xUbW43NFZoaVNqakNWcjNicXpjSHQ0OWN5UDhUYW4xN2JFbFRCNkllekEzN2Q3enl1VlhWMGUzc0RwaUd5Y0NVLWJjRGRTb0hJNGpwcG13aHFiNlE2aXUxRVRBUEJTOXRwVXRxeTJzTkxROXNsYUU1azJzQUpZTzdOTWVlcXRnU1JfWjcybXNoS3ZkcHNrRFpPSQ?oc=5",
+   "source": "Yahoo新聞",
+   "time": "2026-12-01T12:10:01+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "【即時新聞】輝達(NVDA)結盟SpaceX推AI太空運算平台，持股增至1.3億股帶動盤前股價上漲逾2%",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZjBPbElFd0NQdGl5MjZ3RUljU1dHZk9zcFRYZU9MYU9ZMUQzNmRVWHFDRGRCTGJ2allmRkY2TmdoamVXdGNvODQ4TGRvaUtWUUN1c003X256R1lCM1dOTk5QNHlDVk4xa1dfbldhR0U5cXZIY0ZoRDdrcnkwNmpfeE92TlRtMzdaeHFJMnJfWmo?oc=5",
+   "source": "CMoney投資網誌",
+   "time": "2026-12-01T12:10:00+00:00",
+   "topic": "黃仁勳",
+   "label": "利多",
+   "score": 2,
+   "hits": [
+    "上漲",
+    "漲逾"
+   ],
+   "key": false
+  },
+  {
+   "title": "GTC開發者大會前輝達發表太空資料中心專用超級電腦- 國際",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XLW5nSWNYLXVKTXc1SXJDSUloV18wZUQyVE9hTmxuRG03Y2xySEJSVEJ4Q0EydjB0NGNxR1BJOUx3N2o5MmR4OFRTaHJrSTlvelZmQ3NtQmx6NWVrWWM0?oc=5",
+   "source": "工商時報",
+   "time": "2026-12-01T12:10:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "歐元區11月通膨降至3.7% 5個月來首次放緩美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUG9NTUZaQlBFQjJjT1NmcElDWnF2Y2tnM1lkd2Ryd0lVWmo1WUFBRnVzc0pXN3poY1RDRGptX2lCR3VMY0ZLM0xickZkdGJBWHQyLXU4cWFkRDc2eDhHZ0V5U3JjRmFuN2tHMEotalhvV1JMZ2FZQ2RrM1MwSGRjcVJnZWNiTExm?oc=5",
+   "source": "AAstocks",
+   "time": "2026-12-01T12:10:00+00:00",
+   "topic": "美股",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Akshay Kumar to play NVIDIA CEO Jensen Huang in his biopic?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFFjT2VCUVlCWFh6Nm45dlJObms0QkYtNDhmeGRsQmZGZFB4SmRydjl4ZFZCMHZxeUNPNWgybHQxN2VHQm5LcnJ0Si1IM3NYSXVWTDU1VkttOV9McTJMaTgzSUFJalktcnFidmRSV0d4VGZCREg4a3FWQ2lqakNtRWRaRnA4ZkpVTHlqbUw5bS1HeHlC0gGaAUFVX3lxTE5lSUhIUFFNRXlHVFF3Z3FVT1NyNDRKTzhBclItRllaZXBIZ1J4cHNPNXdSYTlndEphODNtXzFZcE90b1VjT3JLUU53cmVfU1hySUFuMHlNcWFVRVlZMlR3VlU5SlVqNV9xOXprMEJtSGRqRmk4Q1h6UzRZWGpzOXhnSVhPcWhrN1RhZi1KUjFxWnAxa1hNdi1sbVE?oc=5",
+   "source": "The Siasat Daily",
+   "time": "2026-12-01T12:08:34+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "【即時新聞】標普500創2008年來最差11月！輝達(NVDA)市值縮水1.3兆美元，華爾街緊盯聯準會動向",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLVNhS05TeU1LVXpnN1BYYmdLUG9OQ1BMcHQzWkk4MVdaS3VfU1hGemF4RElLdGFMOE1EX1ZTcGJUN095WU9pR2Vuc2l3QmFiNVRnYjJPSFpfWFJqbW9qODhEYW51RjE1NHBiTjBOYVdpelRLcmFCWWltYTJXOG9jVkRYMTRabndnelRaazQzeG0?oc=5",
+   "source": "CMoney投資網誌",
+   "time": "2026-12-01T12:07:47+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Cross-party bickering precedes Nvidia CEO Jensen Huang’s interview on the Hill",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaldUdk0zbDZQRFdPZzVzUFpKVG11ZnBmWDZYZnF1ZGdEZVNlN3hnanhyc21WZnhvYVN4TV9oUG9tVHR0VTNsTTg5SDRwb0hlREdiRmtuWF8yVmI0OWZoZFR2VEhLNl91aV9fSUVjYjBDQmFVUGYwZ2VPRzloQ3c1eUR1Wm9xTnVwdDJDMjVULV8xQWRDdUdJdHhMYWJtQVlLeHE0b0dMMXh5bEh6NFdRU1pGTHJXMlVOMmx2UlZB?oc=5",
+   "source": "MyCentralOregon.com",
+   "time": "2026-12-01T12:07:41+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Macron says Nvidia's Jensen Huang poses no security risk in France, awaits clarification on US risks",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ER3R3cWxFUm1tSGhEMHBWMVBMY2czR1Y4eXg1YUx3c0kwNUlBbzlpSTZlbk54dURhd1dsRnZuel96MjVWbEpweFNjOGZWbHhpOUlVNktRb1FQQkZuNnZZMkd3ZjNzZ0w4VTByT2laYmR6Qk0yNS04?oc=5",
+   "source": "Crypto Briefing",
+   "time": "2026-12-01T12:07:20+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "美股前瞻 | 三大股指期貨齊漲 英偉達GTC大會密集發佈多項計劃 黃仁勛將赴國會接受閉門問詢",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOamU0dU5NWlJOdWRBWmk4UERNeTVpdXMyeElVYmN2OEJWUnpOZ3RwUmp5ZDNROXpuUlpfNkkzcDZWV1diMTFqWndFRkkzQU5MS1lEemhCd0wzdFYzZGd1S0N1TEdzZXoweVoxNVM1Smd3cElBeUFmNms1S1Yza2tQMW8zSEp1b2o3MTBUOA?oc=5",
+   "source": "AAstocks",
+   "time": "2026-12-01T12:07:00+00:00",
+   "topic": "美股",
+   "label": "偏多",
+   "score": 1,
+   "hits": [
+    "齊漲"
+   ],
+   "key": true
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang to Face Questions Over Chinese Spy Links and China Chip Sales",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmxydHhNaEhfaXpNTDVVRTk1MlhMYXozOFdpZTFoSHJzWDBiR1JiUk5FVlJTVWo1Xy1VaEdseFkwZlZ0cEpWVGZKWjgxYVVtWW5yT2Q2ZUFxeHBCMmNNenlSRHY0REJLdDdMU1hfVFBOU3pEVG80THRIbW1fYXF5eXFXeEtIYWZ0aVNZUjM0MzhWUnU3a3ZTcmg4aUhPdk9PZ0FMcHktcTNKWms?oc=5",
+   "source": "International Business Times, Singapore Edition",
+   "time": "2026-12-01T12:06:47+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Nvidia unveils Kyber Galaxy space AI computer ahead of GTC, plans SpaceX launch next year",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQllmNlFLNmJTa1hYandjbHlCZlctQ2J0Nk54SlZoRHUzNHBMREJCVy10dUl0T3dkMDgydUwyTHZtNFlWV2plN2xLZTBkQ0ZkaGt0UGJBaFVMeVUzdFZzNHRJb3BnWThGNHhqTDFYZXFuWmVfYWtWUGJzWk5BTW0wblJPNWlMVmphWU16M19TVGdOY3dBak04TXJ2dlpGVUVta1ZVdTlwdGRXcXdUQXhfY1FtaXdMbnZfMTN5RU8wamhrM1lPeVdEbG8xb3JpQdIB0wFBVV95cUxQRGpYdi1LWjJxV2ZkQTlFQnJ2NnhnWVM0ZWxDZHJYV0dkTzNrWndtd09ONzlNNEp1Ri10bzFaLTQtd0ZsSEtDQVBkdlVRN1lTV3dVZ1d2VWxOWG1jN2gzdkV3NkY4Q0NSWmtxU2FxM3dlMDhlVms2Y2NPU2M0NVNJbU9pWER0Vmd1OTZTdktNZU9aZklsWEpoYU1xclZSRk5pdnJpMS1PUDZkTWFKOFQ3OTBiYVJyc3dGemc0VW1fVkZ1U0lqNGI2QlFkWnRiYWxJLWpj?oc=5",
+   "source": "Firstpost",
+   "time": "2026-12-01T12:06:37+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "Tuesday (12/1) News Roundup: \"Jensen Huang faces questioning by House leaders over affair with alleged Chinese spy\"; \"The Art Of Misreading The USAID Files\"",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPamtuRFhqS1dYZDZQdEVWbVRKblJWVzd1Ti15QzFocEtIeGVmcFVzdlJZTDUyZ2lwNDNoUUNqZTRXMTJRQm5BMlg3UDV3M3A4cDJqY1pDM1JpZG9VNW9GZ3pNa0tSd09rUFhOc0tBam11TlhNejNUUWtmYWZjV096aWdCYjd3MGVsSGUydUZ6aWU5Mm1pLWk0dVAzODVWWnhJT0cyMER6WVd4OWRUVWdxa251VzlTRFlKNGpkalFXaV9zZDh2NmplemNCWGl0Szlla1JZalI5T1FRU0hGTDFSd0hPTFZxVGpyQkNhTzg5ZjZsZ1hib1pLTkYxZEpPQUcxa2pSSm9IZC0yRVVyQWc?oc=5",
+   "source": "Blue Virginia",
+   "time": "2026-12-01T12:05:33+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "【快訊／傳美國政府有意入股輝達！ 盤前股價大漲逾4%】 漲漲漲！！ （#起啵）",
+   "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPeTRmaXo3VzUzS3lVNjBLSlViQ25kbi1VdVV4aHBRa0phNHdlUXZKbkk5YnVmd1ZLV2hTNXltelVZVEtWOUN1Z2dwbUxjV3BlQTQ3cUUwZzNWejNSYTBYMF9DbjFLN3k0cDNXakRBbmZNRWsxaUdVRzBKTFpCNzlkdmlDaTkxOEl1OHR3WXlrTVp0bFN4WkN2ZDE2RklFM3J6TTFFTDEyZ0tBX1NXSVBybzJ2cGI5X3BET0FWdVYxY2lpWkFwTEtPYThMdlpEZENFMllNYlBUWjY5dDNwel9XUGtlTUFfWHpDYWlPeUpVVHlpZmlCV0g3OEVhT0VfaHY5dEZoUndRSG5kUGw1czZ1VTdsNmZZeENuVlFQTFJ1V0FHYk1hNjYwbzV6YnlDeVg5SVFUMVZzZ2VmLVdlUENFVno3czFZUHhYRGIxZkdvX3NWbk96TUJDQ2xwaFR1Vlk1b2ZLS1Vjc2xlRzBRZm1kd1JTd2RRX2hiODBRLW55U1dUX05HYTdmTUIxSFRvQ0RDVnlIT1Ezd1E4dw?oc=5",
+   "source": "Facebook",
+   "time": "2026-12-01T12:05:13+00:00",
+   "topic": "黃仁勳",
+   "label": "利多",
+   "score": 3,
+   "hits": [
+    "大漲",
+    "漲逾"
+   ],
+   "key": false
+  },
+  {
+   "title": "AI Agent正在瓦解輝達CUDA生態護城河，昇騰910C跑出92.6%性能上限",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41c0JsLUVGbUwwdGExSmVyMWI5QkhKZzFkTDNDeVJZZlVvdmstcTNmaGlfMXR5UUpiQkdlLWtjWi1ZdG84MnlvUXR3RQ?oc=5",
+   "source": "鉅亨網",
+   "time": "2026-12-01T12:05:09+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "輝達發表 Nemotron 4，將開源模型定位為美國戰略資產",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjb2llYkFDQy1vZVhzQ0dLc1MwaUoyaTVYamhDZG1kb3IxSlRSZDNHQ1F3VWdfQXRKbEJwcHRGeEJxYmRqSDZGeHRjR0hSRkhPS0ZQR0hSMHhubG0zVk5lSDBQdUNsQmo4MmJseno2LUlNZUwtSUJjZlZR?oc=5",
+   "source": "BigGo 財經",
+   "time": "2026-12-01T12:05:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Nvidia Unveils Nemotron 4, Pitching Open Models as a U.S. Strategic Asset",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NR1FzUWIzYTFaZUczMHJ2LV85MElVRDBhbkJ2Y1FLV3hmbFNoTnUyeHJ2R1E2ejhYbzh0NWdLQ3RjVm03NzJmQUpzRkdnWTZ6WHY1Z1V3S3ZkZHpDMFZLREVBZkVnTC1DUzlJT25EZGduZ09sYlE?oc=5",
+   "source": "BigGo Finance",
+   "time": "2026-12-01T12:05:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "美股標普500估值指標突破41，本世紀僅四度出現",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBodUFiVUt4cUVDREoxcWd4ZDFtazkwLTRYWXZlVXJ3WjA5aXMtVHdZcDI3dUxjN2xZRWIydzIyX0c2LU84NkZCdGYxeG9XYjNPOXVSa0o0VTk4OFFjTXBkanh3bi0xbl9vUFNSYm13TktJQlhxZ1ZuUG53?oc=5",
+   "source": "BigGo 財經",
+   "time": "2026-12-01T12:05:00+00:00",
+   "topic": "美股",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "亞馬遜擬發行130億美元可轉換優先票據 可額外增發最多20億美元",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQldidGZDNDdXa1VGOTV1bzdhQWxHTE4yOTFUanctUm9ZeHFTZG50enljd2lrbzhrT2pXeXpaZUE5d0ZfZjYtdV83T0pyekxlQy1Ub1FQNkRWeWVMdmRSdndMQlY5N2JLVE8yZ0E1N1VRUl9zV2VRbGMydXJqaTM0dVJqVkQ2YTRodEE?oc=5",
+   "source": "AAstocks",
+   "time": "2026-12-01T12:05:00+00:00",
+   "topic": "美股",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "英偉達加碼全棧AI佈局 從算力基礎設施向模型、智能體及物理AI延伸",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSG1XaFFST0lxZ1RBWEl6aHI0V0ZuLWV5Nl9hTVFkOU5CNHdGTTlCb0RfeGk1eUpjNGhCOVh5RUN3OVlsZm1aYWdGOVVZRER0ZU1SbDAxN203Ul9HVXJWUzlKYzRUTkZpbURWellSdk1vaS1oUUx2QnNoZkZONERfWWI4REVmelZQNFE?oc=5",
+   "source": "AAstocks",
+   "time": "2026-12-01T12:04:00+00:00",
+   "topic": "美股",
+   "label": "偏多",
+   "score": 1,
+   "hits": [
+    "加碼"
+   ],
+   "key": false
+  },
+  {
+   "title": "Macron Says Nvidia CEO Jensen Huang Poses No Security Risk to France",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mRUY4MTZ6cFVOOGdEdENNN3J4eEhhUEJxQ2E5SG1iX3FXSXlscG1CTmVxVWdGQzJYSWNEcmI2RWVFUFl3eUsyekZOendXRmlrSlJleExB?oc=5",
+   "source": "www.tokenpost.com",
+   "time": "2026-12-01T12:03:08+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "輝達宣布聯手SpaceX推「太空運算平台」 馬斯克：最具經濟效益",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIWEF0SmhmbTNvcmJ2cm1wZFpQX19TdnhXUFFYM0xxTkFEbWFkMDBhbTd3ZE4zYXRIam02aTBGWEdjN2lPazd1bFViMU1qQQ?oc=5",
+   "source": "TVBS新聞",
+   "time": "2026-12-01T12:03:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "【即時新聞】輝達(NVDA)聽證會前AI類股回穩，超微盤前漲逾1%帶動美股期指走高",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV010T0FEZ1ZLQ05pWXZfNzA0TkpGdUdXc2ZxbDg0SjRydFB2SUkwNG0wa0EtZFZabHVnX0hJWnJaR3hnOHRGcEh6d1dqSk44S2J5eGtFaUN2Tk5sRktOLUs0TzFqcXlDaDVtU3NmOEwwbnZjLS1DLV93VmNDNmNZOF9XYTF6SkplY212TU83UzM?oc=5",
+   "source": "CMoney投資網誌",
+   "time": "2026-12-01T12:02:52+00:00",
+   "topic": "黃仁勳",
+   "label": "偏多",
+   "score": 1,
+   "hits": [
+    "漲逾"
+   ],
+   "key": true
+  },
+  {
+   "title": "Stocks rise as traders build on tech rebound",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rWUhnSEhaeExyOWw3b0YxZHFvWHNYRlhaTXRlOUduMmFFXzQwal9zdFFuODVwaHJHZkVCWnNPUWZGU2hYTGdYOVNGNTJtU0cxN2diNXdrS1RSYk5LQUNTTzJoYmtOeUtWdENpcjZB?oc=5",
+   "source": "AFP.com",
+   "time": "2026-12-01T12:02:11+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Trump administration weighs taking Nvidia stake: report",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTk5mMVkydm9XanVVaHZvbHBzbTVHLUFtbU5fQWNHQUVyaVRJRWhBRzdkSlJ3OGNoaUtVNm9VZjl1ZmJzMGJrV2s1cWNzcDlNTndDRU1fVEphdDdHMEU5by1xZkRkNUY2S2dGTFRhRDlfNFhFYjNSVXVFM0F0TnpVSDVGNG9QX0RWd2drT2pnYTFob0UzRldReThJd3VKZ21BNWF0QkV3cjJsNG5y?oc=5",
+   "source": "The Business Times",
+   "time": "2026-12-01T12:02:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "研華深化輝達生態系布局 搶攻實體AI安全商機",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FSUhTa2hkSXhmSk05U2dtQXRlbWs5VjFnNHBWLThUQlZ5N1J1NFZad2J6bFBXaXYxSFNmWnIwSjl6MmtSM2pubmtWcG5PS1N3ODlYQk9RcGg5aVA3RzRn0gFkQVVfeXFMT0FlaTFxZEs4cWhrMU5XTWFtNjdRYjJPX3FCdEd0WlhjNkpIZWlvSFRic2JuQnltTHAzbkRIWUtPejFKaXpJd3ZtaFY2a1czSTdMcklXeHhYbWI0a2N6ZVVXRjhhQw?oc=5",
+   "source": "自由財經",
+   "time": "2026-12-01T12:01:31+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "【即時新聞】輝達(NVDA)帶動AI熱潮與標普500觸及6900點，華爾街揭露逢低買進勝率飆高關鍵",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVU5OUdMRDJ5cGJQQ3loTGc3TGhGdHBDVFJlVWZoZV9VcHl0ODZlR3YzMWRaTEEtR1h3OEdaeHN4a2VzMURYclE3bld5VlV4aVNrMlgycjRESmNuUVRTWTI4SzRsN09zYzVJZUhwaFljemhMeEhNYV9famw4QTJEazZhbF9DX2ttcG9ESFVxUDM?oc=5",
+   "source": "CMoney投資網誌",
+   "time": "2026-12-01T12:01:20+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "【輝達大整頓！「代理CEO」傳被黃仁勳逼退 限期清空座位】 代理執行長的財務長克雷斯傳被逼退！ （#01J）",
+   "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxQWXljM25jT2M4NTM0cDNPaHVNd2FNeGd2Z21rZjhfdHVfcUNVSFIzVXQzTng2U09ZWi1mLTM5U0xHODhiQnZwNENZcnBQdlBZQ29Db2VjaVMwR2s2NFktR0FsNmlzYnR2ZjAtMXliVEpYa2Y2VVNyYnN6NFJBMktGMnBYU1RuWEM3Z0pRTGwyQ05GaEdBUmpkU3ZGRVRuM3BRRFRfNGR0eW85VENvb2FqQjFuZmJLNDZIcUpzWkp4WHpWX251RDlYZEhObDVFYS1VUDlrTjMxbUV4MnFBYWtHdEgzYkp4c2pEUVpFNUF0ZE9hdUhOdUR4SGZzdlBkOFJjVjRxODd5VGVXWUxibElfMU5YLXpaZngtQjJKTENhUzhVVmx0QzhqRzJrYzNPU3dlUS1TdlotbWhuRWdiQVhwd05zV3RCUk9RaWlSNlRDU1RxcDY3Q0U2N1R2VVhkS3RueFlLMGRhZVRmY0U1VG5xS1NXSW05bGRIZzhUbXBNTG5scjB2WGl6NEdVWjQ2SWRaSE9JTktXbFlnV2Nab2Z0UlA4X0I5WUV5eWVhbGk0a1dvYmsyNEpqZG1xRnhfZ2NncDJLak1GdGhGQlR0TEMtMHRRNm1fMnlqcExocDl0eFRtS2xlMDdtdGVReEZIT3AwNWFaVndfeWR4VHdTc3Awb0dHQ3Rnbmx5ZDFJTWtXcFFtekFMMUE0dElKazBuZEZrU0pjNw?oc=5",
+   "source": "Facebook",
+   "time": "2026-12-01T12:00:56+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "【US Pre-Market】Nvidia Rebounds Nearly 5% as Jensen Huang Testifies Before House Today, Bloom Energy Rises Over 9%, Cerebras Surges Over 21%",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYmw2ODEteWtBS0dQSTgzcGpPVUwwRHdEcC1EMVNaQVRVeUQzWjd5LWd5dURuWGw4czlNZzhQb2FXdGhsMUp6akNwdDZ0N3pNODU3cHA2S1BfTGxtUWxGMm5PRnlFQ1V0VWN0U3UzSFBJc1FwbU1wUGtkNjE4Ymw2eGpLUEFfdEx4ODJZRkNxS2QyVnl6eHQ0dVM1dm9qVUJDdVRVdTFKdldLTFJGSTltQzN1TVFrOE1Odkx2TkVnRFZSbWIzeXB4Sm9PV0RQYVlRdy1oVEZESklPeTRhQzFfeU9WU29ibFRXSFg0RVF3?oc=5",
+   "source": "TradingKey",
+   "time": "2026-12-01T12:00:30+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "黃仁勳國會聽證前突生變數：眾院情報委員會被移出問詢名單",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GVFRGVWx5UTdGQklPM05hTEtjaU1JQjZkeTM0MUtnM3ZpLUtQWWJRVHNTV1FYeDRDbnBqcTkxNnRtVFZVTmZzNUVHSjZuXzlfandjeFlma2NTVmE3VG9Tb3A5bFFLWjA?oc=5",
+   "source": "深潮TechFlow",
+   "time": "2026-12-01T12:00:02+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "FOCUS全球新聞／黃仁勳國會宣誓作證 晶片流向.婚外情 將遭連番拷問",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54T0hNZmI4azZQM0NHN0d1OS1hbzFYdENWZE12R29JU1g0WFFVV1M0TW5QTVlrMlplbzRCSG9mZFFMbGlUdnB5NlJkTUo0WmM?oc=5",
+   "source": "TVBS新聞",
+   "time": "2026-12-01T12:00:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "Jensen Huang faces House grilling over affair with alleged Chinese spy",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObmZNcGhNZEFHSmx5ZkhjTkJoY0ZKY1RQdWJQRmdxQnhSLUdGY3d1Mm1OQWVHaXNJUVR0S21Vd2FIOW9WMVRkMHJ5WTJaWkxJVjhuSEFBeEVEck8zU3RlNVBXbmV5eW0wT0U0YWVjazE1Y3NJN2x0MC03c0hZcExrczVjTi1pcHk3cEcyeUw4bUtXLXBUN0ZYZnhGZFljTFM2SDdsWnFaQkFTdEZQYTlqdkxyOHdqRWJIYkkwdjZIUFdWbG9aTy0w?oc=5",
+   "source": "Washington Examiner",
+   "time": "2026-12-01T12:00:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "What to know to start your day",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOVRBV3pjZy1BX2lac1dPVGc3ekFnWW40VXQ0ZkI3SV9uazRjUWNhQnMxdEIyNGFYYkZLOTA2OTU5dlFZSEtRN0Fka1h0SEduVXNTS1F0RzZlRUtMVWRiQWRGN3hScjNRa2pwVmFCdEprbWZGdC1DUDdacXdKUy1vT2puRQ?oc=5",
+   "source": "The Washington Post",
+   "time": "2026-12-01T12:00:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Anthropic股票上市後仍有更大上漲空間：Ives稱其發展「仍處於早期階段」",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fSnRrdDAzNVYwMXlyclNIblRfQVZzUFl2TnJYbndGQm1mUkctWDdGdTMwZ280ZU14WTA2SGh4bXlJUjBYbUdRNQ?oc=5",
+   "source": "鉅亨號",
+   "time": "2026-12-01T12:00:00+00:00",
+   "topic": "美股",
+   "label": "偏多",
+   "score": 1,
+   "hits": [
+    "上漲"
+   ],
+   "key": false
+  },
+  {
+   "title": "【美股盤前】黃仁勳今日赴眾院作證，輝達反彈近5%，Bloom Energy 漲超9%，Cerebras飆漲逾21%",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNN2M4MW00S2ZZV0tNUGtGQVJINlp3MWtoUk9zaDk3NGFtWXNKVXU2QW92ZzBSQWlrT0lnZ1hnUlh3ZHRpVl9VTC1Sd0x2dUE5NlhZNVdMUmpKM210alhLaTc5N0NCMXNDblBsaWNRdkEtTFg0bTBNcEJ5M0lwUl8tWU5GTHV5YnQ5akdFclc4ZVM4V25YNUx2MHJRRmFuX1JRMlpqQWNPQzFMUjVROENmZzZ0N2N5X1J0UlVfSjFFNlh3V2E5MjlSYThIMTBRdHVqbEZkbTBRa1lzWDFoT0FfNGVma09fSTFneXlDZExkRmxwRzBkM0RZ?oc=5",
+   "source": "TradingKey",
+   "time": "2026-12-01T11:59:52+00:00",
+   "topic": "黃仁勳",
+   "label": "利多",
+   "score": 4,
+   "hits": [
+    "飆漲",
+    "反彈",
+    "漲逾"
+   ],
+   "key": false
+  }
+ ],
+ "bucket_day": "2026-12-01",
+ "buckets": {
+  "NVDA": 0,
+  "TSM": 0,
+  "^SOX": 1,
+  "NQ=F": 0,
+  "^GSPC": 0,
+  "^DJI": 0
+ }
+}
