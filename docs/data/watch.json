@@ -1,38 +1,150 @@
 {
- "updated": "2026-12-01 23:15",
+ "updated": "2026-12-01 23:20",
  "quotes": {
   "NVDA": {
    "name": "輝達",
-   "price": 156.91,
-   "chg_pct": 2.83
+   "price": 156.74,
+   "chg_pct": 2.71
   },
   "TSM": {
    "name": "台積電ADR",
-   "price": 368.65,
-   "chg_pct": -0.08
+   "price": 368.87,
+   "chg_pct": -0.02
   },
   "^SOX": {
    "name": "費城半導體",
-   "price": 9580.31,
-   "chg_pct": 1.55
+   "price": 9603.7,
+   "chg_pct": 1.8
   },
   "NQ=F": {
    "name": "那斯達克期貨",
-   "price": 27306.25,
-   "chg_pct": 0.5
+   "price": 27275.25,
+   "chg_pct": 0.38
   },
   "^GSPC": {
    "name": "標普500",
-   "price": 7355.98,
-   "chg_pct": 0.24
+   "price": 7360.82,
+   "chg_pct": 0.31
   },
   "^DJI": {
    "name": "道瓊",
-   "price": 50737.96,
-   "chg_pct": -0.12
+   "price": 50761.94,
+   "chg_pct": -0.07
   }
  },
  "items": [
+  {
+   "title": "黃仁勳：沒有向黃樂透露機密 沒有轉運AI晶片給中國",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YMW9MdXBmeTR5cVRUUjZibU93OXlFcUhJdkRTTGhlMmlMNG1wQ1g1Qjh1TC16LU1yMHF3QTlQcUNmcnJ1WmtTUmxjaVlYeGVuVThobnlyZV8?oc=5",
+   "source": "自由時報",
+   "time": "2026-12-01T15:18:05+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "READ IT: Nvidia Boss Jensen Huang’s Opening Statement On Sharing Secrets With Mistress",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOHJxTVo1NGxGNFZFeEp5NVhUOUFIRm1pdkpkYi1IQldBNkNqbEpqZGNMYVA0Ni0wTHJiVWdZaFUxemg1M2VQVEJ6cXA4Y0tOWktmdWs3dmtwQW5KZC05NWhtZElZdW5FYWZRMXNFMnNwa2k0V3A0ZFlaZVJldERQTThSODdtZU5pZlloSWxYU1VTVU9la2dEN1lvWk9MSGt6b1luUFQwVTJ4aXRreG1hUjl0a2ZOdw?oc=5",
+   "source": "The Daily Wire",
+   "time": "2026-12-01T15:17:01+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "黃仁勳事件︰意外促成中美「十二度交鋒」 | 博客焦點 | 國安專頁",
+   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPSThadG1RcHdLaW9RaXlobnJGeUlhX0hMVEJQOTBrUGJIVVd3M1NRSDNQY1BVamM2VXlkSEpUaGluSVdVdVlXRU1HbHVJdW9fQ1hsT0Z2TnZWeFZiMFdtUVBLWlBPS1lvWnFlSzcxYVNNOUNEeEU1QUZXMUcwczZpakdnX2VKUVZacW9yYjdaNmFSa3ZqclR6NmRlOU93Nnpxa2hIdDlkNUJQR1RaZnNYVDM0anRhQzYzMFctdkk3dTNneThZMXdnclVhcl9vdGtWbnAtLUhiNk1udHEzVDhiOVNJUEZNcW1UQnN2anNkN29Rc3RYUXVjNnA3T3JCc25SZ0NyMTB2Xy1wQjhPQmdEQkVVWWg2WjZ3LXM4OWRSeWc3ajFtU2FTOWctZzBsbjV0MEg0WVYtbkFvVFBfdWZMTk5veVNncWYxOFdRQnltcDR4dw?oc=5",
+   "source": "巴士的報",
+   "time": "2026-12-01T15:16:36+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "黃仁勳赴閉門聽證前聲明曝光！不認為黃樂是中國間諜、未向她提供機敏資訊",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YMXBOaXNLQVZaN0pucXg3LVVDdUhaeV9hMXJtdm9VQ0I5bmZkaGlaNDVBQ1RtTmxkemloQ19kVk1vMm5vby16c29GUQ?oc=5",
+   "source": "FTNN新聞",
+   "time": "2026-12-01T15:16:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "IN PHOTOS: Nvidia CEO Jensen Huang arrives for US Congress hearing amid China AI chip export scrutiny",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRHJJTG15eUpzb1VBS1dqZXVTUFpDY01OU3lEWXFwS19pUkZPSFhJS2RWZVkxOG15UC11U1JGWVZnM3pmcUxSeURKeTEyNmlveWVJT1Z2MlZtVHlod2NTLVJGNWZCTnJTS3hhRFBkT3Q2UkNvZngyd0NoT0lqUU5Pa2JBNEpGWTN5akJqODhqREo1VHE4Q2g0dEQ1MVVhQ091RllqZ01DYklDWjBDYlYwTzYya3l4dVZjYW4xZnZtaW9QZ3NZUVJlNzl3MFRCTTQzbXZTRDNscU9xYVhMQzNhVy1DMGxYTEV4?oc=5",
+   "source": "Mid-Day",
+   "time": "2026-12-01T15:15:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "Jensen Huang denied sharing sensitive Nvidia in...",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQVBjX3ZFdjhSYzJTXzQ4cG5MajU5OEE2Q2NXS0VPc3F0Y1BVakQxc2w4Ymx2YXI3cWtFYzlvek1CT3BzRm0zSER2aWhvUWVrRnhLb1U1enltU1hUMmRyLVM5S0lqdWFrSkItelFzcy1nNjAwNFo3empscUJCQmVFSVRnanBPS1VpU2U1Vg?oc=5",
+   "source": "Pluang",
+   "time": "2026-12-01T15:14:59+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "黃仁勳:輝達已遵守所有適用出口管制",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPTzJJSEx0aUFYV09jbEYwQmtSY0dKSTFaWE9PUGtyMFdIQUdMajBjOHNZN0wtZGd3aG4xYTZ3T0IxcjlOT2xLMHJ2S0ZjUWRjYmN6bHBHa2tWaGxNWGJZWkxHS0JkZ3RmRjBBcjBKRVhjQ09FTlIyTXdxSU1pU2p2MHJLN0RRRnV0dkJIRXBJR0dUUVV2TW1YOF8wSFBIdGxxQ2dIaV9xUmhNTVQ0UHFaT3ZIWnVTanNCeVIyR1pDZ3hseHM1ZmUxWXNrUHJJQkZDTGRnYWh0aWRnUVNqU1F6Q0w3b0QzOXk0WWZLOGpja0o5d1lnMHFOMzdreWZ3M0Q1X1dac2hsNlBDLWFHMzNpVG5GVzMyMmVoMUlvZkZzdjdZQmxfMzRqLVpVcWkzSlBDLV9MRg?oc=5",
+   "source": "信報網站",
+   "time": "2026-12-01T15:14:51+00:00",
+   "topic": "黃仁勳",
+   "label": "偏空",
+   "score": -1,
+   "hits": [
+    "出口管制"
+   ],
+   "key": true
+  },
+  {
+   "title": "盛寶2027最狂預測：川普辭職、美股陷熊市、AI代理擊退通膨",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDX2JwYUdqeFFtWGxKakNPQW81dTcyMllSVldzNFdQRzFhSDhpc2diMlBXbGF1dHcwTTktSXMzMUVRQ1A2aE01Tk50dW8?oc=5",
+   "source": "聚財網",
+   "time": "2026-12-01T15:13:01+00:00",
+   "topic": "美股",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
+   "title": "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
+   "source": "AP News",
+   "time": "2026-12-01T15:13:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "'Megaspeed did not divert chips to China' says Jensen Huang: 'to the best of my knowledge'",
+   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPQUhnSnVjRllOeXZTVTlaN2dITEo2VkhhYkZ2bnBHZjYzLTYxZDNrVURzdUdtb1VpS0NON3BwT3A0VndjdXNrWFFvZTZiSmltN0ZVVTJOZnhHS0I5ZTgyYUN2WkxuX19sMW9DWnhKVnNBSlV2bWlac1VGUE5lckpkZDhqRlZ3OWRQa19oeHhGY3ltVUFlUFNuSWpBSDBrRnEtOUNvb3hSUzNkYTBwQkhzWDFsZmVhTnJMSUFoelN4TlkxV0RqNFc4bXhSdzR4OTdZMi1Ld3dJOVF1d1dqZllqQlFVb2NYRFR2RzZDQ3JoUzBVSkg2dmxQcDB0T2Z2WjNXb05GRXEtMEo2bnF0cEhmeGw4c0VGRDRFTnIzY09GZmZUc1Y5bXdlVXBFa3g2RUJFTVcxYVV5OUN3SkpzVUdSYXFScXluVGJxcVFUdHB3?oc=5",
+   "source": "PC Gamer",
+   "time": "2026-12-01T15:12:27+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
   {
    "title": "黃樂間諜疑雲！黃仁勳赴美國國會聽證會 4點聲明曝光",
    "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOREVLUXk1MXk2NzdYZEVvWnJ3RVVmS25NZnJybmNoaTh3WG5JY0ZnYUVqNkZGV2toQTBkbVNZS0dubjFKdU9RYlgxX3JHMXV1VXcwY1BVSmllNjZWVFlOeUNFdkQ0RkZVTGNidWVjcHVGLVh4X2FpTmU1dk5fbWJoNUxSNm55MjZpcUV5WTdhUG95dWVxRjNjZVE2ZHR6SVZSRU5NcS14VWlXeWZaNU9Bam51UGJaOG9lemhXN3dZbmlxMzhZSFZlX0wtU21JXzhrSEMyWFNVX3NwUVpnS2x4enY4TnEzczFwaFl6Y1pnV01fMTJQRkhKcEVrMFJ6ZTRuVTdiOXhyR3ZUOUVTajlZd3NTSFRKc2VaQzhVMDBCN3Y2c180TlVpWklSeGVEQzFuT1FiNlFSbHBlS2lObnQ2QW5FWHNURmp3MDJySGptWVZ4NVFKSXl5bjVMOGZCa1k?oc=5",
@@ -43,6 +155,17 @@
    "score": 0,
    "hits": [],
    "key": true
+  },
+  {
+   "title": "【直播】Nvidia黃仁勳主動出席眾院訪談",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KSGdzc1J2N0lXM1dCVkc5Rk8tSl92cWZ5VFhraFQ1RjRCU1R4dWxVZHZCQzA2OHVtV3lkVVhKMXpwamU5S2gtVHlZelFlVXZiaUVwOEJ6dXVwVEstSlFYOdIBZkFVX3lxTE9aQzdjbDFPZUhjS0lYMzJTd0VaOXlBY3ozYkExX2ZxNVktZHd1WjV3UDlDQTRTUllJb1pEQ09EbHA2M0JscWZPOTRtbjd3NGtkM0NaSS1BSlA3VnJ1cVRPdmM0RFlOdw?oc=5",
+   "source": "大紀元",
+   "time": "2026-12-01T15:11:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
   },
   {
    "title": "黃仁勳國會開場陳述全文中譯：否認向黃樂洩密，個人錯誤我負全責",
@@ -101,6 +224,17 @@
    "score": 0,
    "hits": [],
    "key": true
+  },
+  {
+   "title": "Nvidia chief Jensen Huang denies believing Alice Huang was a Chinese spy",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVzFlME9wNDg1VWNiQURmZUg4eUFLZ29CUVpoS0YyOHJUSmlZNWJja0hEdXhQM3ZQeUFMczloRXJsRWZmRFNxMkpxekVmUlJEM3dHcnV0aEhLZXR6ZmNOWFBFNDdwYUlFZTFmaVk4LTRYbTBkMjBBUmNHMlRSaGlrNTlaM3doVF9GYmcxUG54WVRzSVZFazR1X01ZWW82b2s0Wmc?oc=5",
+   "source": "Dimsum Daily",
+   "time": "2026-12-01T15:08:34+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
   },
   {
    "title": "Lawmakers question Nvidia CEO Jensen Huang in closed-door Capitol Hill meeting",
@@ -326,6 +460,17 @@
    "key": true
   },
   {
+   "title": "Nvidia's Jensen Huang warns US chip curbs could help Chinese rivals such as Huawei",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQR0pxXzEwWTJyTzFMbmR4a2J4d21rc0hvS29Fa21jbnlpTEVFSVpHajFKTnFucXoyaVB5alRWRGhPaldqdjZIV2E3cWJIUkpBNkROY01kdGFmMXlrTU1td1BUNEpsakxSNW1RSE9rNjJiNEpCNWdQNnV2aVQwTHI1OTkzcGJobFV1QlVUZnVjRUg3cHNCdVY5X2s0allRS0VvSW8yT19UVV9kM21mX2pnb3UyNTE5bF90R2FVaEVvTVN6Nzh6TWxmOENaRWstNlR4M00xNnRabUM3X09sck9KVUFoemt4d9IB6wFBVV95cUxQbmdSRE1ScUJDMm9TblA3VHRJbWI0X1hHOVFwR2ZJYkQyR01lZEdtNGFUWlF3UTA4TXVPVjMxUWhrcHVrbnYzcjBsWWxuejRvbGVsQk8yXzg5aWZWQnhlRTFPdUVMNzB5eTR4OFFFemxQRjRnMWQwSW1RUl8tdGZxT3JvbWhoY2NhVjNLX2lFdmc1ZnliSGZtMzFadzNsM2tZZ1JGTjF5a2dfaTVSYk0yTmlucjltVklGb0xHZlR3RDdJUEpZQW1sdnNQc3F1T0o2Zm9sTk5fa1VZRzNLeE1PREJpRk1LaVRPRWlV?oc=5",
+   "source": "The Economic Times",
+   "time": "2026-12-01T15:02:03+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
    "title": "【即時新聞】輝達(NVDA)豪擲千億美元力挺開源模型！推Nemotron 4迎AI爆發",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGtvZmVzS3Z0TWpINjE3enQzT1IxbHF0VVVoVUdkcS1tWWRodHFtNjVlM1NPYUhFTmktZWNjWTlQcnJ0YU9CSUUtbllwN3RFRVFad1dxTDZ4Sk9KRHlxbFd1LTRJQXdxY3JBUlBBNDFaT29FaGdxaTNQNUVST0tqaDJBQkwtMWJvVlNnbTVaODI?oc=5",
    "source": "CMoney投資網誌",
@@ -342,6 +487,17 @@
    "source": "Investing.com 香港 - 股市報價& 財經新聞",
    "time": "2026-12-01T15:01:13+00:00",
    "topic": "美股",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "'I am deeply sorry': Nvidia's Jensen Huang apologises for affairs, says he never believed Alice Huang was a spy",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNal81OGg2OXAxTVNaTl8tNkFiZmloOXpTN0R5MUlva2JKU0gtbmZBaXhjMmJRaS1CcTI4MkJFNGdkOHV1bE5icUh5YTJjanpWMGZ0T2trQXRxbXBILWNRZFZkSTlNU2NkLTY1QUdYb2VyREluVE4tREFyQ2lZd2xwZEFlTmk0MEtHNUVIQUlZdHF1UVFCWU85Z3FlQUQ1V1FxTG1mZXhVUlNjOHd4S3BkVy11NGp0d0l3Rk5BVWhlQUpOYjVYc3lZMDFIZWZ3NDVoQ0JkMGl5SUlEYXlaZ2I2SjFDdDM5d9IB6wFBVV95cUxNdjNTZ3VZTWFZS29PaFM4ZlphcW9OWTEtd3RQaVp2WE1XMmtFRU1PY2NUWlJyd2VpQzhyejJzejVXQVBYOUZTM1Jlb1JubmpBSENiaTBqajVmOWlhcWwwT0U5YzNZOTVlTk1QVm1PU3F4dGktMk9rTnFsTVJUdC04RTdVbkI3WC01V2FlWl9JNm9jQTNGNFQycW9kdU9yN3FHZW5FSHUxaFJKT1ktbHlHZ0F4Z1RubEhUSXRYcXBvSXFsWTJuc2V3UFZOMUwtcDBOTHBGT2F6LW5DQmRmWGZHN3p4TXNIdHZVZGNZ?oc=5",
+   "source": "WION",
+   "time": "2026-12-01T15:01:00+00:00",
+   "topic": "黃仁勳",
    "label": "中性",
    "score": 0,
    "hits": [],
@@ -440,6 +596,28 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWd4X2FtX3R1Y3M1R25ZdUlHRFhpRDhaVl90YklKbHhLOXhtaV91VUxuREMxUl9WUXFnd21STTZlbGx6WmVveTVSOVhVc3ZUVDVVbUJobklyM1lfQ0ZwWmRuOU9ud1c0Mkk4S2Z1UkdidWdxMEw2dEg5WjloSXM4bWxyR29SNDdycXpzSzMySjNObm8zYWtXdDg2V21vRkRCOUtXMENzNUVJYUFINjNvMW5oZUV3MnBYcW9fYklFUTZBY1FVaUE?oc=5",
    "source": "New York Post",
    "time": "2026-12-01T15:00:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang arrives on Capitol Hill for closed-door questioning",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMWttdUVmY1haNmtTQ0xqWjRUSkdNWVNnZW5rUk44bkJFaTFQV2hTRkpBbU9GaTJOdFlSdHk0SGVrT0tQYnhtOUVPbEFROWhaS0FjaXY1OS1lTV9rVXoxNU9KdVNSbTRDMDdOUEZPM1ZQUG43TVpkT1otelRCTDB2VkNzZTlYZU1URl9KR1FYZjFGaG1xZWMyRmpRMWFCdnZMemtqRjI4Qld5eHZaTEpOUEl0c09OSkR1MV9BRUNyNW1RVWs2Z3ZlckZJWFoxT3VocWEyMmhjamFMX0dmNl82Ug?oc=5",
+   "source": "WKYC",
+   "time": "2026-12-01T15:00:00+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "The Latest: Nvidia’s Jensen Huang faces questions from lawmakers on Capitol Hill",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSTBER3hLLWJOVzBKaW5pVkZXeTZ3RzVic3F2QWhvOGREdGxtUjlYbUpnMVZudU1HSEJrVXI2c3FvTWZUM3BSRHItX3ZDQTc2V3pPWHVRMDNKdFdlQjVGZV8yb01JNWcxRjhwOFZRdjNNTWNYS0NOWlFMakZiUkFzU3Z6Q1M5ZFJnNmN0MzUyeVJrYVRGWGpQZXd0QUZoTi1MOTVfYWY1Z3U1WGI20gGyAUFVX3lxTFBFS0hYLUpBWnlyZExCMURST3hDWlVUWnR1WHk0T3RJMU5ZVnNLcldCTUk0WXdBNl9ESC1QTUNhZ2F6c1BYSG5TUWk1Y3FZUFhhRldGN3UxcHBwQnlEX2xaRUtvbUZhbF9tb3M2MzVnZXp4M2FZZWlSbXltZTFiZHhrWUZ4a1doWEdadHhyVHFwNnQ0V0tWWmxodTZnVWt2ZVV3MDFFUGdKSXpKaUs1LTdBSmc?oc=5",
+   "source": "WJTV",
+   "time": "2026-12-01T14:59:57+00:00",
    "topic": "黃仁勳",
    "label": "中性",
    "score": 0,
@@ -594,6 +772,17 @@
    "key": true
   },
   {
+   "title": "Nasdaq rises as AI stocks rebound ahead of Jensen Huang's Congress appearance",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ01pb1JuN1ljalkwaHRSRzNCRnB6WUhhZGFnZURrVGNub3RpMjd6cWx0ZGR0eW1KTU5IVTFOR0FBVS1aVHBNN3pGalpPR0JrQ2dxbUM0RjExVG9HakMtM3FqUkR4WUpIWlhyWm0wZDk4Nk1JYnF2emxCZkpRSHlBYWszdnpkcldpQ25RdlNZcUtrSkF5UGxOYnI3NUswRFJlSmQ3X2lUZ2g2eXlIZEVrT2NuRTlVdw?oc=5",
+   "source": "Invezz",
+   "time": "2026-12-01T14:56:23+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
    "title": "What did Jensen Huang tell Congress about Alice Huang? He says he didn't believe she was a spy",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPck92WV9JeFEyRktYZ1VkY1JKdVJhTXZ5WjZwaGh0aEpReHBVOTFOUkJ1UWgyTy1acUhncmg0TmJIWFZUbjVlQzExT0F2QnUtTXFHNXhpQUZyZGRZeHZ5UU05ZzhzOXRVUGh4d1N6cWdFUjUwdGFrNWlGa01wNnBLdS01M3ktTnFqRXhMenYwX3B4QWZ1cEljZ1BqTmVBQ25wM3FjWlZVbDVzT1B3dkJzajB2V0JhTnhFNmc?oc=5",
    "source": "Nacionale",
@@ -673,6 +862,17 @@
    "key": false
   },
   {
+   "title": "'I Didn't Believe She Was A Spy': Jensen Huang's Testimony On Affair With Alice Huang",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeGQ4cDFXdWsyNHljakhNWjFHdHFMcUc2OUR2akdfdnRvNWowR0VYOXVWSXN6UVZRSnA2cE45Nk5KeW83ZjhETURvZkZsVnJmVjBuYVBIdFFiZXBLYWVDNm1HcHpMMXNPN19mbzBHbTZmWGc2S2dKVVlXd0l0UTkxbVlGLXU3ODNCcGh1Y2o1eG4zOFhiaS1EMTdUZTVlTmFSSG5rQ2ZCZ0ItenBEdmkwbDZJX25pVmt0cnd5NHBKNk5tTHh3dGJKa2NyMC1oLTVaMVRrbUN3N0JYdFFX0gHiAUFVX3lxTE00RWc5cFVZVHRQMFE0TlA0Zi10YllQWlNpTmpwT3VBVVlhNGlqUVZaTGt4clIxOUJtR3JOQzM2VFJFVU81SmhBS1QzcE16WFNPbGhiRTNZMXlUOUFJbFJieVd5SHRRX1RPaVUwSWUzOWZqcENPa3hUangzTUx1X3hlWVNCYzBraHo2ZnRoLThBWkgtNTFuQXA2SXpsNWhtWHhHMno3M0VsNFZuUW5maXlfelg0Q3UxT0Z0LVZULTBsbjVGS2Q0T2ZsWm1ZWkI2V2FIX0hXdEhKa3VCeFFwVGtsLWc?oc=5",
+   "source": "Times Now",
+   "time": "2026-12-01T14:54:29+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
    "title": "黃仁勳赴國會閉門作證前講稿曝光　不認為黃樂是間諜、稱未洩露機密",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vN2U5XzNXSjNFSjg0VzVjRGNhNld4cUM3QklaS2xYOTlZczVwZjlSTUtDLTMxM0w0Y0FTelZTNV9EVmNpXzNZUDJyWkZOYl9RN0HSAVdBVV95cUxOVHhKdlM3eVRMNlotRWg3WnhUUkM3QTFUVkplQnl5UkxFWXJWNk5JdzB6RkpVNmdWMkNPZmM0emlPRkk0bmEwdWZ1X1plWlBMTHlRVTcyaGs?oc=5",
    "source": "鏡新聞",
@@ -734,211 +934,6 @@
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObXREWUtzakhPM2lsaGlRQXVSdEpDdHZFNjhmS3JxNGxZZU1QOVMwMlM4T0gycTBTUk93Tkl2UC00ZzFKZXBsTmpBNEl6MDRDM3pPZGlpbVVkNzh4cHZlMWY3cmdlVi14TmZabkp0WnZjdDd6NHdmR2s4VndObWkyU3MtZ3N3azBTbS00RnNYUUZFZVlBWEtwMlVlRUtKSGhoV1hxWjA0T1pYQ3R0ZVVaUkhSa3F4eG9tc2pQM0JDcEYycDFwb1RwSWpBa1ZGMnk0WkIzUnpfS0Y0VnJRTGtfdmFtZmFfR1BGM0thTU94Zndhd2lNV2dpR1ZSeFnSAYICQVVfeXFMTTFtTG1Nd2IxQkVmVGRfbk5hLVpDM0NpVDlpUTExaVM4blNCTWF3dnBnMUVQbXVXZlhMeFB4QlJwWEN4VnV1MFpaMTkyYW1QTFhwM1dZYkIxbVFaNzNxdllqbTdOMU50U0Z1cEh4RU00X2FHd0JRdlFlemUzNUxfTVE2UFB6YVNidmJGUVpLdXNFVnFlOWxHMDlUSHJtbmFVSjV3M2hxT0JMUlhXQlZ6bnVyNnVucWltZFlNSmxTbUJSX29SSFZZYnYweTFJSXVYQWxOSkx3RkpjTndWd2M1VUhLOW1UdGRMaldwSURldmpqTmZhLTU4U1RGNDdwZEo2TnpB?oc=5",
    "source": "The Week",
    "time": "2026-12-01T14:53:00+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": false
-  },
-  {
-   "title": "黃仁勳赴國會閉門應訊 稱未向黃樂透露機密、輝達遵守晶片出口管制",
-   "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxQUDRQT2NtNk5nSGxnSkloSUZORVVkVU1mM3kzV0I0VXoyNERLTUdOU0VNSVJ0SXJtcklCbEt4c3lVMWlkN21xLUFLME1Kc2RHWXNWc3FzbzctZXVHM2ZmbXMwWmUxN2RPTWNaNjA3am51Q3NtcTZlZzFhTGk3ZHJMdkNnSTBfTEFUUWo0RUhXb2JZT3hXdjBwbEM5b1F0eTBFbzJNOUFQd2Y3aG1vYjMxc1ZMVFNNT1d3ekVaNVF3QWtDckZ2c0NtNGxjQkJiY0RZbUQtZ3FtVmVETG80ZEZvZktpOUgzNkJ5Q0hkLVdUTTdNQzhXVUZPZkFFU3ZFaWNlUWpLQmVHeUNzZXpndUhoUVBoQmh3eU94a1AxbUVmcDNuRTk3eWhHN2tQUkFaRFJUblYxRmY0Skl0czBTSU1fS1ZuanhTR0VzZmhQUVVRN3NDTlZNUzl2Qk9wTldqTkZkNEhCSnBJRzBrZXBpaVNvcG1HZ25teFBFSXR0dlE4X0lRZGc1LURPdmFFMFEyeUFjOTNSQUg1dGZDQ01UdW1SYnRLTUhIS0otZDRZaTJwdTU2LXBxM253YzU4V1I0SW9rRENnTA?oc=5",
-   "source": "Yahoo股市",
-   "time": "2026-12-01T14:52:49+00:00",
-   "topic": "黃仁勳",
-   "label": "偏空",
-   "score": -1,
-   "hits": [
-    "出口管制"
-   ],
-   "key": true
-  },
-  {
-   "title": "黃仁勳赴國會閉門應訊 稱「不認為黃樂是間諜」...聲明全文曝光",
-   "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPLTNsTXZodVQwdlhfU0x0LUhfOVdOZUljSVd5YVFUenBkWTBQNWpIWUlsbFZiU25lSXMzdmZENE1uelpESTZNaUlma1h5di1sQlg5aUVnMF9IVXhBXzRrX2ppZlFMN3B4YmdHWjZ4TWdaeWxMZi1rclNnazBVc01jdEpfTzhoeGlpRjF4aWcxQS1YMDMtZzM2UmZQYjNMeEl2cngySDU4N1RuRldRd3UyNUlBS2UzcmtkSmJLVkdweXVYcEJwSEdnNFloZlBNZUFxcUdtX2paVXJhejVXRVd5ZGlfNGhZZmlJcmREakhuY0VLOFJDdU1vTDRRdFd4UkZ6ajdTXzU4c0dxczFWdlQ2RmRHeXZPZFRCZ3pQM05zcndYNXRySWgxNVlGV3hFT0xZOFU3TWFOd0NrTjNzc3FNMHJnMDRROE9mbVY2MlpiVzF2ZkhNc0MzRDZwSjFjQ1Z3cG1hM1U1NkhWNUZJWWF1WkJxamJuQUlXcFlER0ZfZWhkZHlodkNhb1ltUldleWVKRTJKbkRnVlZYTGZvc0k2Uw?oc=5",
-   "source": "Yahoo股市",
-   "time": "2026-12-01T14:52:49+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": true
-  },
-  {
-   "title": "Katie Britt to FOX on Nvidia: 'Somehow these chips did end up in China's hands' – Jensen Huang owes Congress answers",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcVBydVI4eDV2ckUwWFRibDAzZ284bzRIamczdGZiX3VGWTdmc3F1WVRrbmNBMUhfdVpjN1BqOGluVmt6cEJLclItbzZwR0ZidTFCbHphX1ZuTy1sd01RbkRyYkp0STR6UEdLVnExa2RMdDZveERzQlp1TWlPeHhrcGlkcm83S3NYczJLTzBWR05wNkZWdmFmZ19xeWhxVUZuNEJsajJCZEV2Nkd4bjlJSml0ck02Nno2bFp2TFkwRkhWYmhoN1pJT1RXM0tKU2NqM0pvNmNmMA?oc=5",
-   "source": "Yellowhammer News",
-   "time": "2026-12-01T14:52:39+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": true
-  },
-  {
-   "title": "黃仁勳國會作證講稿全公開！認外遇使公司紛亂　不認為黃樂是間諜",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PMTNiV1Q4SHZ2NTM1MzVNclk4cFZqckZDb3BhV2JONkxZaUV4MVJVR21MeEdaTHp3ZEpoR1NIbHhwN2daVFlmWWtMcDDSAVJBVV95cUxQQ3UzVHNOSjVONWZPM3htMXRMWFp0Y1J2Tno3eVpWci14ZnVaNkpBMHFTSUNkaC1mOWNMYmdMblRlUVV0VC01R3JUOXVfaGJONTBn?oc=5",
-   "source": "NOWnews今日新聞",
-   "time": "2026-12-01T14:52:30+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": true
-  },
-  {
-   "title": "黃仁勳國會證詞曝！不認為黃樂是中國間諜 稱未提供敏感資訊",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40Sml6QjEtSlhwbTB4M1U4eHNCMUZKMU9oYnVXakgzaVNjMFBRazU5TllidjBqT2V5QXM5X0hLSTVXNkVDWkJGZElPckxaWE1RaWNF?oc=5",
-   "source": "東森新聞",
-   "time": "2026-12-01T14:52:00+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": true
-  },
-  {
-   "title": "Jensen Huang faces congressional scrutiny as AI breakthroughs raise new concerns",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3JDNXE2blJYTDFuSFk1RHpiZHVHMWIzZjhWMnRsa3BCbzhTN0R6S0N6OFREWjlGdE5fbV92ci10VXk4c3VTZW9EWm9Ub2g3NllPb0x6SGtZbDJiRUd6dUl6YzZTNk9tLVBiSVhITVFsUnQtTlNwM0pLWTgwQ3V6X1ZaLUFNYmVSR0YyckRJVUlFTDdOckVYcUNTMXRDTWd0OTEwVmh2UFpmUQ?oc=5",
-   "source": "The Guardian",
-   "time": "2026-12-01T14:52:00+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": true
-  },
-  {
-   "title": "Nvidia's Jensen Huang says he did not believe affair partner was a Chinese spy",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1bGxNR3BtQ0pGQ2kxelYxcmpfX0VMM2ZsckRmZTlUdG5JMnJ5c09tT29MYktuMUg4ZjFNcHNWRTVCN1NYUGVBMFc5dVBZMy1sUy1PZUlaYjlkMkJoOURsc3RKckEybmRwMDAtSTNsdGt4RDM1cXVxb1ZIN2k?oc=5",
-   "source": "LBC",
-   "time": "2026-12-01T14:51:53+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": false
-  },
-  {
-   "title": "Read Jensen Huang’s Statement to Congress",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN1c5YklWZERyaTlNeGpwTm56OXN6X3ZrN2FVRXlPVTlCSHJ6bUlRWFd3ZTNDQ2g2bndENVk4N0NnM0c1VkZKdDdUQmZkYTFFa1pMNExIMXhUc25hZXFqT0w0YmlObC1xN1FQb3BzMENONDhBQmVxVjh1c2Fnc0F5S3k5bFFxOVM4RXdLaQ?oc=5",
-   "source": "The New York Times",
-   "time": "2026-12-01T14:51:25+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": true
-  },
-  {
-   "title": "快新聞／黃仁勳赴眾議院前發聲「不認為黃樂是中國間諜」 全文曝光",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xVnJmM20zc0xfOGtIREdfS2FDQmlnZ2ZjOVlQQ3ljWU9yeUlEVUliZ0JhbXdCRHQ2T19EMHN1WlQ5WkZYMkluN0RMWTZzWDFsUjdIWGNqOWtObUs3Um5IVA?oc=5",
-   "source": "民視新聞網",
-   "time": "2026-12-01T14:50:09+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": false
-  },
-  {
-   "title": "快訊／美股開盤漲跌互見！道瓊黑翻紅、費半走揚 輝達漲逾2%",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JMkRsajlmQ3d5U2pnSmkxbzhmNi1VN3o1TG9td2IwTE53NGl2czhUOTFVMlNKbnQzUVRzMWh4XzJkVEpnWjlBUmloT2RBbkE?oc=5",
-   "source": "TVBS新聞",
-   "time": "2026-12-01T14:50:00+00:00",
-   "topic": "美股",
-   "label": "利多",
-   "score": 2,
-   "hits": [
-    "走揚",
-    "漲逾"
-   ],
-   "key": false
-  },
-  {
-   "title": "美股三大指数集体上涨，纳指日内涨幅达1.02%",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2RDZHUm5kd0czZFp3ekp4bjVyblIzQnFwWXQtYlEyaUhvVTk2VFpuaEdOQnBNeWR0bkZNTkswSW05N2pQZEZ0aGp5bGN6b2RVd01qUmoyRm02d1lQVTZucnRMOE04QQ?oc=5",
-   "source": "TradingView",
-   "time": "2026-12-01T14:50:00+00:00",
-   "topic": "美股",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": false
-  },
-  {
-   "title": "Jensen Huang defends Nvidia’s export compliance ahead of closed-door House interview",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONExXRU9GTnVoY3NEcFZfS1FwU0stN0haR0ZuX1NoN2JYZllBNlZ3YXQ5MUU3a0xQXzZhd0llYzFvbHVoeDl5XzEzQUdTbG5yOTNJZ0lrUFBScmw2YzFVdHc5cGtvS3pTa3B6eHZmbW9mdEVFUHFINjZHWml4WlhsakxleUZzWFg4b0JKVEdPbTJBUzJYZDY1TU5kZzhySnAtb0h1NW14ZFJRTWVoc201dklCNnR2ek9kOGc?oc=5",
-   "source": "Superpower Daily",
-   "time": "2026-12-01T14:49:43+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": true
-  },
-  {
-   "title": "黃仁勳發聲明「不信黃樂是女間諜」 首坦承有多段婚外情",
-   "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOWC15QjNIaE5LZ2toREZkM1ppOVpGbHAyTkZXUnpMWHlCaVNjWE1Ndm1RUjdFZEk2RDZnUjZfNDNhU2htenNvV3lhQ0M3Zi1UR1N5YTQtcEZkU3I5dTl2dTVlSTNFRVhtcnd0NzNWek4tQ0l2U3JybnRYb0xHeEo4WkpnQ2VSY0VqSmNveUZ0MnhkckR5ejliR1Q1Um8tdTBRazRiU1Zud0pSRlYzSHRGRjFzT0RnVjBmaVlBdWRyajZnVndtSVdKN3NDaS0tVlRoTU9IbUpsS3pvb2NUU2NEcVB4R0NzYzZUZTRrVndVbUtmS01hajgyWFVBNGpLMUFPeGszaGtlaHNzTi0xZ3l3X1dlOVdYdXpRUjRRcEJsQzRBd3QyLW1UM0xXQzRwOFA5eld2alNMTkRnZFRHSkRvYW01M2FDZGhGUUMwRWFGNW9hdTZDMS1IcVlTVmF5azQ5b0lGNHp6Wk4zUQ?oc=5",
-   "source": "Yahoo新聞",
-   "time": "2026-12-01T14:49:37+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": false
-  },
-  {
-   "title": "Read: Jensen Huang’s opening statement to congress",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFpxRS1DYlY1a0w1QV9uT3kzVUpoTjFEcm9BTmdXZlVrRnZIaEFLY0pmX0hZYldtUGVJNzIxZGs0VU9BSXVuVWl4WFlrMWwtMklwZ2xjeXp3aWNPR1BEUElzTkkwYy16T09VazltUGlNSW5CZGNNN2dyN1ZYOTlqS2xrTG9HcVQ0VVp4WWhNZjFoQzN2anFDVTZVRdIBoAFBVV95cUxOTE5Dbmp2WVhvMUZSWmRUUTFuVUtNamxRZU8xZGswd0c0OFNneFRNbXY1X1JTcVU5a3hnRDlmUzZEanpfRk5JZHB6QTZaQmh0ajRiSl84aFByakFEZlpXTzE4WkVZc1hmeVNTLXZhOHJpV0hNOWg2X2dnTWJDeFp0elpxV1lLSGxSQk5CUUZ3Q29MaWpaZ05MTlAtVXNtSTBu?oc=5",
-   "source": "The Hill",
-   "time": "2026-12-01T14:48:00+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": true
-  },
-  {
-   "title": "Big day on Capitol Hill for Sen. Chuck Schumer and Jensen Huang",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnE2TEV0N3plbVhqLXdwbmdqVzA3WUhrcjNjSTd2YkVkajRDUkpFdjA3Tk1JVU1HaU1uOHV2ekZPcEhVS1VNVVEzTWFrUW5rNzVvbDdYUURpYnV0V1VMZ25LR1dUT25CeFJMbnpGQk54RGlQNlR0c2RnZENuQm9DWnYzeXVCc1VlN3FkMlI0b2NJcVNMZl9mY0NqMlhxWURqMkRJ?oc=5",
-   "source": "CBS News",
-   "time": "2026-12-01T14:48:00+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": false
-  },
-  {
-   "title": "黃仁勳出席國會閉門會談！輝達漲2.5% 台指期夜盤漲逾200點",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10R1dfSGdGaHdfRUNHcTZBeFdqTXdGaklxTVFPc3pyQkFfTGlNeElrdVBWWmp4VTl3YzlaVGtxWGlYeTNTLU5QRDB0RDJFQ3QzbDdEUXRGWnBISWpxTkcyQU9ZZURPWTVUNHFPZVc5QQ?oc=5",
-   "source": "知新聞",
-   "time": "2026-12-01T14:47:00+00:00",
-   "topic": "黃仁勳",
-   "label": "偏多",
-   "score": 1,
-   "hits": [
-    "漲逾"
-   ],
-   "key": true
-  },
-  {
-   "title": "Nasdaq Ticks Higher at Open as Markets Continue to Stabilize -- WSJ",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYXBOaTZlSUk0UkdHU2xGMHNYS203MU1BQVgxNEE3WEhKdnJtbGE2Q1ZneEtRaWpvSlpMUTlGN0JZRjIxdnl6Qkc1eWVBd3kzS0hpdDU2cmNLUm9zUEItWFBXTnk4OXJueVVuMjdseWg5enM2STlTRmFhdzEza0NhTzhiS0dFWnQ5TEpXcjhoSEc2WkQzc3d1TUo4LUJzSGNuY08xbWd3?oc=5",
-   "source": "富途牛牛",
-   "time": "2026-12-01T14:47:00+00:00",
-   "topic": "美股",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": false
-  },
-  {
-   "title": "Jensen Huang denies providing sensitive Nvidia information to Alice Huang",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRFM4eGlNd2RzQVRSRnV3UFMyMUVVTUNBUDV2SFdWZUJzU3phRmd5ZVlHRUVFTGhmQjI0WkxoNTRNSjBnS2d0N3dwNlphbWotOURFWVpXZFZiZnZLNktqQTFaNkxvMTJCcVhXOHNmNWtSTS1IbTBzRXpPa3o2d0NhMThWS2xuMnNFRGdSMnZpUkk4M0JSb29Vb1V6M0M0dWRVUGVXV3ZrTXl4cnVtTzVKSmJn?oc=5",
-   "source": "USA Today",
-   "time": "2026-12-01T14:47:00+00:00",
    "topic": "黃仁勳",
    "label": "中性",
    "score": 0,
