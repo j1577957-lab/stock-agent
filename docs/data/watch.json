@@ -1,38 +1,76 @@
 {
- "updated": "2026-12-01 22:50",
+ "updated": "2026-12-01 22:55",
  "quotes": {
   "NVDA": {
    "name": "輝達",
-   "price": 158.06,
-   "chg_pct": 3.58
+   "price": 158.44,
+   "chg_pct": 3.83
   },
   "TSM": {
    "name": "台積電ADR",
-   "price": 372.8,
-   "chg_pct": 1.04
+   "price": 373.71,
+   "chg_pct": 1.29
   },
   "^SOX": {
    "name": "費城半導體",
-   "price": 9699.79,
-   "chg_pct": 2.82
+   "price": 9725.38,
+   "chg_pct": 3.09
   },
   "NQ=F": {
    "name": "那斯達克期貨",
-   "price": 27195.5,
-   "chg_pct": 0.09
+   "price": 27265.25,
+   "chg_pct": 0.35
   },
   "^GSPC": {
    "name": "標普500",
-   "price": 7388.24,
-   "chg_pct": 0.68
+   "price": 7395.86,
+   "chg_pct": 0.78
   },
   "^DJI": {
    "name": "道瓊",
-   "price": 50900.95,
-   "chg_pct": 0.2
+   "price": 50959.8,
+   "chg_pct": 0.32
   }
  },
  "items": [
+  {
+   "title": "美股早段靠穩 道指升近百點",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSkNRQ2dtbmtPc002OFRLcUJsRjhHVDRWQnlKZVVRRF9fNzhZYWNKejRyX2VfcGN6UjlXTEpsb1JKanFXZ3J5aWw0Qlc1R2lRY1h2V3FCc3hYcW9lOXlCd01HWlM2VmNsS1YyeTFoQXJsZUZVU2FlMGdqZHpIQTdObGVoSHBTbjJMNmg3LUdIWQ?oc=5",
+   "source": "on.cc東網",
+   "time": "2026-12-01T14:54:31+00:00",
+   "topic": "美股",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "美股早盤／輝達GTC盛會好消息連發...費半漲逾2% 市場關注黃仁勳| 全球財經| 全球",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJY2RkLVN4aC1fdTFRc3JWckhOZWhSZ2VtODcxZkUzMkpSbnNtRDhkdmRHMTI0SmRoU3ZXemtKOHgtSHNFcFBVTVdvb1JOYk5HQ2Q3VHJZYjV3SGNtTXFiZTlyLUJnS1NuNWxoUllGcWVJNGEzX2dnTTVMUQ?oc=5",
+   "source": "UDN",
+   "time": "2026-12-01T14:53:16+00:00",
+   "topic": "美股",
+   "label": "偏多",
+   "score": 1,
+   "hits": [
+    "漲逾"
+   ],
+   "key": true
+  },
+  {
+   "title": "快訊／美股開盤漲跌互見！道瓊黑翻紅、費半走揚 輝達漲逾2%",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JMkRsajlmQ3d5U2pnSmkxbzhmNi1VN3o1TG9td2IwTE53NGl2czhUOTFVMlNKbnQzUVRzMWh4XzJkVEpnWjlBUmloT2RBbkE?oc=5",
+   "source": "TVBS新聞",
+   "time": "2026-12-01T14:50:00+00:00",
+   "topic": "美股",
+   "label": "利多",
+   "score": 2,
+   "hits": [
+    "走揚",
+    "漲逾"
+   ],
+   "key": false
+  },
   {
    "title": "美股開盤／四大指數齊揚！費半漲逾1.8% 台指期夜盤衝破42000點",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VelNzXzg0NC14MG54Vk1RSTRaWFFZWkVlUVdXeTFHcXhlSk5yQzVRZklOZUVXMnkwZXJCTzFiX0xNbjJXN2kwUDZEdw?oc=5",
@@ -138,6 +176,19 @@
    "key": false
   },
   {
+   "title": "快新聞／科技股撐盤！美股那指開高上漲87點、標普漲0.32％",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YOGZZaGN2TEc4eEVFOTVzMGNvQTkyR2tXVUxOd1luOGZXWE5zbWdPbklmMkEydWU0dWJWNHVtZGRXcHI5VjQ1ZVVlNXpzVG1JY2hsMjhfeFNMRFJ3MUI4T1BzOGZodw?oc=5",
+   "source": "民視財經網",
+   "time": "2026-12-01T14:43:45+00:00",
+   "topic": "美股",
+   "label": "偏多",
+   "score": 1,
+   "hits": [
+    "上漲"
+   ],
+   "key": false
+  },
+  {
    "title": "美股走勢丨觀望黃仁勳赴聽證會 道指早段走軟",
    "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNc1ZXUlFOX0txbTUxU0luMW1zaEE5Z3p1cGJfWkJDQl8ydHBhcl81Mm9CbVdMZDFtTGpCUF9rd3NnaW94M0VNRXRXX1VxTmN2aTdjbUNGaVZUdWJlS3N6bHRYWlBBRG9ieEN2bVNJT2Q2OGYwdHY1VFQ5TkNHRHRaTHVtNlQxRlhhbldwSUFLWGFUX2hqeUJmNmd3eWM4OFdlTXlkQTRfMExaTlAtWWFpa3FZNGplaDZZcjk4U1FUUFhtaFlUUm4ydEhMQklyZTNPdHptc0xDeGE1VlItVFdVTm1vaVpiMC1Fem5nLUEycmRWS1hTdTRoNUhnalB3MTE0SVkxZ3ROdVd5ZmVEOHRnSzVwZWJWSzlMVG9wc0EzMGVpRERUZW1nY0hBMWEzNFNLTDZlMkRtRXNlSHM3VUJJbjF6eEY3YlR2eS1SUS1iUjRWeG1OTTBFRlhMNl83dHJUYnc?oc=5",
    "source": "信報網站",
@@ -180,6 +231,17 @@
    "score": 0,
    "hits": [],
    "key": true
+  },
+  {
+   "title": "Jensen Huang Tells US Lawmakers He Didn't Share Sensitive Information With Alice Huang",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSlJIMi1SMXQ5ZmZGdHVCWFhzQm15NVdHOGFzbGZpTUZtSElGZnIzeGRILWpaZmVWdHFtTTg2WWRNRHQySjVZd1NJUUxtVWE1Sy1SS3FUdnRINEd4MHBuNjR2QXdFRm8tS01hN3F4NUVWYXdReHFYcnZwN3Z1Ql80cHBDMV85dVV4clYzbFdja0syWXJieTdLS0RvRUZZb214WTh0MUdyZEJwWGgyQlVUM2VneHhaSXpMQlRiNV9waEhJOHk0?oc=5",
+   "source": "Engadget",
+   "time": "2026-12-01T14:42:08+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
   },
   {
    "title": "美股異動｜Cerebras飆升超23%，聯手英偉達搶佔高端AI推理市場",
@@ -266,6 +328,17 @@
    "source": "富途牛牛",
    "time": "2026-12-01T14:40:00+00:00",
    "topic": "美股",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": false
+  },
+  {
+   "title": "NEW: Jensen Huang arrives on Capitol Hill",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xTVNKNHdCM0FzaWNRMjBNS3pMNktwVnJ1ZmpZaHMyZVpuOTFBMFk5TmxZbWRlV3V2a0ZUeHFoeXMyWlI4MDdkd2pHM3ZkZmxXSlVyLWNn?oc=5",
+   "source": "Fox News",
+   "time": "2026-12-01T14:39:34+00:00",
+   "topic": "黃仁勳",
    "label": "中性",
    "score": 0,
    "hits": [],
@@ -610,6 +683,17 @@
    "key": false
   },
   {
+   "title": "Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVVYzR1SkExTGg1WDBlYXRKcUNlVTVEMS1RcUJBNmluMV9XWlQxVjR0dG1pU2p6OTNWb2MxLTZnZ1VUMHkxWnRrdEE0SVh2eUprZVN1RFRaajVjbDZMM0VKZUxJRGR4UEpwU1hQelZpMVNvU3JmTWpySmctbFFvaUR6WjBQazBhdEE?oc=5",
+   "source": "The New York Times",
+   "time": "2026-12-01T14:29:12+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
+  },
+  {
    "title": "Nvidia CEO Jensen Huang arrives ahead of congressional testimony",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQzMtTVNQeVdJYW5FVmNkbEZTbEdmcXA0d3RDcTFTYktzSHFZM0RCS1prZHBuTTNnOEdJNnBndlA2b0hYTEstLVhfbU10UkRPamg3OUR3OEtZekNPUjNjUVJubVJZYzRWX1pIdnVnXzNPdHloX3NqTlBxS2s0a2VQOHVNcXZoS29rRHpZM3hRcktHOTFGV2dpcXRtNG9tQ25qaUJNaG5nWkY3QTdSXzJr?oc=5",
    "source": "CNN",
@@ -718,6 +802,17 @@
    "score": 0,
    "hits": [],
    "key": false
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang says the company has complied with export controls",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4OU04OW5xTS15V2dNbmZCZDNzTFR6MTRfdVpWbUpuVlpHLWZiQjVCTTJ2WE85M1paeWw1NEpFbnB0elhxNmxsanlaNlItYmRxdmdpb1Z3?oc=5",
+   "source": "Cryptonews.net",
+   "time": "2026-12-01T14:26:15+00:00",
+   "topic": "黃仁勳",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "key": true
   },
   {
    "title": "KRVN 880 – KRVN 93.1 – KAMI - Cross-party bickering precedes Nvidia CEO Jensen Huang’s interview on the Hill",
@@ -845,94 +940,6 @@
    "score": 0,
    "hits": [],
    "key": false
-  },
-  {
-   "title": "Jensen Huang Says He Didn’t Believe Alice Huang Was A Spy",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWjd2U3dxZTlob3VrMjF2ejMweTJXZ0xhYmt3c3RMQk43UVpVay00aG5rdFlqNV9EMXFlRFNlNzVCMk5ualY5bWJ5QmpxOEFaZ0hpWE43eDhKSmp2TXpDNWp0cTZkWlZhZFVzSV9lZHRoZjlOMVNReTVBckJPUnE2UW5VS2x3eGtSRUtGVGhUV2I4aXdrajkzTzRBbnFwSVpLQU1FNlp0amhEM2d6V3NXRDMyM0xZbGxfTl9mVnpPV1oyeFlZQnlGYzBwMUFfZ1ZPaWhTamlRWVRoN1R6U2VMeHBmMjlMb3hOQ1hMWHZybHFBOWxEVENMSFhlOHBWQQ?oc=5",
-   "source": "Forbes",
-   "time": "2026-12-01T14:23:59+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": false
-  },
-  {
-   "title": "輝達霸權拉警報！2027年AI加速器市占恐剩33% Google急追",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42dy1aT09HVDc4OGVnSkl4eFFjSXhfdm5PcWdZVkFmSVM2QXN1eEJsdGQ3SGRST0pScVNzSE1fdTlNOUlHX3k1aktVTHN0U1JiNm10WlRB0gFWQVVfeXFMTks2VERybTRGRWIwMkkyZm5XUDFLM2FYZUNVNGxPVHk2NkZUYzRyam5GZkc5d0dtb1lUbnZ1bHBBS1ZiMDFtM0pVSDJKQ2tmQ0xDSmFqQ3c?oc=5",
-   "source": "UDN",
-   "time": "2026-12-01T14:23:57+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": false
-  },
-  {
-   "title": "輝達霸權拉警報！2027年 AI 加速器市占恐剩33% Google 急追| 科技產業| 產經",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14LXJrUGwzTDhQZ29QY2NfNHFVNUJmbkhQV3R4NmozYWl0bm9pb01zZFZPVHJEeDNHemE3RTFmU2p1NVhrRGNvZ3BZNEM2NnhG?oc=5",
-   "source": "UDN",
-   "time": "2026-12-01T14:23:57+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": false
-  },
-  {
-   "title": "黃仁勳提前半小時到 22:00國會閉門訊問｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10QWg1TnJ5RWxEU0s0T1ItVEdPc1VzYm1MdXJaZHYwVzU1NHAtcThtS3AwOS02ZDlSdEJBTnVidk1Ba3MtM2VQQ2RfQWRSRmpfLVlJX3B3?oc=5",
-   "source": "TVBS新聞",
-   "time": "2026-12-01T14:23:14+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": true
-  },
-  {
-   "title": "黃仁勳婚外情｜傳Megaspeed交易對象包括阿里巴巴 涉輝達運算系統",
-   "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQZnhzRDlaekY2clpac3VrUDRzZnhMMnlhNGwxS3VVU2dWRUFLQlZfbWhjdnFpMFhVTXdTOUtGZ0ZRcHpOeHM5d1kzVG9UcGRIQXVvSk5wdkNPVVZySG5qQVhkVklKYlhhbTNjTnhYSDRYdkFCMzJSNG9pREpLWGRtY015YXJxdDlzc3duTGRLeTc2Zk5Cb1QwTmRGX3gwUC1uTGdMajdDaXI2V2F3eVlUakwtNVJEd2R3VE9uOU55Wll4c0FTbldfNjQxTFUtREl6aGlZMmRZN2xnZ0dCVXc2MEtqTVhsS0hZa2dKc0g3eVVjMjZVb0NQZHEyQkJ2QVFvdUljeDdjUkllZFMyWkUwVzhTSldXdFJnSjllakk5RXZWYTJqX0pXTXNwQ00zdVkxbzBvNFpvbFhTdmNTU2ZiSEdJdGJMXzVuNTJrZjU0MENqRUNQTnJjRzRoV3NKSVcwakQ4T2cyY1NTRlJHcnU0WEtjNA?oc=5",
-   "source": "TVB",
-   "time": "2026-12-01T14:23:00+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": false
-  },
-  {
-   "title": "【直播】Nvidia黃仁勳主動出席眾院訪談",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wekljbWo0NnZvSWlCaDhZV3NsV2pwb1JndENKT0RWblB1dWI4bUkxUFpjOHNEUGlyMXE1amhXYXA0VGVFTV9YbFRVQzVmT0lTLXhWTlZJaUFQMUt4ek1yMdIBZkFVX3lxTE44T3c2eXFuWndzUndsT25xdmE5aWs0N3ZqbHVHdFJzdXBHbmlJQ3lNWDI1RWhSUmM3Q1Z5NHlUbndJTjVVQXNtb2JkVVdfUFp3djVxSDZ6cEVqblhQWDk1bDFfQng1Zw?oc=5",
-   "source": "新唐人電視台",
-   "time": "2026-12-01T14:22:52+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": false
-  },
-  {
-   "title": "Anthropic, PBC加入納斯達克100指數，料吸引127億美元被動買盤 作者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HelNocDZSNHZObkFKeXhEZnJZZURFdld4QkplaF9Oekx5WUpQS1FzWllia3RlNGViRDExbUhydVFIWXh4UXpKMEpQN2ZXRHotenA4SWhLQmlUMlAtZ1EyWjd4X2Y4LU1vczdWemhvdmY?oc=5",
-   "source": "Investing.com 香港 - 股市報價& 財經新聞",
-   "time": "2026-12-01T14:22:31+00:00",
-   "topic": "美股",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": false
-  },
-  {
-   "title": "Jensen Huang to tell Congress he didn't believe Alice Huang was a spy",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLODBaOEVPZ0ZPX3M2LXhfT2JIYVN2cS04ZjhVOHB4QkpnUUo5TW1zMDUwY3FaQjZ1UUVrU1E3U3BRU3gtaUhHWUVLUGRMdWV6MlBNVXRWbHZ4VWEtYXRuYl9mSmllUUcwYWtXX0Z1WlNZRFJveERzMg?oc=5",
-   "source": "Quartz",
-   "time": "2026-12-01T14:22:20+00:00",
-   "topic": "黃仁勳",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "key": true
   }
  ],
  "bucket_day": "2026-12-01",
