@@ -10,11 +10,12 @@
 - `agent/main.py`（策略技師）：盤前報告、盤中每 15 分鐘掃描、盤後報告、持股警示。
 - `agent/news.py`（爬蟲技師－新聞）：每小時抓台股／美股新聞，用關鍵字判斷利多／利空。
 - `agent/etf_active.py`（爬蟲技師－主動 ETF）：追蹤主動式 ETF 持股變化。
+- `agent/watch.py`（爬蟲技師－盯盤）：美股時段每 5 分鐘盯黃仁勳／輝達新聞與美股行情，重大消息或漲跌跨級距才發 Telegram，只寫 `docs/data/watch.json`。
 - `agent/status.py`：更新指揮站的技師狀態與通訊紀錄。
 - `worker/worker.js`：Cloudflare 小後台（準時鬧鐘、下達任務、持股股數成本）。
 - `docs/`：GitHub Pages 網站（`index.html` 指揮站、`stock.html` 股票看板、`data/` 資料檔）。
 - `config.yaml`：平常唯一需要改的設定檔（觀察清單、持股、門檻、AI 模型、通知）。
-- `.github/workflows/`：三個排程（stock-agent、news-crawler、etf-active）。主要靠 Cloudflare 鬧鐘叫醒，GitHub 排程只當備援。
+- `.github/workflows/`：四個排程（stock-agent、news-crawler、etf-active、watch）。主要靠 Cloudflare 鬧鐘叫醒，GitHub 排程只當備援。
 
 ## 可以直接做的事
 

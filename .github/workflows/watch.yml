@@ -1,0 +1,50 @@
+# 爬蟲技師－盯盤模式：美股時段每 5 分鐘盯黃仁勳／輝達新聞與美股行情（由 Cloudflare 鬧鐘準時叫醒）
+# 想停掉：把 worker/wrangler.toml 裡「*/5」那一行刪掉，或在 GitHub Actions 頁面把這個流程 Disable
+name: 爬蟲技師（盯盤：黃仁勳＋美股）
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: true
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 盯盤（過程都在這一步）
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          pip install -q requests pyyaml yfinance
+          python -m agent.watch | tee "$RUNNER_TEMP/watch.log"
+          cp docs/data/watch.json "$RUNNER_TEMP/watch.json"
+
+      - name: 存回網站資料（只寫 watch.json）
+        if: always()
+        run: |
+          [ -f "$RUNNER_TEMP/watch.json" ] || exit 0
+          git config user.name "stock-agent-bot"
+          git config user.email "stock-agent-bot@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin "$GITHUB_REF_NAME" && git reset -q --hard "origin/$GITHUB_REF_NAME"
+            cp "$RUNNER_TEMP/watch.json" docs/data/watch.json
+            git add docs/data/watch.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "盯盤更新" && git push -q && exit 0
+            sleep $((i * 3))
+          done
+          exit 1

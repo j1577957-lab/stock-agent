@@ -587,6 +587,10 @@ export default {
   async scheduled(event, env, ctx) {
     if (!env.GITHUB_TOKEN) return console.log("尚未設定 GITHUB_TOKEN，略過");
     // 爬蟲技師：每小時第 7 分；策略技師：交易相關時段每 15 分
+    // 爬蟲技師盯盤：美股時段每 5 分鐘（黃仁勳／輝達新聞＋美股行情）
+    if (event.cron === "*/5 12-22 * * MON-FRI") {
+      return ctx.waitUntil(dispatchWorkflow(env, "watch.yml"));
+    }
     if (event.cron === "7 * * * *") {
       if (!newsCrawlerNeeded()) return console.log("週末：爬蟲技師週六休息、週日 20:00 才掃一次，略過");
       return ctx.waitUntil(dispatchWorkflow(env, "news-crawler.yml"));
