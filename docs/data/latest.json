@@ -263,7 +263,7 @@
  },
  "tw": {
   "mode": "tw_post",
-  "time": "2026-12-01 14:45",
+  "time": "2026-12-01 15:00",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -285,7 +285,7 @@
     "macd_hist": -0.251,
     "vol_ratio": 0.78,
     "high20_prev": 37.0,
-    "vwap": 27.82,
+    "vwap": 27.78,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -326,7 +326,7 @@
     "macd_hist": 0.117,
     "vol_ratio": 0.84,
     "high20_prev": 8.35,
-    "vwap": 7.24,
+    "vwap": 7.23,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -369,7 +369,7 @@
     "macd_hist": -0.468,
     "vol_ratio": 1.42,
     "high20_prev": 89.5,
-    "vwap": 66.78,
+    "vwap": 66.56,
     "score": 2,
     "reasons": [
      "KD 低檔黃金交叉（K=55）",
@@ -412,7 +412,7 @@
     "macd_hist": 0.155,
     "vol_ratio": 0.59,
     "high20_prev": 31.5,
-    "vwap": 26.74,
+    "vwap": 26.71,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -456,7 +456,7 @@
     "macd_hist": 1.545,
     "vol_ratio": 1.24,
     "high20_prev": 109.5,
-    "vwap": 95.94,
+    "vwap": 95.73,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -498,7 +498,7 @@
     "macd_hist": 1.516,
     "vol_ratio": 1.29,
     "high20_prev": 91.7,
-    "vwap": 72.71,
+    "vwap": 72.41,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -541,7 +541,7 @@
     "macd_hist": 2.042,
     "vol_ratio": 0.95,
     "high20_prev": 136.5,
-    "vwap": 113.71,
+    "vwap": 113.37,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -584,7 +584,7 @@
     "macd_hist": 3.629,
     "vol_ratio": 1.42,
     "high20_prev": 260.0,
-    "vwap": 200.81,
+    "vwap": 200.5,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -627,7 +627,7 @@
     "macd_hist": 1.872,
     "vol_ratio": 1.54,
     "high20_prev": 109.0,
-    "vwap": 93.69,
+    "vwap": 93.44,
     "score": 3,
     "reasons": [
      "量能放大 1.5 倍",
@@ -671,7 +671,7 @@
     "macd_hist": 0.15,
     "vol_ratio": 0.69,
     "high20_prev": 10.93,
-    "vwap": 9.21,
+    "vwap": 9.2,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -714,7 +714,7 @@
     "macd_hist": 0.813,
     "vol_ratio": 0.49,
     "high20_prev": 104.4,
-    "vwap": 98.44,
+    "vwap": 98.36,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -757,7 +757,7 @@
     "macd_hist": 0.546,
     "vol_ratio": 0.74,
     "high20_prev": 60.3,
-    "vwap": 57.17,
+    "vwap": 57.06,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -800,7 +800,7 @@
     "macd_hist": 0.45,
     "vol_ratio": 0.79,
     "high20_prev": 33.2,
-    "vwap": 28.55,
+    "vwap": 28.52,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -843,7 +843,7 @@
     "macd_hist": 0.245,
     "vol_ratio": 0.89,
     "high20_prev": 77.6,
-    "vwap": 69.5,
+    "vwap": 69.47,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
