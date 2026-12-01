@@ -1,7 +1,7 @@
 {
  "us": {
   "mode": "us_post",
-  "time": "2026-12-02 05:46",
+  "time": "2026-12-02 06:01",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -23,7 +23,7 @@
     "macd_hist": 1.075,
     "vol_ratio": 0.64,
     "high20_prev": 288.82,
-    "vwap": 274.48,
+    "vwap": 274.41,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -64,9 +64,9 @@
     "k": 66.0,
     "d": 64.0,
     "macd_hist": -0.176,
-    "vol_ratio": 0.73,
+    "vol_ratio": 0.74,
     "high20_prev": 360.83,
-    "vwap": 350.98,
+    "vwap": 350.88,
     "score": 0,
     "reasons": [],
     "blockers": [],
@@ -104,7 +104,7 @@
     "macd_hist": 1.346,
     "vol_ratio": 0.63,
     "high20_prev": 209.98,
-    "vwap": 157.35,
+    "vwap": 157.47,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -146,9 +146,9 @@
     "k": 62.0,
     "d": 51.0,
     "macd_hist": 4.861,
-    "vol_ratio": 0.78,
+    "vol_ratio": 0.81,
     "high20_prev": 257.49,
-    "vwap": 226.81,
+    "vwap": 226.49,
     "score": 1,
     "reasons": [
      "KD 低檔黃金交叉（K=62）"
@@ -188,7 +188,7 @@
     "k": 64.0,
     "d": 49.0,
     "macd_hist": -0.966,
-    "vol_ratio": 0.78,
+    "vol_ratio": 0.8,
     "high20_prev": 317.2,
     "vwap": 293.7,
     "score": 1,
@@ -230,9 +230,9 @@
     "k": 59.0,
     "d": 49.0,
     "macd_hist": 0.429,
-    "vol_ratio": 0.81,
+    "vol_ratio": 0.82,
     "high20_prev": 147.6,
-    "vwap": 138.35,
+    "vwap": 138.32,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
