@@ -259,29 +259,29 @@
  },
  "tw": {
   "mode": "tw_intraday",
-  "time": "2026-12-02 11:30",
+  "time": "2026-12-02 11:45",
   "stocks": [
    {
     "symbol": "5465.TWO",
     "name": "富驊",
     "holding": false,
     "ma20_cross": null,
-    "price": 27.3,
-    "change_pct": -1.27,
+    "price": 27.35,
+    "change_pct": -1.08,
     "date": "2026-12-02",
     "is_today": true,
-    "ma5": 26.59,
+    "ma5": 26.6,
     "ma10": 26.18,
     "ma20": 29.18,
     "ma60": 31.38,
-    "above_ma20_pct": -6.4,
+    "above_ma20_pct": -6.3,
     "rsi": 43.0,
     "k": 48.0,
     "d": 33.0,
-    "macd_hist": -0.091,
-    "vol_ratio": 0.59,
+    "macd_hist": -0.088,
+    "vol_ratio": 0.58,
     "high20_prev": 36.55,
-    "vwap": 27.44,
+    "vwap": 27.43,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -301,7 +301,7 @@
      25.55,
      26.3,
      27.65,
-     27.3
+     27.35
     ]
    },
    {
@@ -309,22 +309,22 @@
     "name": "主動中信台灣收益",
     "holding": false,
     "ma20_cross": "down",
-    "price": 6.93,
-    "change_pct": -4.15,
+    "price": 6.94,
+    "change_pct": -4.01,
     "date": "2026-12-02",
     "is_today": true,
     "ma5": 6.91,
     "ma10": 6.59,
     "ma20": 6.96,
     "ma60": 8.64,
-    "above_ma20_pct": -0.4,
-    "rsi": 44.0,
-    "k": 72.0,
+    "above_ma20_pct": -0.2,
+    "rsi": 45.0,
+    "k": 73.0,
     "d": 59.0,
     "macd_hist": 0.126,
-    "vol_ratio": 0.97,
+    "vol_ratio": 0.98,
     "high20_prev": 8.08,
-    "vwap": 7.08,
+    "vwap": 7.06,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -344,7 +344,7 @@
      6.62,
      7.04,
      7.23,
-     6.93
+     6.94
     ]
    },
    {
@@ -365,9 +365,9 @@
     "k": 62.0,
     "d": 47.0,
     "macd_hist": -0.119,
-    "vol_ratio": 1.63,
+    "vol_ratio": 1.56,
     "high20_prev": 89.5,
-    "vwap": 69.01,
+    "vwap": 68.83,
     "score": 3,
     "reasons": [
      "量能放大 1.6 倍",
@@ -409,9 +409,9 @@
     "k": 58.0,
     "d": 46.0,
     "macd_hist": 0.21,
-    "vol_ratio": 0.78,
+    "vol_ratio": 0.75,
     "high20_prev": 31.5,
-    "vwap": 26.81,
+    "vwap": 26.75,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -453,9 +453,9 @@
     "k": 62.0,
     "d": 51.0,
     "macd_hist": 1.746,
-    "vol_ratio": 0.98,
+    "vol_ratio": 0.95,
     "high20_prev": 107.5,
-    "vwap": 95.27,
+    "vwap": 95.1,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -482,29 +482,28 @@
     "symbol": "6182.TWO",
     "name": "合晶",
     "holding": false,
-    "ma20_cross": "down",
-    "price": 70.3,
-    "change_pct": -2.77,
+    "ma20_cross": null,
+    "price": 70.6,
+    "change_pct": -2.35,
     "date": "2026-12-02",
     "is_today": true,
-    "ma5": 67.8,
-    "ma10": 64.13,
-    "ma20": 70.38,
-    "ma60": 98.3,
-    "above_ma20_pct": -0.1,
-    "rsi": 43.0,
+    "ma5": 67.86,
+    "ma10": 64.16,
+    "ma20": 70.39,
+    "ma60": 98.31,
+    "above_ma20_pct": 0.3,
+    "rsi": 44.0,
     "k": 66.0,
     "d": 50.0,
-    "macd_hist": 1.848,
-    "vol_ratio": 1.31,
+    "macd_hist": 1.867,
+    "vol_ratio": 1.26,
     "high20_prev": 87.8,
-    "vwap": 72.46,
+    "vwap": 72.3,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
-     "股價在月線之下",
      "月線往下彎"
     ],
     "candidate": false,
@@ -518,7 +517,7 @@
      63.3,
      69.0,
      72.3,
-     70.3
+     70.6
     ]
    },
    {
@@ -526,22 +525,22 @@
     "name": "富鼎",
     "holding": false,
     "ma20_cross": "down",
-    "price": 110.5,
-    "change_pct": -2.64,
+    "price": 110.0,
+    "change_pct": -3.08,
     "date": "2026-12-02",
     "is_today": true,
-    "ma5": 107.3,
-    "ma10": 102.92,
-    "ma20": 110.89,
-    "ma60": 147.83,
-    "above_ma20_pct": -0.3,
+    "ma5": 107.2,
+    "ma10": 102.87,
+    "ma20": 110.86,
+    "ma60": 147.82,
+    "above_ma20_pct": -0.8,
     "rsi": 44.0,
     "k": 68.0,
     "d": 54.0,
-    "macd_hist": 2.442,
-    "vol_ratio": 0.96,
+    "macd_hist": 2.41,
+    "vol_ratio": 0.93,
     "high20_prev": 133.0,
-    "vwap": 112.58,
+    "vwap": 112.41,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -561,7 +560,7 @@
      100.5,
      108.0,
      113.5,
-     110.5
+     110.0
     ]
    },
    {
@@ -569,22 +568,22 @@
     "name": "京元電子",
     "holding": false,
     "ma20_cross": null,
-    "price": 195.0,
-    "change_pct": -2.5,
+    "price": 195.5,
+    "change_pct": -2.25,
     "date": "2026-12-02",
     "is_today": true,
-    "ma5": 192.3,
-    "ma10": 179.65,
-    "ma20": 194.47,
-    "ma60": 250.88,
-    "above_ma20_pct": 0.3,
+    "ma5": 192.4,
+    "ma10": 179.7,
+    "ma20": 194.5,
+    "ma60": 250.89,
+    "above_ma20_pct": 0.5,
     "rsi": 45.0,
     "k": 75.0,
     "d": 61.0,
-    "macd_hist": 4.288,
-    "vol_ratio": 0.86,
+    "macd_hist": 4.32,
+    "vol_ratio": 0.84,
     "high20_prev": 256.5,
-    "vwap": 201.24,
+    "vwap": 200.73,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -603,7 +602,7 @@
      184.0,
      194.5,
      200.0,
-     195.0
+     195.5
     ]
    },
    {
@@ -611,22 +610,22 @@
     "name": "凱美",
     "holding": false,
     "ma20_cross": null,
-    "price": 92.7,
-    "change_pct": -1.28,
+    "price": 92.4,
+    "change_pct": -1.6,
     "date": "2026-12-02",
     "is_today": true,
-    "ma5": 88.08,
-    "ma10": 81.95,
-    "ma20": 87.33,
+    "ma5": 88.02,
+    "ma10": 81.92,
+    "ma20": 87.32,
     "ma60": 109.31,
-    "above_ma20_pct": 6.1,
+    "above_ma20_pct": 5.8,
     "rsi": 49.0,
     "k": 76.0,
     "d": 61.0,
-    "macd_hist": 2.327,
-    "vol_ratio": 1.37,
+    "macd_hist": 2.308,
+    "vol_ratio": 1.34,
     "high20_prev": 104.5,
-    "vwap": 95.41,
+    "vwap": 95.15,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -645,7 +644,7 @@
      82.6,
      89.3,
      93.9,
-     92.7
+     92.4
     ]
    },
    {
@@ -668,7 +667,7 @@
     "macd_hist": 0.188,
     "vol_ratio": 0.91,
     "high20_prev": 10.84,
-    "vwap": 9.14,
+    "vwap": 9.11,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -696,22 +695,22 @@
     "name": "元大台灣50",
     "holding": true,
     "ma20_cross": null,
-    "price": 97.55,
-    "change_pct": -0.41,
+    "price": 97.5,
+    "change_pct": -0.46,
     "date": "2026-12-02",
     "is_today": true,
-    "ma5": 95.53,
-    "ma10": 92.53,
+    "ma5": 95.52,
+    "ma10": 92.52,
     "ma20": 95.16,
     "ma60": 104.72,
     "above_ma20_pct": 2.5,
     "rsi": 50.0,
     "k": 76.0,
     "d": 63.0,
-    "macd_hist": 1.008,
-    "vol_ratio": 0.47,
+    "macd_hist": 1.005,
+    "vol_ratio": 0.46,
     "high20_prev": 104.4,
-    "vwap": 98.64,
+    "vwap": 98.54,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -730,7 +729,7 @@
      92.4,
      96.9,
      97.95,
-     97.55
+     97.5
     ]
    },
    {
@@ -751,9 +750,9 @@
     "k": 77.0,
     "d": 63.0,
     "macd_hist": 0.663,
-    "vol_ratio": 0.59,
+    "vol_ratio": 0.57,
     "high20_prev": 60.3,
-    "vwap": 57.08,
+    "vwap": 57.04,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -780,22 +779,22 @@
     "name": "元大台灣50正2",
     "holding": true,
     "ma20_cross": null,
-    "price": 28.08,
-    "change_pct": -0.92,
+    "price": 28.04,
+    "change_pct": -1.06,
     "date": "2026-12-02",
     "is_today": true,
-    "ma5": 27.01,
+    "ma5": 27.0,
     "ma10": 25.41,
     "ma20": 27.29,
     "ma60": 33.99,
-    "above_ma20_pct": 2.9,
+    "above_ma20_pct": 2.7,
     "rsi": 48.0,
     "k": 73.0,
     "d": 58.0,
-    "macd_hist": 0.57,
+    "macd_hist": 0.567,
     "vol_ratio": 0.97,
     "high20_prev": 33.2,
-    "vwap": 28.67,
+    "vwap": 28.62,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -815,7 +814,7 @@
      25.4,
      27.73,
      28.34,
-     28.08
+     28.04
     ]
    },
    {
@@ -823,22 +822,22 @@
     "name": "國泰費城半導體",
     "holding": true,
     "ma20_cross": null,
-    "price": 70.0,
-    "change_pct": 1.01,
+    "price": 69.75,
+    "change_pct": 0.65,
     "date": "2026-12-02",
     "is_today": true,
-    "ma5": 68.24,
-    "ma10": 67.86,
-    "ma20": 70.08,
-    "ma60": 79.52,
-    "above_ma20_pct": -0.1,
-    "rsi": 46.0,
+    "ma5": 68.19,
+    "ma10": 67.84,
+    "ma20": 70.07,
+    "ma60": 79.51,
+    "above_ma20_pct": -0.5,
+    "rsi": 45.0,
     "k": 50.0,
     "d": 41.0,
-    "macd_hist": 0.448,
-    "vol_ratio": 0.9,
+    "macd_hist": 0.432,
+    "vol_ratio": 0.93,
     "high20_prev": 77.6,
-    "vwap": 70.69,
+    "vwap": 70.57,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -859,7 +858,7 @@
      67.45,
      68.6,
      69.3,
-     70.0
+     69.75
     ]
    }
   ]
