@@ -1,7 +1,7 @@
 {
  "us": {
-  "mode": "us_intraday",
-  "time": "2026-12-03 05:01",
+  "mode": "us_post",
+  "time": "2026-12-03 05:16",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -21,9 +21,9 @@
     "k": 73.0,
     "d": 57.0,
     "macd_hist": 1.482,
-    "vol_ratio": 0.54,
+    "vol_ratio": 0.55,
     "high20_prev": 288.82,
-    "vwap": 274.41,
+    "vwap": 274.63,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -64,9 +64,9 @@
     "k": 62.0,
     "d": 63.0,
     "macd_hist": -0.387,
-    "vol_ratio": 0.59,
+    "vol_ratio": 0.62,
     "high20_prev": 360.83,
-    "vwap": 351.35,
+    "vwap": 351.26,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -104,13 +104,12 @@
     "k": 58.0,
     "d": 51.0,
     "macd_hist": 1.597,
-    "vol_ratio": 0.52,
+    "vol_ratio": 0.54,
     "high20_prev": 209.14,
-    "vwap": 151.43,
-    "score": 2,
+    "vwap": 151.58,
+    "score": 1,
     "reasons": [
-     "MACD 柱翻正",
-     "盤中站上均價線"
+     "MACD 柱翻正"
     ],
     "blockers": [
      "股價在月線之下",
@@ -151,10 +150,9 @@
     "vol_ratio": 1.65,
     "high20_prev": 249.5,
     "vwap": 204.35,
-    "score": 2,
+    "score": 1,
     "reasons": [
-     "量能放大 1.6 倍",
-     "盤中站上均價線"
+     "量能放大 1.7 倍"
     ],
     "blockers": [
      "股價在月線之下",
@@ -192,9 +190,9 @@
     "k": 66.0,
     "d": 55.0,
     "macd_hist": -0.652,
-    "vol_ratio": 0.58,
+    "vol_ratio": 0.64,
     "high20_prev": 317.2,
-    "vwap": 287.71,
+    "vwap": 287.29,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -235,14 +233,13 @@
     "k": 65.0,
     "d": 55.0,
     "macd_hist": 0.816,
-    "vol_ratio": 0.53,
+    "vol_ratio": 0.54,
     "high20_prev": 147.6,
-    "vwap": 138.66,
-    "score": 3,
+    "vwap": 138.6,
+    "score": 2,
     "reasons": [
      "MACD 柱翻正",
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
      "月線往下彎"
