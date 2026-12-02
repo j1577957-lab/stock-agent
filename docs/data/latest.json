@@ -259,7 +259,7 @@
  },
  "tw": {
   "mode": "tw_post",
-  "time": "2026-12-02 15:15",
+  "time": "2026-12-02 15:30",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -322,7 +322,7 @@
     "k": 71.0,
     "d": 58.0,
     "macd_hist": 0.121,
-    "vol_ratio": 0.85,
+    "vol_ratio": 0.86,
     "high20_prev": 8.08,
     "vwap": 7.01,
     "score": 0,
@@ -365,7 +365,7 @@
     "macd_hist": -0.132,
     "vol_ratio": 1.25,
     "high20_prev": 89.5,
-    "vwap": 67.04,
+    "vwap": 68.11,
     "score": 2,
     "reasons": [
      "KD 低檔黃金交叉（K=62）",
@@ -495,7 +495,7 @@
     "macd_hist": 1.873,
     "vol_ratio": 1.09,
     "high20_prev": 87.8,
-    "vwap": 71.83,
+    "vwap": 71.55,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -664,7 +664,7 @@
     "macd_hist": 0.186,
     "vol_ratio": 0.83,
     "high20_prev": 10.84,
-    "vwap": 9.12,
+    "vwap": 9.11,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -747,7 +747,7 @@
     "k": 77.0,
     "d": 63.0,
     "macd_hist": 0.663,
-    "vol_ratio": 0.49,
+    "vol_ratio": 0.5,
     "high20_prev": 60.3,
     "vwap": 57.09,
     "score": 1,
@@ -791,7 +791,7 @@
     "macd_hist": 0.561,
     "vol_ratio": 0.85,
     "high20_prev": 33.2,
-    "vwap": 28.33,
+    "vwap": 28.39,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
