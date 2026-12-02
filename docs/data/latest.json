@@ -1,29 +1,29 @@
 {
  "us": {
   "mode": "us_intraday",
-  "time": "2026-12-03 03:16",
+  "time": "2026-12-03 03:31",
   "stocks": [
    {
     "symbol": "QQQM",
     "name": "Invesco 那斯達克100 ETF",
     "holding": false,
     "ma20_cross": null,
-    "price": 275.23,
-    "change_pct": -0.22,
+    "price": 275.03,
+    "change_pct": -0.3,
     "date": "2026-12-02",
     "is_today": true,
-    "ma5": 270.21,
-    "ma10": 267.02,
-    "ma20": 272.01,
+    "ma5": 270.17,
+    "ma10": 267.0,
+    "ma20": 272.0,
     "ma60": 290.02,
-    "above_ma20_pct": 1.2,
+    "above_ma20_pct": 1.1,
     "rsi": 49.0,
     "k": 74.0,
-    "d": 58.0,
-    "macd_hist": 1.538,
-    "vol_ratio": 0.52,
+    "d": 57.0,
+    "macd_hist": 1.525,
+    "vol_ratio": 0.51,
     "high20_prev": 288.82,
-    "vwap": 273.94,
+    "vwap": 274.37,
     "score": 3,
     "reasons": [
      "MACD 柱翻正",
@@ -44,7 +44,7 @@
      268.05,
      270.85,
      275.85,
-     275.23
+     275.03
     ]
    },
    {
@@ -67,7 +67,7 @@
     "macd_hist": -0.321,
     "vol_ratio": 0.35,
     "high20_prev": 360.83,
-    "vwap": 351.21,
+    "vwap": 351.19,
     "score": 1,
     "reasons": [
      "盤中站上均價線"
@@ -92,22 +92,22 @@
     "name": "NVIDIA",
     "holding": false,
     "ma20_cross": null,
-    "price": 153.35,
-    "change_pct": -2.12,
+    "price": 152.92,
+    "change_pct": -2.39,
     "date": "2026-12-02",
     "is_today": true,
-    "ma5": 152.47,
-    "ma10": 150.53,
-    "ma20": 161.78,
+    "ma5": 152.39,
+    "ma10": 150.48,
+    "ma20": 161.76,
     "ma60": 201.55,
-    "above_ma20_pct": -5.2,
+    "above_ma20_pct": -5.5,
     "rsi": 40.0,
     "k": 59.0,
     "d": 51.0,
-    "macd_hist": 1.702,
-    "vol_ratio": 0.53,
+    "macd_hist": 1.674,
+    "vol_ratio": 0.52,
     "high20_prev": 209.14,
-    "vwap": 151.3,
+    "vwap": 151.38,
     "score": 3,
     "reasons": [
      "MACD 柱翻正",
@@ -129,7 +129,7 @@
      150.49,
      152.55,
      156.67,
-     153.35
+     152.92
     ]
    },
    {
@@ -137,22 +137,22 @@
     "name": "Astera Labs",
     "holding": false,
     "ma20_cross": "down",
-    "price": 207.88,
-    "change_pct": -8.15,
+    "price": 208.1,
+    "change_pct": -8.05,
     "date": "2026-12-02",
     "is_today": true,
-    "ma5": 210.13,
-    "ma10": 207.28,
-    "ma20": 209.69,
+    "ma5": 210.17,
+    "ma10": 207.3,
+    "ma20": 209.7,
     "ma60": 276.68,
-    "above_ma20_pct": -0.9,
+    "above_ma20_pct": -0.8,
     "rsi": 45.0,
     "k": 60.0,
     "d": 54.0,
-    "macd_hist": 4.515,
-    "vol_ratio": 1.45,
+    "macd_hist": 4.529,
+    "vol_ratio": 1.41,
     "high20_prev": 249.5,
-    "vwap": 201.98,
+    "vwap": 202.12,
     "score": 1,
     "reasons": [
      "盤中站上均價線"
@@ -172,7 +172,7 @@
      206.84,
      219.25,
      226.33,
-     207.88
+     208.1
     ]
    },
    {
@@ -180,22 +180,22 @@
     "name": "Texas Instruments",
     "holding": false,
     "ma20_cross": "down",
-    "price": 287.72,
-    "change_pct": -2.47,
+    "price": 286.92,
+    "change_pct": -2.74,
     "date": "2026-12-02",
     "is_today": true,
-    "ma5": 283.84,
-    "ma10": 281.08,
-    "ma20": 289.5,
-    "ma60": 284.62,
-    "above_ma20_pct": -0.6,
+    "ma5": 283.68,
+    "ma10": 281.0,
+    "ma20": 289.46,
+    "ma60": 284.6,
+    "above_ma20_pct": -0.9,
     "rsi": 50.0,
     "k": 68.0,
     "d": 55.0,
-    "macd_hist": -0.469,
-    "vol_ratio": 0.39,
+    "macd_hist": -0.52,
+    "vol_ratio": 0.38,
     "high20_prev": 317.2,
-    "vwap": 287.75,
+    "vwap": 288.08,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -215,7 +215,7 @@
      281.85,
      284.44,
      295.0,
-     287.72
+     286.92
     ]
    },
    {
@@ -223,8 +223,8 @@
     "name": "SpaceX",
     "holding": false,
     "ma20_cross": null,
-    "price": 139.74,
-    "change_pct": 1.63,
+    "price": 139.73,
+    "change_pct": 1.62,
     "date": "2026-12-02",
     "is_today": true,
     "ma5": 135.24,
@@ -236,9 +236,9 @@
     "k": 65.0,
     "d": 55.0,
     "macd_hist": 0.807,
-    "vol_ratio": 0.51,
+    "vol_ratio": 0.5,
     "high20_prev": 147.6,
-    "vwap": 138.0,
+    "vwap": 138.06,
     "score": 3,
     "reasons": [
      "MACD 柱翻正",
@@ -259,7 +259,7 @@
      133.59,
      137.92,
      137.5,
-     139.74
+     139.73
     ]
    }
   ]
