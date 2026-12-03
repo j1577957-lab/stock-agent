@@ -262,7 +262,7 @@
  },
  "tw": {
   "mode": "tw_pre",
-  "time": "2026-12-03 08:30",
+  "time": "2026-12-03 08:45",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -665,7 +665,7 @@
     "k": 71.0,
     "d": 57.0,
     "macd_hist": 0.183,
-    "vol_ratio": 0.74,
+    "vol_ratio": 1.21,
     "high20_prev": 10.84,
     "vwap": null,
     "score": 2,
@@ -792,12 +792,11 @@
     "k": 72.0,
     "d": 58.0,
     "macd_hist": 0.554,
-    "vol_ratio": 1.72,
+    "vol_ratio": 0.76,
     "high20_prev": 33.2,
     "vwap": null,
-    "score": 3,
+    "score": 2,
     "reasons": [
-     "量能放大 1.7 倍",
      "MACD 柱翻正",
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
