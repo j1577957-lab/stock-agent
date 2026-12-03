@@ -3,17 +3,11 @@
     "eng": "idle",
     "cal": "idle",
     "mail": "idle",
-    "stock": "busy",
+    "stock": "error",
     "shop": "off",
     "crawl": "idle"
   },
   "radio": [
-    {
-      "id": 2268,
-      "who": "策略技師",
-      "tech": "stock",
-      "msg": "12/03 06:16｜⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
-    },
     {
       "id": 2269,
       "who": "策略技師",
@@ -607,19 +601,23 @@
       "who": "爬蟲技師",
       "tech": "crawl",
       "msg": "12/04 06:19｜主動ETF：29 檔，被加碼 63 檔股票（創意×5、台達電×4、旺矽×4、富喬×3、景碩×3）"
+    },
+    {
+      "id": 2368,
+      "who": "策略技師",
+      "tech": "stock",
+      "msg": "12/04 06:31｜⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
     }
   ],
   "meta": {
     "stock": {
-      "last_done": "2026-12-04T06:16:08+08:00",
-      "last_msg": "⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets",
-      "since": "2026-12-04T06:30:50+08:00",
-      "task": "美股盤後報告"
+      "last_done": "2026-12-04T06:31:13+08:00",
+      "last_msg": "⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
     },
     "crawl": {
       "last_done": "2026-12-04T06:19:26+08:00",
       "last_msg": "主動ETF：29 檔，被加碼 63 檔股票（創意×5、台達電×4、旺矽×4、富喬×3、景碩×3）"
     }
   },
-  "updated": "2026-12-04T06:30:50+08:00"
+  "updated": "2026-12-04T06:31:13+08:00"
 }
