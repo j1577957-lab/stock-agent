@@ -1,7 +1,7 @@
 {
  "us": {
-  "mode": "us_intraday",
-  "time": "2026-12-04 05:01",
+  "mode": "us_post",
+  "time": "2026-12-04 05:16",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -21,13 +21,12 @@
     "k": 81.0,
     "d": 65.0,
     "macd_hist": 1.878,
-    "vol_ratio": 0.68,
+    "vol_ratio": 0.71,
     "high20_prev": 288.82,
-    "vwap": 276.41,
-    "score": 2,
+    "vwap": 276.8,
+    "score": 1,
     "reasons": [
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
      "月線往下彎"
@@ -64,13 +63,11 @@
     "k": 52.0,
     "d": 60.0,
     "macd_hist": -0.789,
-    "vol_ratio": 0.66,
+    "vol_ratio": 0.69,
     "high20_prev": 360.83,
-    "vwap": 345.82,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "vwap": 345.66,
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下"
     ],
@@ -106,13 +103,11 @@
     "k": 57.0,
     "d": 53.0,
     "macd_hist": 1.738,
-    "vol_ratio": 0.68,
+    "vol_ratio": 0.7,
     "high20_prev": 206.79,
-    "vwap": 150.17,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "vwap": 149.77,
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -152,10 +147,9 @@
     "vol_ratio": 0.72,
     "high20_prev": 240.05,
     "vwap": 214.96,
-    "score": 2,
+    "score": 1,
     "reasons": [
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
      "月線往下彎"
@@ -192,14 +186,13 @@
     "k": 75.0,
     "d": 62.0,
     "macd_hist": 0.219,
-    "vol_ratio": 0.57,
+    "vol_ratio": 0.59,
     "high20_prev": 317.2,
     "vwap": 291.77,
-    "score": 3,
+    "score": 2,
     "reasons": [
      "MACD 柱翻正",
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
      "月線往下彎"
@@ -236,9 +229,9 @@
     "k": 73.0,
     "d": 61.0,
     "macd_hist": 0.973,
-    "vol_ratio": 0.64,
+    "vol_ratio": 0.65,
     "high20_prev": 147.6,
-    "vwap": 139.33,
+    "vwap": 139.5,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
