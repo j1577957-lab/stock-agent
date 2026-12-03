@@ -261,8 +261,8 @@
   ]
  },
  "tw": {
-  "mode": "tw_pre",
-  "time": "2026-12-03 08:45",
+  "mode": "tw_intraday",
+  "time": "2026-12-03 09:00",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -291,7 +291,8 @@
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -332,7 +333,8 @@
     "reasons": [],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -375,7 +377,8 @@
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -419,7 +422,8 @@
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -462,7 +466,8 @@
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -504,7 +509,8 @@
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -547,7 +553,8 @@
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -589,7 +596,8 @@
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -631,7 +639,8 @@
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -665,7 +674,7 @@
     "k": 71.0,
     "d": 57.0,
     "macd_hist": 0.183,
-    "vol_ratio": 1.21,
+    "vol_ratio": 0.74,
     "high20_prev": 10.84,
     "vwap": null,
     "score": 2,
@@ -674,7 +683,8 @@
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -716,7 +726,8 @@
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -758,7 +769,8 @@
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -792,16 +804,18 @@
     "k": 72.0,
     "d": 58.0,
     "macd_hist": 0.554,
-    "vol_ratio": 0.76,
+    "vol_ratio": 1.72,
     "high20_prev": 33.2,
     "vwap": null,
-    "score": 2,
+    "score": 3,
     "reasons": [
+     "量能放大 1.7 倍",
      "MACD 柱翻正",
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -845,7 +859,8 @@
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
