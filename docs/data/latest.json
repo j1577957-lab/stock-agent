@@ -257,7 +257,7 @@
  },
  "tw": {
   "mode": "tw_post",
-  "time": "2026-12-04 14:15",
+  "time": "2026-12-04 14:30",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -279,7 +279,7 @@
     "macd_hist": 0.206,
     "vol_ratio": 0.35,
     "high20_prev": 36.55,
-    "vwap": 28.2,
+    "vwap": 28.24,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -363,7 +363,7 @@
     "macd_hist": 0.331,
     "vol_ratio": 0.77,
     "high20_prev": 89.5,
-    "vwap": 67.46,
+    "vwap": 67.6,
     "score": 1,
     "reasons": [
      "MACD 柱翻正"
@@ -405,7 +405,7 @@
     "macd_hist": 0.306,
     "vol_ratio": 0.48,
     "high20_prev": 31.5,
-    "vwap": 26.18,
+    "vwap": 26.23,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -446,7 +446,7 @@
     "macd_hist": 1.858,
     "vol_ratio": 0.63,
     "high20_prev": 107.5,
-    "vwap": 93.24,
+    "vwap": 93.4,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -487,7 +487,7 @@
     "macd_hist": 2.264,
     "vol_ratio": 0.85,
     "high20_prev": 87.8,
-    "vwap": 71.06,
+    "vwap": 71.26,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -528,7 +528,7 @@
     "macd_hist": 2.914,
     "vol_ratio": 0.48,
     "high20_prev": 133.0,
-    "vwap": 111.5,
+    "vwap": 111.65,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -568,7 +568,7 @@
     "macd_hist": 5.723,
     "vol_ratio": 1.33,
     "high20_prev": 235.0,
-    "vwap": 207.97,
+    "vwap": 208.4,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -610,7 +610,7 @@
     "macd_hist": 2.638,
     "vol_ratio": 0.77,
     "high20_prev": 103.5,
-    "vwap": 92.64,
+    "vwap": 92.97,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -650,7 +650,7 @@
     "macd_hist": 0.222,
     "vol_ratio": 0.71,
     "high20_prev": 10.84,
-    "vwap": 9.14,
+    "vwap": 9.15,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -690,7 +690,7 @@
     "macd_hist": 1.121,
     "vol_ratio": 0.34,
     "high20_prev": 104.4,
-    "vwap": 97.85,
+    "vwap": 97.93,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -730,7 +730,7 @@
     "macd_hist": 0.72,
     "vol_ratio": 0.51,
     "high20_prev": 60.3,
-    "vwap": 56.89,
+    "vwap": 56.94,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -770,7 +770,7 @@
     "macd_hist": 0.655,
     "vol_ratio": 0.68,
     "high20_prev": 33.2,
-    "vwap": 28.32,
+    "vwap": 27.96,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -810,7 +810,7 @@
     "macd_hist": 0.67,
     "vol_ratio": 1.07,
     "high20_prev": 77.6,
-    "vwap": 71.28,
+    "vwap": 71.48,
     "score": 0,
     "reasons": [],
     "blockers": [
