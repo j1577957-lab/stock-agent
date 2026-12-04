@@ -3,17 +3,11 @@
     "eng": "idle",
     "cal": "idle",
     "mail": "idle",
-    "stock": "busy",
+    "stock": "error",
     "shop": "off",
     "crawl": "idle"
   },
   "radio": [
-    {
-      "id": 2362,
-      "who": "策略技師",
-      "tech": "stock",
-      "msg": "12/04 05:31｜⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
-    },
     {
       "id": 2363,
       "who": "策略技師",
@@ -607,19 +601,23 @@
       "who": "策略技師",
       "tech": "stock",
       "msg": "12/05 06:31｜⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
+    },
+    {
+      "id": 2462,
+      "who": "策略技師",
+      "tech": "stock",
+      "msg": "12/05 06:46｜⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
     }
   ],
   "meta": {
     "stock": {
-      "last_done": "2026-12-05T06:31:10+08:00",
-      "last_msg": "⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets",
-      "since": "2026-12-05T06:45:50+08:00",
-      "task": "美股盤後報告"
+      "last_done": "2026-12-05T06:46:10+08:00",
+      "last_msg": "⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
     },
     "crawl": {
       "last_done": "2026-12-05T05:38:43+08:00",
       "last_msg": "主動ETF：29 檔，被加碼 20 檔股票（世芯-KY×3、穩懋×2、日月光投控×2、致茂×2、京元電子×2）"
     }
   },
-  "updated": "2026-12-05T06:45:50+08:00"
+  "updated": "2026-12-05T06:46:10+08:00"
 }
