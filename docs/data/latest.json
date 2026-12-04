@@ -1,7 +1,7 @@
 {
  "us": {
   "mode": "us_post",
-  "time": "2026-12-05 05:46",
+  "time": "2026-12-05 06:01",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -21,9 +21,9 @@
     "k": 77.0,
     "d": 69.0,
     "macd_hist": 1.618,
-    "vol_ratio": 0.77,
+    "vol_ratio": 0.78,
     "high20_prev": 286.41,
-    "vwap": 270.44,
+    "vwap": 270.6,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -64,7 +64,7 @@
     "macd_hist": -1.087,
     "vol_ratio": 0.75,
     "high20_prev": 360.83,
-    "vwap": 347.25,
+    "vwap": 347.82,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -102,9 +102,9 @@
     "k": 40.0,
     "d": 49.0,
     "macd_hist": 1.121,
-    "vol_ratio": 0.87,
+    "vol_ratio": 0.88,
     "high20_prev": 196.25,
-    "vwap": 138.5,
+    "vwap": 138.75,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -143,7 +143,7 @@
     "k": 61.0,
     "d": 59.0,
     "macd_hist": 3.946,
-    "vol_ratio": 0.97,
+    "vol_ratio": 0.98,
     "high20_prev": 240.05,
     "vwap": 201.23,
     "score": 0,
@@ -184,7 +184,7 @@
     "k": 74.0,
     "d": 66.0,
     "macd_hist": -0.025,
-    "vol_ratio": 0.73,
+    "vol_ratio": 0.76,
     "high20_prev": 316.97,
     "vwap": 284.27,
     "score": 0,
@@ -225,9 +225,9 @@
     "k": 71.0,
     "d": 64.0,
     "macd_hist": 0.618,
-    "vol_ratio": 0.7,
+    "vol_ratio": 0.71,
     "high20_prev": 147.6,
-    "vwap": 132.44,
+    "vwap": 132.02,
     "score": 0,
     "reasons": [],
     "blockers": [
