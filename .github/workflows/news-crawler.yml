@@ -26,7 +26,10 @@ jobs:
 
       - name: 檢查是否剛跑過
         id: gate
-        run: python -m agent.news --gate
+        run: |
+          # 排隊等前一個執行結束後，先拿最新資料再判斷，才看得出「剛剛已經跑過」
+          git pull -q --rebase || true
+          python -m agent.news --gate
 
       - name: 指揮站：爬蟲技師作業中
         if: steps.gate.outputs.run == 'true'
