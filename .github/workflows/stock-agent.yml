@@ -36,7 +36,10 @@ jobs:
 
       - name: 判斷現在要做什麼
         id: gate
-        run: python agent/clock.py "${{ github.event.inputs.mode }}"
+        run: |
+          # 排隊等前一個執行結束後，先拿最新資料再判斷，才看得出「剛剛已經跑過」
+          git pull -q --rebase || true
+          python agent/clock.py "${{ github.event.inputs.mode }}"
 
       - name: 指揮站：策略技師作業中
         if: steps.gate.outputs.mode != 'none'
