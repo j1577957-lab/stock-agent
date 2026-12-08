@@ -1,7 +1,7 @@
 {
  "us": {
-  "mode": "us_intraday",
-  "time": "2026-12-09 05:01",
+  "mode": "us_post",
+  "time": "2026-12-09 05:16",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -21,13 +21,11 @@
     "k": 67.0,
     "d": 68.0,
     "macd_hist": 0.992,
-    "vol_ratio": 0.67,
+    "vol_ratio": 0.69,
     "high20_prev": 286.41,
     "vwap": 266.58,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -64,13 +62,11 @@
     "k": 47.0,
     "d": 48.0,
     "macd_hist": -0.64,
-    "vol_ratio": 0.81,
+    "vol_ratio": 0.88,
     "high20_prev": 360.83,
     "vwap": 351.26,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [],
     "candidate": false,
     "recent_closes": [
@@ -104,7 +100,7 @@
     "k": 24.0,
     "d": 37.0,
     "macd_hist": -0.158,
-    "vol_ratio": 0.57,
+    "vol_ratio": 0.59,
     "high20_prev": 179.92,
     "vwap": 130.27,
     "score": 0,
@@ -186,7 +182,7 @@
     "k": 65.0,
     "d": 66.0,
     "macd_hist": -0.895,
-    "vol_ratio": 0.58,
+    "vol_ratio": 0.64,
     "high20_prev": 316.97,
     "vwap": 276.74,
     "score": 0,
@@ -227,13 +223,12 @@
     "k": 70.0,
     "d": 66.0,
     "macd_hist": 0.31,
-    "vol_ratio": 0.83,
+    "vol_ratio": 0.85,
     "high20_prev": 147.6,
     "vwap": 132.18,
-    "score": 2,
+    "score": 1,
     "reasons": [
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
      "股價在月線之下",
