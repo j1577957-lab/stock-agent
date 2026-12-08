@@ -251,7 +251,7 @@
  },
  "tw": {
   "mode": "tw_post",
-  "time": "2026-12-08 14:15",
+  "time": "2026-12-08 14:30",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -273,7 +273,7 @@
     "macd_hist": 0.272,
     "vol_ratio": 0.46,
     "high20_prev": 36.55,
-    "vwap": 27.77,
+    "vwap": 27.73,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -356,7 +356,7 @@
     "macd_hist": -0.371,
     "vol_ratio": 0.51,
     "high20_prev": 89.5,
-    "vwap": 58.42,
+    "vwap": 58.33,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -396,7 +396,7 @@
     "macd_hist": 0.178,
     "vol_ratio": 0.42,
     "high20_prev": 31.5,
-    "vwap": 24.92,
+    "vwap": 24.9,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -437,7 +437,7 @@
     "macd_hist": 1.38,
     "vol_ratio": 0.56,
     "high20_prev": 107.5,
-    "vwap": 88.17,
+    "vwap": 88.05,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -478,7 +478,7 @@
     "macd_hist": 1.455,
     "vol_ratio": 0.51,
     "high20_prev": 87.8,
-    "vwap": 63.02,
+    "vwap": 62.82,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -560,7 +560,7 @@
     "macd_hist": 3.247,
     "vol_ratio": 0.93,
     "high20_prev": 235.0,
-    "vwap": 174.82,
+    "vwap": 174.54,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -601,7 +601,7 @@
     "macd_hist": 1.652,
     "vol_ratio": 0.55,
     "high20_prev": 103.5,
-    "vwap": 84.58,
+    "vwap": 84.41,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -765,7 +765,7 @@
     "macd_hist": 0.306,
     "vol_ratio": 0.57,
     "high20_prev": 33.2,
-    "vwap": 24.61,
+    "vwap": 24.59,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -806,7 +806,7 @@
     "macd_hist": 0.428,
     "vol_ratio": 0.57,
     "high20_prev": 77.6,
-    "vwap": 66.61,
+    "vwap": 66.37,
     "score": 0,
     "reasons": [],
     "blockers": [
