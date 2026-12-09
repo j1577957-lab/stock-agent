@@ -1,7 +1,7 @@
 {
  "us": {
-  "mode": "us_intraday",
-  "time": "2026-12-10 05:01",
+  "mode": "us_post",
+  "time": "2026-12-10 05:16",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -21,13 +21,11 @@
     "k": 59.0,
     "d": 65.0,
     "macd_hist": 0.993,
-    "vol_ratio": 1.0,
+    "vol_ratio": 1.01,
     "high20_prev": 286.41,
     "vwap": 268.32,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -64,13 +62,12 @@
     "k": 50.0,
     "d": 48.0,
     "macd_hist": -0.506,
-    "vol_ratio": 0.62,
+    "vol_ratio": 0.73,
     "high20_prev": 360.83,
     "vwap": 350.61,
-    "score": 2,
+    "score": 1,
     "reasons": [
-     "KD 低檔黃金交叉（K=50）",
-     "盤中站上均價線"
+     "KD 低檔黃金交叉（K=50）"
     ],
     "blockers": [],
     "candidate": false,
@@ -105,13 +102,11 @@
     "k": 22.0,
     "d": 32.0,
     "macd_hist": -0.115,
-    "vol_ratio": 0.6,
+    "vol_ratio": 0.62,
     "high20_prev": 177.54,
     "vwap": 132.11,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -148,13 +143,11 @@
     "k": 36.0,
     "d": 46.0,
     "macd_hist": 1.081,
-    "vol_ratio": 0.59,
+    "vol_ratio": 0.61,
     "high20_prev": 240.05,
     "vwap": 186.67,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -191,13 +184,11 @@
     "k": 61.0,
     "d": 64.0,
     "macd_hist": -0.441,
-    "vol_ratio": 0.6,
+    "vol_ratio": 0.7,
     "high20_prev": 316.97,
     "vwap": 281.16,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -234,13 +225,11 @@
     "k": 73.0,
     "d": 69.0,
     "macd_hist": 0.604,
-    "vol_ratio": 1.17,
+    "vol_ratio": 1.25,
     "high20_prev": 147.6,
     "vwap": 136.97,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "月線往下彎"
     ],
