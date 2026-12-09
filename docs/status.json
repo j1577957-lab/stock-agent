@@ -3,17 +3,11 @@
     "eng": "idle",
     "cal": "idle",
     "mail": "idle",
-    "stock": "busy",
+    "stock": "error",
     "shop": "off",
     "crawl": "idle"
   },
   "radio": [
-    {
-      "id": 2574,
-      "who": "策略技師",
-      "tech": "stock",
-      "msg": "12/08 08:46｜⚠️ tw_pre 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
-    },
     {
       "id": 2575,
       "who": "策略技師",
@@ -607,19 +601,23 @@
       "who": "策略技師",
       "tech": "stock",
       "msg": "12/09 08:31｜⚠️ tw_pre 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
+    },
+    {
+      "id": 2674,
+      "who": "策略技師",
+      "tech": "stock",
+      "msg": "12/09 08:46｜⚠️ tw_pre 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
     }
   ],
   "meta": {
     "stock": {
-      "last_done": "2026-12-09T08:31:32+08:00",
-      "last_msg": "⚠️ tw_pre 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets",
-      "since": "2026-12-09T08:45:36+08:00",
-      "task": "台股盤前報告"
+      "last_done": "2026-12-09T08:46:48+08:00",
+      "last_msg": "⚠️ tw_pre 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
     },
     "crawl": {
       "last_done": "2026-12-09T08:19:14+08:00",
       "last_msg": "主動ETF：29 檔，被加碼 30 檔股票（力旺×4、昇達科×3、世芯-KY×3、日月光投控×2、研華×2）"
     }
   },
-  "updated": "2026-12-09T08:45:36+08:00"
+  "updated": "2026-12-09T08:46:48+08:00"
 }
