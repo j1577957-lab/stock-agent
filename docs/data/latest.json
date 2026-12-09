@@ -1,31 +1,33 @@
 {
  "us": {
   "mode": "us_intraday",
-  "time": "2026-12-10 04:46",
+  "time": "2026-12-10 05:01",
   "stocks": [
    {
     "symbol": "QQQM",
     "name": "Invesco 那斯達克100 ETF",
     "holding": false,
     "ma20_cross": null,
-    "price": 267.16,
-    "change_pct": -0.14,
+    "price": 269.17,
+    "change_pct": 0.61,
     "date": "2026-12-09",
     "is_today": true,
-    "ma5": 269.26,
-    "ma10": 269.65,
-    "ma20": 270.31,
-    "ma60": 288.06,
-    "above_ma20_pct": -1.2,
-    "rsi": 44.0,
-    "k": 55.0,
-    "d": 64.0,
-    "macd_hist": 0.865,
-    "vol_ratio": 0.87,
+    "ma5": 269.66,
+    "ma10": 269.85,
+    "ma20": 270.41,
+    "ma60": 288.09,
+    "above_ma20_pct": -0.5,
+    "rsi": 46.0,
+    "k": 59.0,
+    "d": 65.0,
+    "macd_hist": 0.993,
+    "vol_ratio": 1.0,
     "high20_prev": 286.41,
-    "vwap": 267.68,
-    "score": 0,
-    "reasons": [],
+    "vwap": 268.32,
+    "score": 1,
+    "reasons": [
+     "盤中站上均價線"
+    ],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -41,35 +43,36 @@
      269.52,
      265.27,
      267.53,
-     267.16
+     269.17
     ]
    },
    {
     "symbol": "AAPL",
     "name": "Apple",
     "holding": false,
-    "ma20_cross": "down",
-    "price": 350.74,
-    "change_pct": -0.93,
+    "ma20_cross": null,
+    "price": 352.27,
+    "change_pct": -0.5,
     "date": "2026-12-09",
     "is_today": true,
-    "ma5": 349.39,
-    "ma10": 351.72,
-    "ma20": 351.8,
-    "ma60": 344.11,
-    "above_ma20_pct": -0.3,
-    "rsi": 52.0,
-    "k": 46.0,
-    "d": 47.0,
-    "macd_hist": -0.604,
-    "vol_ratio": 0.44,
+    "ma5": 349.7,
+    "ma10": 351.88,
+    "ma20": 351.88,
+    "ma60": 344.13,
+    "above_ma20_pct": 0.1,
+    "rsi": 53.0,
+    "k": 50.0,
+    "d": 48.0,
+    "macd_hist": -0.506,
+    "vol_ratio": 0.62,
     "high20_prev": 360.83,
-    "vwap": 351.36,
-    "score": 0,
-    "reasons": [],
-    "blockers": [
-     "股價在月線之下"
+    "vwap": 350.61,
+    "score": 2,
+    "reasons": [
+     "KD 低檔黃金交叉（K=50）",
+     "盤中站上均價線"
     ],
+    "blockers": [],
     "candidate": false,
     "recent_closes": [
      355.58,
@@ -81,7 +84,7 @@
      345.87,
      349.46,
      354.05,
-     350.74
+     352.27
     ]
    },
    {
@@ -89,24 +92,26 @@
     "name": "NVIDIA",
     "holding": false,
     "ma20_cross": null,
-    "price": 130.43,
-    "change_pct": 0.44,
+    "price": 132.82,
+    "change_pct": 2.28,
     "date": "2026-12-09",
     "is_today": true,
-    "ma5": 136.11,
-    "ma10": 144.13,
-    "ma20": 149.93,
-    "ma60": 194.81,
-    "above_ma20_pct": -13.0,
-    "rsi": 32.0,
-    "k": 20.0,
-    "d": 31.0,
-    "macd_hist": -0.268,
-    "vol_ratio": 0.54,
+    "ma5": 136.59,
+    "ma10": 144.37,
+    "ma20": 150.05,
+    "ma60": 194.85,
+    "above_ma20_pct": -11.5,
+    "rsi": 34.0,
+    "k": 22.0,
+    "d": 32.0,
+    "macd_hist": -0.115,
+    "vol_ratio": 0.6,
     "high20_prev": 177.54,
-    "vwap": 132.4,
-    "score": 0,
-    "reasons": [],
+    "vwap": 132.11,
+    "score": 1,
+    "reasons": [
+     "盤中站上均價線"
+    ],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -122,7 +127,7 @@
      138.81,
      130.87,
      129.86,
-     130.43
+     132.82
     ]
    },
    {
@@ -130,24 +135,26 @@
     "name": "Astera Labs",
     "holding": false,
     "ma20_cross": null,
-    "price": 185.82,
-    "change_pct": 2.55,
+    "price": 192.18,
+    "change_pct": 6.06,
     "date": "2026-12-09",
     "is_today": true,
-    "ma5": 194.51,
-    "ma10": 202.29,
-    "ma20": 206.97,
-    "ma60": 269.78,
-    "above_ma20_pct": -10.2,
-    "rsi": 41.0,
-    "k": 32.0,
-    "d": 45.0,
-    "macd_hist": 0.675,
-    "vol_ratio": 0.44,
+    "ma5": 195.78,
+    "ma10": 202.92,
+    "ma20": 207.29,
+    "ma60": 269.89,
+    "above_ma20_pct": -7.3,
+    "rsi": 43.0,
+    "k": 36.0,
+    "d": 46.0,
+    "macd_hist": 1.081,
+    "vol_ratio": 0.59,
     "high20_prev": 240.05,
-    "vwap": 186.3,
-    "score": 0,
-    "reasons": [],
+    "vwap": 186.67,
+    "score": 1,
+    "reasons": [
+     "盤中站上均價線"
+    ],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -163,7 +170,7 @@
      201.43,
      186.61,
      181.2,
-     185.82
+     192.18
     ]
    },
    {
@@ -171,24 +178,26 @@
     "name": "Texas Instruments",
     "holding": false,
     "ma20_cross": null,
-    "price": 279.06,
-    "change_pct": 1.05,
+    "price": 284.52,
+    "change_pct": 3.02,
     "date": "2026-12-09",
     "is_today": true,
-    "ma5": 281.27,
-    "ma10": 282.27,
-    "ma20": 286.51,
-    "ma60": 286.08,
-    "above_ma20_pct": -2.6,
-    "rsi": 47.0,
-    "k": 54.0,
-    "d": 62.0,
-    "macd_hist": -0.789,
-    "vol_ratio": 0.3,
+    "ma5": 282.36,
+    "ma10": 282.82,
+    "ma20": 286.78,
+    "ma60": 286.17,
+    "above_ma20_pct": -0.8,
+    "rsi": 49.0,
+    "k": 61.0,
+    "d": 64.0,
+    "macd_hist": -0.441,
+    "vol_ratio": 0.6,
     "high20_prev": 316.97,
-    "vwap": 280.45,
-    "score": 0,
-    "reasons": [],
+    "vwap": 281.16,
+    "score": 1,
+    "reasons": [
+     "盤中站上均價線"
+    ],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -204,7 +213,7 @@
      282.19,
      274.31,
      276.17,
-     279.06
+     284.52
     ]
    },
    {
@@ -212,22 +221,22 @@
     "name": "SpaceX",
     "holding": false,
     "ma20_cross": "up",
-    "price": 137.96,
-    "change_pct": 2.09,
+    "price": 137.98,
+    "change_pct": 2.11,
     "date": "2026-12-09",
     "is_today": true,
     "ma5": 134.41,
     "ma10": 134.84,
-    "ma20": 135.75,
+    "ma20": 135.76,
     "ma60": 145.03,
     "above_ma20_pct": 1.6,
     "rsi": 51.0,
     "k": 73.0,
     "d": 69.0,
-    "macd_hist": 0.603,
-    "vol_ratio": 1.1,
+    "macd_hist": 0.604,
+    "vol_ratio": 1.17,
     "high20_prev": 147.6,
-    "vwap": 137.07,
+    "vwap": 136.97,
     "score": 1,
     "reasons": [
      "盤中站上均價線"
@@ -246,7 +255,7 @@
      132.01,
      128.2,
      135.13,
-     137.96
+     137.98
     ]
    }
   ]
