@@ -1,7 +1,7 @@
 {
  "us": {
   "mode": "us_post",
-  "time": "2026-12-10 06:31",
+  "time": "2026-12-10 06:46",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -23,7 +23,7 @@
     "macd_hist": 0.993,
     "vol_ratio": 1.07,
     "high20_prev": 286.41,
-    "vwap": 268.32,
+    "vwap": 268.01,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -64,7 +64,7 @@
     "macd_hist": -0.506,
     "vol_ratio": 0.74,
     "high20_prev": 360.83,
-    "vwap": 350.61,
+    "vwap": 351.4,
     "score": 1,
     "reasons": [
      "KD 低檔黃金交叉（K=50）"
@@ -104,7 +104,7 @@
     "macd_hist": -0.115,
     "vol_ratio": 0.69,
     "high20_prev": 177.54,
-    "vwap": 132.11,
+    "vwap": 132.4,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -145,7 +145,7 @@
     "macd_hist": 1.081,
     "vol_ratio": 0.62,
     "high20_prev": 240.05,
-    "vwap": 186.67,
+    "vwap": 187.0,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -227,7 +227,7 @@
     "macd_hist": 0.604,
     "vol_ratio": 1.27,
     "high20_prev": 147.6,
-    "vwap": 136.97,
+    "vwap": 137.09,
     "score": 0,
     "reasons": [],
     "blockers": [
