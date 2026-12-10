@@ -82,28 +82,50 @@ def _run(client, kwargs: dict) -> tuple[str, str]:
     return "".join(texts).strip(), stop
 
 
-def _call(model: str, system: str, user: str, *, web: bool, max_tokens: int = 2000) -> str:
+ADVISOR_BETA = "advisor-tool-2026-03-01"
+
+
+def _call(model: str, system: str, user: str, *, web: bool, cfg: dict | None = None,
+          max_tokens: int = 2000) -> str:
+    """呼叫 Claude。若 config 有設顧問模型，執行者遇到難題會在同一次呼叫裡去問顧問。
+    出錯時依序退回：先拿掉顧問，再拿掉上網搜尋。"""
     client = _client()
+    ai = (cfg or {}).get("ai", {})
+    use_advisor = bool(ai.get("advisor_model"))
     use_web = web
-    for _ in range(2):
+    for _ in range(3):
         kwargs = dict(model=model, max_tokens=max_tokens, system=system,
                       messages=[{"role": "user", "content": user}])
+        tools = []
         if use_web:
-            kwargs["tools"] = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 3}]
+            tools.append({"type": "web_search_20250305", "name": "web_search", "max_uses": 3})
+        if use_advisor:
+            tools.append({"type": "advisor_20260301", "name": "advisor",
+                          "model": ai["advisor_model"], "max_uses": int(ai.get("advisor_max_uses", 2))})
+            kwargs["extra_headers"] = {"anthropic-beta": ADVISOR_BETA}
+        if tools:
+            kwargs["tools"] = tools
         try:
             text, stop = _run(client, kwargs)
         except Exception as e:
-            if not use_web:
-                raise AIUnavailable(_reason(e)) from e
-            print(f"  ! 上網搜尋功能失敗，改用不搜尋模式：{e}")
-            use_web = False
-            continue
+            if use_advisor:
+                print(f"  ! 顧問模式失敗，改成只用執行者：{e}")
+                use_advisor = False
+                continue
+            if use_web:
+                print(f"  ! 上網搜尋功能失敗，改用不搜尋模式：{e}")
+                use_web = False
+                continue
+            raise AIUnavailable(_reason(e)) from e
         if text:
             return text
-        print(f"  ! Claude 沒有回傳文字（stop_reason={stop}），改用不搜尋模式重試")
-        if not use_web:
+        print(f"  ! Claude 沒有回傳文字（stop_reason={stop}），簡化後重試")
+        if use_web:
+            use_web = False
+        elif use_advisor:
+            use_advisor = False
+        else:
             break
-        use_web = False
     return "（AI 這次沒有產生內容，請到 GitHub Actions 查看執行紀錄）"
 
 
@@ -114,7 +136,7 @@ def analyst_report(stock: dict, snap: dict, market: str, cfg: dict, dry: bool) -
             f"股票：{stock['name']}（{stock['symbol']}）\n"
             f"初篩通過理由：{', '.join(snap['reasons'])}\n"
             f"指標數據：{json.dumps(snap, ensure_ascii=False)}")
-    return _call(cfg["ai"]["analyst_model"], ANALYST_SYSTEM, user, web=cfg["ai"]["use_web_search"])
+    return _call(cfg["ai"]["analyst_model"], ANALYST_SYSTEM, user, web=cfg["ai"]["use_web_search"], cfg=cfg)
 
 
 def judge(stock: dict, snap: dict, report: str, cfg: dict, dry: bool) -> dict:
@@ -125,7 +147,7 @@ def judge(stock: dict, snap: dict, report: str, cfg: dict, dry: bool) -> dict:
                 "risks": ["這是模擬結果，沒有真的呼叫 AI"]}
     user = (f"股票：{stock['name']}（{stock['symbol']}）\n"
             f"原始指標：{json.dumps(snap, ensure_ascii=False)}\n\n分析師報告：\n{report}")
-    text = _call(cfg["ai"]["judge_model"], JUDGE_SYSTEM, user, web=False, max_tokens=1000)
+    text = _call(cfg["ai"]["judge_model"], JUDGE_SYSTEM, user, web=False, cfg=cfg, max_tokens=1000)
     m = re.search(r"\{.*\}", text, re.S)
     try:
         result = json.loads(m.group(0)) if m else {}
@@ -149,4 +171,4 @@ def brief(phase: str, market: str, snaps: list[dict], extra: str, cfg: dict, dry
     content = (PRE_CONTENT.format(market_hint=hint) if phase == "pre" else POST_CONTENT)
     system = BRIEF_SYSTEM.format(phase=f"{mkt}{phase_name}", content=content)
     user = f"自選股指標：{json.dumps(snaps, ensure_ascii=False)}\n{extra}"
-    return _call(cfg["ai"]["analyst_model"], system, user, web=cfg["ai"]["use_web_search"], max_tokens=3000)
+    return _call(cfg["ai"]["analyst_model"], system, user, web=cfg["ai"]["use_web_search"], cfg=cfg, max_tokens=3000)

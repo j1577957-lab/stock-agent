@@ -80,8 +80,11 @@ picks:
 
 # ---------- AI 設定 ----------
 ai:
-  analyst_model: "claude-sonnet-5-5"   # 分析 agent 用的模型
-  judge_model: "claude-sonnet-5-5"     # 判斷 agent 用的模型（想更嚴謹可改 claude-opus-5-5，較貴）
+  analyst_model: "claude-haiku-5-5"    # 分析 agent 用的模型（平常做事的「執行者」，便宜）
+  judge_model: "claude-haiku-5-5"      # 判斷 agent 用的模型（執行者）
+  # 顧問模式：執行者遇到難題時，會在同一次呼叫裡去問比較強的「顧問」模型
+  advisor_model: "claude-opus-5-5"     # 顧問模型；改成 "" 就關閉顧問模式
+  advisor_max_uses: 2                  # 每次呼叫最多問顧問幾次（越多越聰明、也越貴）
   use_web_search: true                 # 分析時是否上網查最新新聞（每次搜尋另計小額費用）
 
 # ---------- 通知 ----------

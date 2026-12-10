@@ -68,7 +68,10 @@ const chatStore = (env) => env.CHAT.get(env.CHAT.idFromName("main"));
 
 const ALLOWED_ORIGINS = ["https://j1577957-lab.github.io"]; // 只有你的網站可以呼叫
 const SITE_DATA = "https://j1577957-lab.github.io/stock-agent/data/";
-const MODEL = "claude-sonnet-5-5";
+const MODEL = "claude-haiku-5-5";          // 執行者：平常做事的便宜模型
+const ADVISOR_MODEL = "claude-opus-5-5";     // 顧問：執行者遇到難題時才問；改成 "" 就關閉
+const ADVISOR_MAX_USES = 2;                  // 每次任務最多問顧問幾次
+const ADVISOR_BETA = "advisor-tool-2026-03-01";
 
 const CREW = {
   eng:   { name: "賽車工程師", job: "總指揮。一般問題你自己回答；也可以幫忙規劃、解釋、整理想法。" },
@@ -220,6 +223,7 @@ async function askClaude(env, member, task) {
   const tools = [];
   if (member.finmind) tools.push(...FM_TOOLS);
   if (member.web) tools.push({ type: "web_search_20250305", name: "web_search", max_uses: 3 });
+  if (ADVISOR_MODEL) tools.push({ type: "advisor_20260301", name: "advisor", model: ADVISOR_MODEL, max_uses: ADVISOR_MAX_USES });
   if (tools.length) body.tools = tools;
 
   const call = (b) =>
@@ -229,6 +233,7 @@ async function askClaude(env, member, task) {
         "x-api-key": env.ANTHROPIC_API_KEY,
         "anthropic-version": "2023-06-01",
         "content-type": "application/json",
+        ...(ADVISOR_MODEL ? { "anthropic-beta": ADVISOR_BETA } : {}),
       },
       body: JSON.stringify(b),
     });
