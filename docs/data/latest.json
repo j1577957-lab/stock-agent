@@ -251,7 +251,7 @@
  },
  "tw": {
   "mode": "tw_post",
-  "time": "2026-12-10 14:00",
+  "time": "2026-12-10 14:15",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -273,7 +273,7 @@
     "macd_hist": 0.426,
     "vol_ratio": 0.73,
     "high20_prev": 33.25,
-    "vwap": 28.88,
+    "vwap": 29.02,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -315,7 +315,7 @@
     "macd_hist": 0.063,
     "vol_ratio": 0.48,
     "high20_prev": 8.08,
-    "vwap": 6.59,
+    "vwap": 6.6,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -356,7 +356,7 @@
     "macd_hist": -0.207,
     "vol_ratio": 1.13,
     "high20_prev": 89.5,
-    "vwap": 62.62,
+    "vwap": 62.54,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -396,7 +396,7 @@
     "macd_hist": 0.077,
     "vol_ratio": 0.4,
     "high20_prev": 31.5,
-    "vwap": 24.46,
+    "vwap": 24.52,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -437,7 +437,7 @@
     "macd_hist": 1.109,
     "vol_ratio": 0.44,
     "high20_prev": 107.5,
-    "vwap": 88.71,
+    "vwap": 88.83,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -519,7 +519,7 @@
     "macd_hist": 1.625,
     "vol_ratio": 0.62,
     "high20_prev": 133.0,
-    "vwap": 103.74,
+    "vwap": 103.77,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -560,7 +560,7 @@
     "macd_hist": 2.243,
     "vol_ratio": 0.63,
     "high20_prev": 235.0,
-    "vwap": 182.03,
+    "vwap": 182.19,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -601,7 +601,7 @@
     "macd_hist": 1.267,
     "vol_ratio": 0.39,
     "high20_prev": 103.5,
-    "vwap": 85.99,
+    "vwap": 86.1,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -682,7 +682,7 @@
     "macd_hist": 0.127,
     "vol_ratio": 0.36,
     "high20_prev": 104.4,
-    "vwap": 91.56,
+    "vwap": 91.66,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -805,7 +805,7 @@
     "macd_hist": 0.215,
     "vol_ratio": 0.48,
     "high20_prev": 77.6,
-    "vwap": 66.41,
+    "vwap": 66.49,
     "score": 0,
     "reasons": [],
     "blockers": [
