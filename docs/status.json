@@ -3,17 +3,11 @@
     "eng": "idle",
     "cal": "idle",
     "mail": "idle",
-    "stock": "busy",
+    "stock": "error",
     "shop": "off",
     "crawl": "idle"
   },
   "radio": [
-    {
-      "id": 2813,
-      "who": "爬蟲技師",
-      "tech": "crawl",
-      "msg": "12/10 19:34｜主動ETF：29 檔，被加碼 28 檔股票（智邦×3、世芯-KY×3、聯亞×3、同欣電×2、創意×2）"
-    },
     {
       "id": 2814,
       "who": "爬蟲技師",
@@ -607,19 +601,23 @@
       "who": "爬蟲技師",
       "tech": "crawl",
       "msg": "12/11 20:20｜主動ETF：29 檔，被加碼 33 檔股票（聖暉*×2、遠傳×2、藥華藥×2、穩懋×2、永豐金×1）"
+    },
+    {
+      "id": 2913,
+      "who": "策略技師",
+      "tech": "stock",
+      "msg": "12/11 21:01｜⚠️ us_pre 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
     }
   ],
   "meta": {
     "stock": {
-      "last_done": "2026-12-11T15:46:20+08:00",
-      "last_msg": "⚠️ tw_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets",
-      "since": "2026-12-11T21:00:50+08:00",
-      "task": "美股盤前報告"
+      "last_done": "2026-12-11T21:01:09+08:00",
+      "last_msg": "⚠️ us_pre 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
     },
     "crawl": {
       "last_done": "2026-12-11T20:20:24+08:00",
       "last_msg": "主動ETF：29 檔，被加碼 33 檔股票（聖暉*×2、遠傳×2、藥華藥×2、穩懋×2、永豐金×1）"
     }
   },
-  "updated": "2026-12-11T21:00:50+08:00"
+  "updated": "2026-12-11T21:01:09+08:00"
 }
