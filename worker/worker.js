@@ -14,6 +14,7 @@
  * 部署時會自動建立，不需要另外設定。
  */
 import { DurableObject } from "cloudflare:workers";
+import { roomInit, roomOp, roomAlarm, handleRoomRoute } from "./room.js";
 
 /* ---------- 通訊紀錄資料庫（電腦、手機共用同一份） ---------- */
 const CHAT_KEEP = 500; // 最多保留幾筆
@@ -25,6 +26,14 @@ export class ChatStore extends DurableObject {
       "CREATE TABLE IF NOT EXISTS chat (id INTEGER PRIMARY KEY AUTOINCREMENT, t TEXT, who TEXT, msg TEXT, cls TEXT)"
     );
     this.sql.exec("CREATE TABLE IF NOT EXISTS kv (key TEXT PRIMARY KEY, value TEXT)");
+    roomInit(this.sql); // AI 會議室的資料表
+  }
+  /* AI 會議室（程式在 room.js） */
+  room(op, who, args, origin) {
+    return roomOp(this, op, who, args, origin);
+  }
+  alarm() {
+    return roomAlarm(this);
   }
   /* 私人資料（例如持股股數、成本），用 key 存一份 JSON */
   getValue(key) {
@@ -607,17 +616,20 @@ export default {
   },
 
   async fetch(request, env) {
+    // AI 會議室給 Muse、Claude App 的專用網址（/mcp/…、/room/…），用各自的鑰匙，不走下面的通關密碼
+    const roomRes = await handleRoomRoute(request, env);
+    if (roomRes) return roomRes;
     const origin = request.headers.get("Origin") || "";
     if (request.method === "OPTIONS") return new Response(null, { headers: cors(origin) });
     if (request.method !== "POST") {
       // 打開後台網址就能自我檢查：只顯示「有沒有設定」，不會顯示任何密鑰內容
       const has = (k) => (env[k] ? "✅ 已設定" : "❌ 沒有");
       return json({
-        ok: true, msg: "Pit Garage 後台運作中", version: "2026-11-08b",
+        ok: true, msg: "Pit Garage 後台運作中", version: "2026-12-11-room",
         密鑰檢查: {
           ANTHROPIC_API_KEY: has("ANTHROPIC_API_KEY"), PASSCODE: has("PASSCODE"), FINMIND_TOKEN: has("FINMIND_TOKEN"),
           GITHUB_TOKEN: has("GITHUB_TOKEN"), CF_API_TOKEN: has("CF_API_TOKEN"), CF_ACCOUNT_ID: has("CF_ACCOUNT_ID"),
-          ANTHROPIC_ADMIN_KEY: has("ANTHROPIC_ADMIN_KEY"),
+          ANTHROPIC_ADMIN_KEY: has("ANTHROPIC_ADMIN_KEY"), GEMINI_API_KEY: has("GEMINI_API_KEY"),
         },
       }, 200, origin);
     }
@@ -663,6 +675,18 @@ export default {
       }
       await store.setValue("holdings", items);
       return json({ ok: true, items }, 200, origin);
+    }
+
+    // AI 會議室（Leom 從指揮站的 room.html 進來）
+    if (action === "room") {
+      if (!env.CHAT) return json({ error: "資料庫尚未啟用" }, 501, origin);
+      try {
+        const { op, ...args } = input;
+        delete args.passcode; delete args.action;
+        return json(await chatStore(env).room(String(op || "state"), "leom", args, new URL(request.url).origin), 200, origin);
+      } catch (e) {
+        return json({ error: String(e.message || e) }, 400, origin);
+      }
     }
 
     // 通訊紀錄：讀取 / 新增 / 清空
