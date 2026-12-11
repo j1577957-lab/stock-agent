@@ -1,7 +1,7 @@
 {
  "us": {
   "mode": "us_post",
-  "time": "2026-12-12 05:16",
+  "time": "2026-12-12 05:31",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -23,7 +23,7 @@
     "macd_hist": 0.311,
     "vol_ratio": 0.87,
     "high20_prev": 285.99,
-    "vwap": 263.89,
+    "vwap": 264.37,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -64,7 +64,7 @@
     "macd_hist": -1.618,
     "vol_ratio": 0.96,
     "high20_prev": 360.83,
-    "vwap": 340.3,
+    "vwap": 339.94,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -105,7 +105,7 @@
     "macd_hist": -0.316,
     "vol_ratio": 0.74,
     "high20_prev": 171.5,
-    "vwap": 126.2,
+    "vwap": 126.43,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -187,7 +187,7 @@
     "macd_hist": -0.973,
     "vol_ratio": 0.89,
     "high20_prev": 316.97,
-    "vwap": 275.75,
+    "vwap": 276.2,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -228,7 +228,7 @@
     "macd_hist": 1.349,
     "vol_ratio": 2.35,
     "high20_prev": 147.6,
-    "vwap": 141.01,
+    "vwap": 140.99,
     "score": 1,
     "reasons": [
      "量能放大 2.4 倍"
