@@ -251,7 +251,7 @@
  },
  "tw": {
   "mode": "tw_intraday",
-  "time": "2026-12-11 09:00",
+  "time": "2026-12-11 09:15",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -314,7 +314,7 @@
     "k": 31.0,
     "d": 45.0,
     "macd_hist": 0.064,
-    "vol_ratio": 0.4,
+    "vol_ratio": 0.47,
     "high20_prev": 8.08,
     "vwap": null,
     "score": 0,
@@ -690,7 +690,7 @@
     "k": 27.0,
     "d": 44.0,
     "macd_hist": 0.145,
-    "vol_ratio": 0.3,
+    "vol_ratio": 0.35,
     "high20_prev": 104.4,
     "vwap": null,
     "score": 0,
@@ -816,7 +816,7 @@
     "k": 28.0,
     "d": 37.0,
     "macd_hist": 0.219,
-    "vol_ratio": 0.42,
+    "vol_ratio": 0.48,
     "high20_prev": 77.6,
     "vwap": null,
     "score": 0,
