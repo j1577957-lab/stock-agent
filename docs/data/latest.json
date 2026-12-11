@@ -1,7 +1,7 @@
 {
  "us": {
-  "mode": "us_intraday",
-  "time": "2026-12-12 05:01",
+  "mode": "us_post",
+  "time": "2026-12-12 05:16",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -21,7 +21,7 @@
     "k": 33.0,
     "d": 49.0,
     "macd_hist": 0.311,
-    "vol_ratio": 0.85,
+    "vol_ratio": 0.87,
     "high20_prev": 285.99,
     "vwap": 263.89,
     "score": 0,
@@ -62,7 +62,7 @@
     "k": 24.0,
     "d": 37.0,
     "macd_hist": -1.618,
-    "vol_ratio": 0.84,
+    "vol_ratio": 0.96,
     "high20_prev": 360.83,
     "vwap": 340.3,
     "score": 0,
@@ -103,13 +103,11 @@
     "k": 14.0,
     "d": 22.0,
     "macd_hist": -0.316,
-    "vol_ratio": 0.69,
+    "vol_ratio": 0.74,
     "high20_prev": 171.5,
     "vwap": 126.2,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -146,13 +144,11 @@
     "k": 23.0,
     "d": 34.0,
     "macd_hist": 0.506,
-    "vol_ratio": 0.69,
+    "vol_ratio": 0.7,
     "high20_prev": 240.05,
     "vwap": 183.86,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -189,13 +185,11 @@
     "k": 35.0,
     "d": 49.0,
     "macd_hist": -0.973,
-    "vol_ratio": 0.74,
+    "vol_ratio": 0.89,
     "high20_prev": 316.97,
     "vwap": 275.75,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -232,13 +226,12 @@
     "k": 81.0,
     "d": 74.0,
     "macd_hist": 1.349,
-    "vol_ratio": 1.87,
+    "vol_ratio": 2.35,
     "high20_prev": 147.6,
     "vwap": 141.01,
-    "score": 2,
+    "score": 1,
     "reasons": [
-     "量能放大 1.9 倍",
-     "盤中站上均價線"
+     "量能放大 2.4 倍"
     ],
     "blockers": [
      "月線往下彎"
