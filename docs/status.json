@@ -3,7 +3,7 @@
     "eng": "idle",
     "cal": "idle",
     "mail": "idle",
-    "stock": "error",
+    "stock": "busy",
     "shop": "off",
     "crawl": "idle"
   },
@@ -612,12 +612,14 @@
   "meta": {
     "stock": {
       "last_done": "2026-12-11T14:46:34+08:00",
-      "last_msg": "⚠️ tw_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
+      "last_msg": "⚠️ tw_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets",
+      "since": "2026-12-11T15:00:35+08:00",
+      "task": "台股盤後報告"
     },
     "crawl": {
       "last_done": "2026-12-11T14:48:15+08:00",
       "last_msg": "主動ETF：29 檔，被加碼 53 檔股票（智邦×4、信驊×4、欣銓×3、聯亞×3、文曄×2）"
     }
   },
-  "updated": "2026-12-11T14:48:15+08:00"
+  "updated": "2026-12-11T15:00:35+08:00"
 }
