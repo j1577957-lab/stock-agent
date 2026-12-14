@@ -1,7 +1,7 @@
 {
  "us": {
   "mode": "us_post",
-  "time": "2026-12-15 05:46",
+  "time": "2026-12-15 06:01",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -23,7 +23,7 @@
     "macd_hist": 0.037,
     "vol_ratio": 0.66,
     "high20_prev": 283.62,
-    "vwap": 264.87,
+    "vwap": 263.79,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -62,9 +62,9 @@
     "k": 18.0,
     "d": 31.0,
     "macd_hist": -2.247,
-    "vol_ratio": 1.09,
+    "vol_ratio": 1.1,
     "high20_prev": 360.83,
-    "vwap": 334.34,
+    "vwap": 336.04,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -105,7 +105,7 @@
     "macd_hist": -0.354,
     "vol_ratio": 0.61,
     "high20_prev": 171.5,
-    "vwap": 126.8,
+    "vwap": 126.88,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -144,7 +144,7 @@
     "k": 23.0,
     "d": 30.0,
     "macd_hist": 0.548,
-    "vol_ratio": 0.82,
+    "vol_ratio": 0.83,
     "high20_prev": 240.05,
     "vwap": 191.27,
     "score": 0,
@@ -187,7 +187,7 @@
     "macd_hist": -1.741,
     "vol_ratio": 0.85,
     "high20_prev": 312.0,
-    "vwap": 267.15,
+    "vwap": 266.92,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -226,9 +226,9 @@
     "k": 83.0,
     "d": 77.0,
     "macd_hist": 1.743,
-    "vol_ratio": 1.08,
+    "vol_ratio": 1.1,
     "high20_prev": 147.29,
-    "vwap": 146.96,
+    "vwap": 146.88,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
