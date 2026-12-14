@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 23:07",
+ "updated": "2026-12-15 00:08",
  "tw": [
   {
    "title": "跳槽最高加薪70% 回鍋最高加40%！鴻海、塔塔搶人搶到iPhone出貨延誤",
@@ -827,6 +827,83 @@
  ],
  "us": [
   {
+   "title": "盤中速報 - 新思科技(SNPS-US)大漲5.04%，報456.91美元",
+   "url": "https://news.cnyes.com/news/id/6693400",
+   "source": "鉅亨網",
+   "time": "2026-12-14T16:01:42+00:00",
+   "label": "利多",
+   "score": 2,
+   "hits": [
+    "大漲"
+   ]
+  },
+  {
+   "title": "漲18%對上跌10%！美股今年價值股為王 創26年來最大勝差",
+   "url": "https://news.cnyes.com/news/id/6692544",
+   "source": "鉅亨網",
+   "time": "2026-12-14T15:50:04+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": []
+  },
+  {
+   "title": "盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大跌5.18%，報9.79美元",
+   "url": "https://news.cnyes.com/news/id/6693384",
+   "source": "鉅亨網",
+   "time": "2026-12-14T15:36:43+00:00",
+   "label": "利空",
+   "score": -2,
+   "hits": [
+    "大跌"
+   ]
+  },
+  {
+   "title": "盤中速報 - MongoDB公司(MDB-US)大漲5.04%，報264.99美元",
+   "url": "https://news.cnyes.com/news/id/6693383",
+   "source": "鉅亨網",
+   "time": "2026-12-14T15:36:39+00:00",
+   "label": "利多",
+   "score": 2,
+   "hits": [
+    "大漲"
+   ]
+  },
+  {
+   "title": "盤中速報 - 思科系統(CSCO-US)大漲5.01%，報123.48美元",
+   "url": "https://news.cnyes.com/news/id/6693382",
+   "source": "鉅亨網",
+   "time": "2026-12-14T15:36:38+00:00",
+   "label": "利多",
+   "score": 2,
+   "hits": [
+    "大漲"
+   ]
+  },
+  {
+   "title": "盤中速報 - 拼多多控股(PDD-US)大跌5%，報86.94美元",
+   "url": "https://news.cnyes.com/news/id/6693381",
+   "source": "鉅亨網",
+   "time": "2026-12-14T15:36:27+00:00",
+   "label": "利空",
+   "score": -2,
+   "hits": [
+    "大跌"
+   ]
+  },
+  {
+   "title": "美股避風港變「放空目標」？美銀美示警美國衰退風險遭低估、點名9檔避險股恐面臨資金撤出",
+   "url": "https://news.cnyes.com/news/id/6692392",
+   "source": "鉅亨網",
+   "time": "2026-12-14T15:10:02+00:00",
+   "label": "利空",
+   "score": -5,
+   "hits": [
+    "資金撤",
+    "示警",
+    "衰退"
+   ]
+  },
+  {
    "title": "盤中速報 - 和康電訊(MTSI-US)大漲5.07%，報240.06美元",
    "url": "https://news.cnyes.com/news/id/6693364",
    "source": "鉅亨網",
@@ -1566,83 +1643,6 @@
    "score": 2,
    "hits": [
     "上修"
-   ]
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：新東方(EDU-US)EPS預估下修至4.1元，預估目標價為68.83元",
-   "url": "https://news.cnyes.com/news/id/6693206",
-   "source": "鉅亨網",
-   "time": "2026-12-14T12:15:37+00:00",
-   "label": "利空",
-   "score": -2,
-   "hits": [
-    "下修"
-   ]
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Glaukos公司(GKOS-US)EPS預估上修至0.68元，預估目標價為280.00元",
-   "url": "https://news.cnyes.com/news/id/6693205",
-   "source": "鉅亨網",
-   "time": "2026-12-14T12:15:34+00:00",
-   "label": "利多",
-   "score": 2,
-   "hits": [
-    "上修"
-   ]
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Reddit公司RDDT-US的目標價調降至125元，幅度約7.41%",
-   "url": "https://news.cnyes.com/news/id/6693204",
-   "source": "鉅亨網",
-   "time": "2026-12-14T12:15:33+00:00",
-   "label": "偏空",
-   "score": -1,
-   "hits": [
-    "調降"
-   ]
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Madrigal Pharmaceuticals Inc(MDGL-US)EPS預估下修至-1.97元，預估目標價為666.50元",
-   "url": "https://news.cnyes.com/news/id/6693203",
-   "source": "鉅亨網",
-   "time": "2026-12-14T12:15:31+00:00",
-   "label": "利空",
-   "score": -2,
-   "hits": [
-    "下修"
-   ]
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Summit Therapeutics IncSMMT-US的目標價調降至33元，幅度約5.71%",
-   "url": "https://news.cnyes.com/news/id/6693202",
-   "source": "鉅亨網",
-   "time": "2026-12-14T12:15:31+00:00",
-   "label": "偏空",
-   "score": -1,
-   "hits": [
-    "調降"
-   ]
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：雅保ALB-US的目標價調降至117元，幅度約4.1%",
-   "url": "https://news.cnyes.com/news/id/6693201",
-   "source": "鉅亨網",
-   "time": "2026-12-14T12:15:30+00:00",
-   "label": "偏空",
-   "score": -1,
-   "hits": [
-    "調降"
-   ]
-  },
-  {
-   "title": "鉅亨速報 - Factset 最新調查：Banco de Chile - ADR(BCH-US)EPS預估下修至2.52元，預估目標價為40.71元",
-   "url": "https://news.cnyes.com/news/id/6693200",
-   "source": "鉅亨網",
-   "time": "2026-12-14T12:15:29+00:00",
-   "label": "利空",
-   "score": -2,
-   "hits": [
-    "下修"
    ]
   }
  ],
