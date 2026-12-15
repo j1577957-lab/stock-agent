@@ -1,7 +1,7 @@
 {
  "us": {
-  "mode": "us_intraday",
-  "time": "2026-12-16 05:01",
+  "mode": "us_post",
+  "time": "2026-12-16 05:16",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -21,9 +21,9 @@
     "k": 15.0,
     "d": 32.0,
     "macd_hist": -0.237,
-    "vol_ratio": 0.83,
+    "vol_ratio": 0.88,
     "high20_prev": 278.14,
-    "vwap": 260.74,
+    "vwap": 260.69,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -62,9 +62,9 @@
     "k": 12.0,
     "d": 24.0,
     "macd_hist": -2.85,
-    "vol_ratio": 0.71,
+    "vol_ratio": 0.93,
     "high20_prev": 359.5,
-    "vwap": 329.46,
+    "vwap": 329.59,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -90,22 +90,22 @@
     "name": "NVIDIA",
     "holding": false,
     "ma20_cross": null,
-    "price": 119.18,
-    "change_pct": -3.59,
+    "price": 119.22,
+    "change_pct": -3.56,
     "date": "2026-12-15",
     "is_today": true,
-    "ma5": 125.74,
-    "ma10": 133.05,
+    "ma5": 125.75,
+    "ma10": 133.06,
     "ma20": 141.9,
     "ma60": 188.4,
     "above_ma20_pct": -16.0,
     "rsi": 29.0,
     "k": 6.0,
     "d": 14.0,
-    "macd_hist": -0.506,
-    "vol_ratio": 0.77,
+    "macd_hist": -0.503,
+    "vol_ratio": 0.88,
     "high20_prev": 171.5,
-    "vwap": 121.05,
+    "vwap": 121.25,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -123,7 +123,7 @@
      125.57,
      127.53,
      123.62,
-     119.18
+     119.22
     ]
    },
    {
@@ -144,7 +144,7 @@
     "k": 24.0,
     "d": 28.0,
     "macd_hist": 0.91,
-    "vol_ratio": 0.55,
+    "vol_ratio": 0.56,
     "high20_prev": 240.05,
     "vwap": 190.76,
     "score": 0,
@@ -185,9 +185,9 @@
     "k": 16.0,
     "d": 32.0,
     "macd_hist": -2.282,
-    "vol_ratio": 0.54,
+    "vol_ratio": 0.78,
     "high20_prev": 301.0,
-    "vwap": 262.77,
+    "vwap": 262.78,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -226,17 +226,16 @@
     "k": 87.0,
     "d": 80.0,
     "macd_hist": 2.06,
-    "vol_ratio": 1.03,
+    "vol_ratio": 1.04,
     "high20_prev": 148.83,
-    "vwap": 148.32,
-    "score": 3,
+    "vwap": 148.81,
+    "score": 2,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）",
-     "突破前 20 日高點",
-     "盤中站上均價線"
+     "突破前 20 日高點"
     ],
     "blockers": [],
-    "candidate": true,
+    "candidate": false,
     "recent_closes": [
      139.87,
      138.74,
