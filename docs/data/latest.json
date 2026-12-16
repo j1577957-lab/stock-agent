@@ -1,7 +1,7 @@
 {
  "us": {
-  "mode": "us_intraday",
-  "time": "2026-12-17 05:01",
+  "mode": "us_post",
+  "time": "2026-12-17 05:16",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -21,13 +21,11 @@
     "k": 21.0,
     "d": 28.0,
     "macd_hist": -0.03,
-    "vol_ratio": 0.69,
+    "vol_ratio": 0.7,
     "high20_prev": 278.14,
     "vwap": 261.73,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -64,13 +62,11 @@
     "k": 12.0,
     "d": 20.0,
     "macd_hist": -3.15,
-    "vol_ratio": 1.2,
+    "vol_ratio": 1.29,
     "high20_prev": 359.5,
     "vwap": 325.86,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -107,13 +103,11 @@
     "k": 11.0,
     "d": 13.0,
     "macd_hist": -0.174,
-    "vol_ratio": 0.88,
+    "vol_ratio": 0.91,
     "high20_prev": 171.5,
     "vwap": 120.55,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -150,13 +144,12 @@
     "k": 46.0,
     "d": 34.0,
     "macd_hist": 2.483,
-    "vol_ratio": 0.89,
+    "vol_ratio": 0.92,
     "high20_prev": 240.05,
     "vwap": 202.07,
-    "score": 2,
+    "score": 1,
     "reasons": [
-     "KD 低檔黃金交叉（K=46）",
-     "盤中站上均價線"
+     "KD 低檔黃金交叉（K=46）"
     ],
     "blockers": [
      "月線往下彎"
@@ -193,13 +186,11 @@
     "k": 27.0,
     "d": 30.0,
     "macd_hist": -1.56,
-    "vol_ratio": 0.94,
+    "vol_ratio": 0.99,
     "high20_prev": 301.0,
     "vwap": 271.12,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -236,13 +227,12 @@
     "k": 86.0,
     "d": 82.0,
     "macd_hist": 2.031,
-    "vol_ratio": 1.14,
+    "vol_ratio": 1.16,
     "high20_prev": 150.38,
     "vwap": 146.9,
-    "score": 2,
+    "score": 1,
     "reasons": [
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [],
     "candidate": false,
