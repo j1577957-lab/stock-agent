@@ -1,34 +1,33 @@
 {
  "us": {
-  "mode": "us_intraday",
-  "time": "2026-12-18 05:01",
+  "mode": "us_post",
+  "time": "2026-12-18 05:16",
   "stocks": [
    {
     "symbol": "QQQM",
     "name": "Invesco 那斯達克100 ETF",
     "holding": false,
     "ma20_cross": "up",
-    "price": 274.92,
-    "change_pct": 4.53,
+    "price": 274.84,
+    "change_pct": 4.5,
     "date": "2026-12-17",
     "is_today": true,
-    "ma5": 263.96,
-    "ma10": 265.18,
+    "ma5": 263.95,
+    "ma10": 265.17,
     "ma20": 266.32,
     "ma60": 284.42,
     "above_ma20_pct": 3.2,
     "rsi": 53.0,
     "k": 47.0,
     "d": 35.0,
-    "macd_hist": 0.906,
-    "vol_ratio": 0.73,
+    "macd_hist": 0.901,
+    "vol_ratio": 0.77,
     "high20_prev": 278.14,
     "vwap": 272.35,
-    "score": 3,
+    "score": 2,
     "reasons": [
      "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=47）",
-     "盤中站上均價線"
+     "KD 低檔黃金交叉（K=47）"
     ],
     "blockers": [
      "月線往下彎"
@@ -44,7 +43,7 @@
      260.22,
      257.95,
      263.01,
-     274.92
+     274.84
     ]
    },
    {
@@ -65,13 +64,11 @@
     "k": 14.0,
     "d": 18.0,
     "macd_hist": -3.028,
-    "vol_ratio": 1.27,
+    "vol_ratio": 1.44,
     "high20_prev": 359.5,
     "vwap": 328.1,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -108,14 +105,13 @@
     "k": 40.0,
     "d": 22.0,
     "macd_hist": 1.103,
-    "vol_ratio": 1.09,
+    "vol_ratio": 1.15,
     "high20_prev": 171.5,
     "vwap": 135.99,
-    "score": 3,
+    "score": 2,
     "reasons": [
      "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=40）",
-     "盤中站上均價線"
+     "KD 低檔黃金交叉（K=40）"
     ],
     "blockers": [
      "股價在月線之下",
@@ -153,14 +149,13 @@
     "k": 64.0,
     "d": 44.0,
     "macd_hist": 5.416,
-    "vol_ratio": 0.9,
+    "vol_ratio": 1.12,
     "high20_prev": 240.05,
     "vwap": 233.22,
-    "score": 3,
+    "score": 2,
     "reasons": [
      "KD 低檔黃金交叉（K=64）",
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
      "月線往下彎",
@@ -198,14 +193,13 @@
     "k": 50.0,
     "d": 37.0,
     "macd_hist": 0.136,
-    "vol_ratio": 0.63,
+    "vol_ratio": 1.01,
     "high20_prev": 301.0,
     "vwap": 287.31,
-    "score": 3,
+    "score": 2,
     "reasons": [
      "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=50）",
-     "盤中站上均價線"
+     "KD 低檔黃金交叉（K=50）"
     ],
     "blockers": [
      "月線往下彎"
@@ -229,11 +223,11 @@
     "name": "SpaceX",
     "holding": false,
     "ma20_cross": null,
-    "price": 152.39,
-    "change_pct": 3.52,
+    "price": 152.41,
+    "change_pct": 3.53,
     "date": "2026-12-17",
     "is_today": true,
-    "ma5": 148.11,
+    "ma5": 148.12,
     "ma10": 141.31,
     "ma20": 137.68,
     "ma60": 144.47,
@@ -241,15 +235,14 @@
     "rsi": 62.0,
     "k": 90.0,
     "d": 85.0,
-    "macd_hist": 2.241,
-    "vol_ratio": 0.98,
+    "macd_hist": 2.243,
+    "vol_ratio": 1.1,
     "high20_prev": 151.0,
     "vwap": 150.3,
-    "score": 3,
+    "score": 2,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）",
-     "突破前 20 日高點",
-     "盤中站上均價線"
+     "突破前 20 日高點"
     ],
     "blockers": [
      "離月線 10.7% 太遠，不追高"
@@ -265,7 +258,7 @@
      146.95,
      149.25,
      147.21,
-     152.39
+     152.41
     ]
    }
   ]
