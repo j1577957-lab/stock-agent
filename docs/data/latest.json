@@ -1,7 +1,7 @@
 {
  "us": {
   "mode": "us_post",
-  "time": "2026-12-18 05:46",
+  "time": "2026-12-18 06:01",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -21,7 +21,7 @@
     "k": 47.0,
     "d": 35.0,
     "macd_hist": 0.901,
-    "vol_ratio": 0.77,
+    "vol_ratio": 0.78,
     "high20_prev": 278.14,
     "vwap": 272.35,
     "score": 2,
@@ -105,7 +105,7 @@
     "k": 40.0,
     "d": 22.0,
     "macd_hist": 1.103,
-    "vol_ratio": 1.15,
+    "vol_ratio": 1.16,
     "high20_prev": 171.5,
     "vwap": 135.99,
     "score": 2,
@@ -149,7 +149,7 @@
     "k": 64.0,
     "d": 44.0,
     "macd_hist": 5.416,
-    "vol_ratio": 1.12,
+    "vol_ratio": 1.13,
     "high20_prev": 240.05,
     "vwap": 233.22,
     "score": 2,
@@ -236,7 +236,7 @@
     "k": 90.0,
     "d": 85.0,
     "macd_hist": 2.243,
-    "vol_ratio": 1.1,
+    "vol_ratio": 1.11,
     "high20_prev": 151.0,
     "vwap": 150.3,
     "score": 2,
