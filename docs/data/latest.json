@@ -253,7 +253,7 @@
  },
  "tw": {
   "mode": "tw_post",
-  "time": "2026-12-17 14:30",
+  "time": "2026-12-17 14:45",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -531,7 +531,7 @@
     "macd_hist": 0.748,
     "vol_ratio": 0.77,
     "high20_prev": 118.0,
-    "vwap": 98.49,
+    "vwap": 98.55,
     "score": 1,
     "reasons": [
      "KD 低檔黃金交叉（K=33）"
