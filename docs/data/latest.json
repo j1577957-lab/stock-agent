@@ -1,7 +1,7 @@
 {
  "us": {
   "mode": "us_post",
-  "time": "2026-12-19 05:16",
+  "time": "2026-12-19 05:31",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -23,7 +23,7 @@
     "macd_hist": 1.748,
     "vol_ratio": 0.66,
     "high20_prev": 278.14,
-    "vwap": 276.77,
+    "vwap": 277.34,
     "score": 4,
     "reasons": [
      "MACD 柱翻正",
@@ -68,7 +68,7 @@
     "macd_hist": -2.203,
     "vol_ratio": 2.94,
     "high20_prev": 359.5,
-    "vwap": 335.03,
+    "vwap": 334.27,
     "score": 2,
     "reasons": [
      "量能放大 2.9 倍",
@@ -112,7 +112,7 @@
     "macd_hist": 2.202,
     "vol_ratio": 1.04,
     "high20_prev": 171.5,
-    "vwap": 137.92,
+    "vwap": 137.4,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -245,7 +245,7 @@
     "macd_hist": 2.36,
     "vol_ratio": 3.55,
     "high20_prev": 152.71,
-    "vwap": 151.72,
+    "vwap": 151.75,
     "score": 3,
     "reasons": [
      "量能放大 3.6 倍",
