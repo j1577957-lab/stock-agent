@@ -3,17 +3,11 @@
     "eng": "idle",
     "cal": "idle",
     "mail": "idle",
-    "stock": "busy",
+    "stock": "error",
     "shop": "off",
     "crawl": "idle"
   },
   "radio": [
-    {
-      "id": 3351,
-      "who": "策略技師",
-      "tech": "stock",
-      "msg": "12/18 05:16｜⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
-    },
     {
       "id": 3352,
       "who": "策略技師",
@@ -607,19 +601,23 @@
       "who": "策略技師",
       "tech": "stock",
       "msg": "12/19 06:31｜⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
+    },
+    {
+      "id": 3451,
+      "who": "策略技師",
+      "tech": "stock",
+      "msg": "12/19 06:46｜⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
     }
   ],
   "meta": {
     "stock": {
-      "last_done": "2026-12-19T06:31:09+08:00",
-      "last_msg": "⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets",
-      "since": "2026-12-19T06:45:52+08:00",
-      "task": "美股盤後報告"
+      "last_done": "2026-12-19T06:46:11+08:00",
+      "last_msg": "⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
     },
     "crawl": {
       "last_done": "2026-12-19T02:23:32+08:00",
       "last_msg": "主動ETF：28 檔，被加碼 33 檔股票（緯穎×5、世芯-KY×4、穩懋×3、台達電×3、文曄×2）"
     }
   },
-  "updated": "2026-12-19T06:45:52+08:00"
+  "updated": "2026-12-19T06:46:11+08:00"
 }
