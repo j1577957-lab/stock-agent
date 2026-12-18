@@ -265,7 +265,7 @@
  },
  "tw": {
   "mode": "tw_post",
-  "time": "2026-12-18 14:45",
+  "time": "2026-12-18 15:01",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -329,7 +329,7 @@
     "macd_hist": 0.044,
     "vol_ratio": 0.98,
     "high20_prev": 7.37,
-    "vwap": 6.46,
+    "vwap": 6.44,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -373,7 +373,7 @@
     "macd_hist": -0.75,
     "vol_ratio": 1.3,
     "high20_prev": 71.7,
-    "vwap": 57.39,
+    "vwap": 56.84,
     "score": 1,
     "reasons": [
      "KD 低檔黃金交叉（K=34）"
@@ -416,7 +416,7 @@
     "macd_hist": -0.038,
     "vol_ratio": 1.03,
     "high20_prev": 27.55,
-    "vwap": 22.83,
+    "vwap": 22.77,
     "score": 1,
     "reasons": [
      "KD 低檔黃金交叉（K=36）"
@@ -459,7 +459,7 @@
     "macd_hist": 0.793,
     "vol_ratio": 1.08,
     "high20_prev": 99.2,
-    "vwap": 86.45,
+    "vwap": 86.16,
     "score": 1,
     "reasons": [
      "KD 低檔黃金交叉（K=49）"
@@ -502,7 +502,7 @@
     "macd_hist": 0.639,
     "vol_ratio": 1.05,
     "high20_prev": 75.7,
-    "vwap": 61.17,
+    "vwap": 61.1,
     "score": 1,
     "reasons": [
      "KD 低檔黃金交叉（K=43）"
@@ -588,7 +588,7 @@
     "macd_hist": 0.94,
     "vol_ratio": 2.72,
     "high20_prev": 215.5,
-    "vwap": 171.54,
+    "vwap": 170.92,
     "score": 3,
     "reasons": [
      "量能放大 2.7 倍",
@@ -809,7 +809,7 @@
     "macd_hist": 0.089,
     "vol_ratio": 1.02,
     "high20_prev": 29.55,
-    "vwap": 24.23,
+    "vwap": 24.15,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -853,7 +853,7 @@
     "macd_hist": 0.851,
     "vol_ratio": 0.76,
     "high20_prev": 74.15,
-    "vwap": 72.22,
+    "vwap": 72.2,
     "score": 2,
     "reasons": [
      "KD 低檔黃金交叉（K=64）",
