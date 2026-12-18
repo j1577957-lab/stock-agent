@@ -1,7 +1,7 @@
 {
  "us": {
   "mode": "us_post",
-  "time": "2026-12-19 05:46",
+  "time": "2026-12-19 06:01",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -23,7 +23,7 @@
     "macd_hist": 1.748,
     "vol_ratio": 0.66,
     "high20_prev": 278.14,
-    "vwap": 276.77,
+    "vwap": 277.34,
     "score": 4,
     "reasons": [
      "MACD 柱翻正",
@@ -66,12 +66,12 @@
     "k": 24.0,
     "d": 20.0,
     "macd_hist": -2.203,
-    "vol_ratio": 2.94,
+    "vol_ratio": 3.29,
     "high20_prev": 359.5,
-    "vwap": 335.03,
+    "vwap": 334.27,
     "score": 2,
     "reasons": [
-     "量能放大 2.9 倍",
+     "量能放大 3.3 倍",
      "KD 低檔黃金交叉（K=24）"
     ],
     "blockers": [
@@ -110,9 +110,9 @@
     "k": 59.0,
     "d": 34.0,
     "macd_hist": 2.202,
-    "vol_ratio": 1.04,
+    "vol_ratio": 1.14,
     "high20_prev": 171.5,
-    "vwap": 137.92,
+    "vwap": 137.4,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
@@ -153,7 +153,7 @@
     "k": 74.0,
     "d": 54.0,
     "macd_hist": 7.274,
-    "vol_ratio": 1.04,
+    "vol_ratio": 1.05,
     "high20_prev": 240.05,
     "vwap": 237.43,
     "score": 3,
@@ -198,12 +198,12 @@
     "k": 66.0,
     "d": 47.0,
     "macd_hist": 1.804,
-    "vol_ratio": 3.13,
+    "vol_ratio": 3.54,
     "high20_prev": 301.0,
     "vwap": 294.6,
     "score": 4,
     "reasons": [
-     "量能放大 3.1 倍",
+     "量能放大 3.5 倍",
      "MACD 柱翻正",
      "KD 低檔黃金交叉（K=66）",
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -243,12 +243,12 @@
     "k": 92.0,
     "d": 87.0,
     "macd_hist": 2.36,
-    "vol_ratio": 3.55,
+    "vol_ratio": 3.69,
     "high20_prev": 152.71,
-    "vwap": 151.72,
+    "vwap": 151.75,
     "score": 3,
     "reasons": [
-     "量能放大 3.6 倍",
+     "量能放大 3.7 倍",
      "短線多頭排列（價 > 5日線 > 10日線）",
      "突破前 20 日高點"
     ],
