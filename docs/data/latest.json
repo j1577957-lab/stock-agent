@@ -1,29 +1,29 @@
 {
  "us": {
   "mode": "us_intraday",
-  "time": "2026-12-19 04:16",
+  "time": "2026-12-19 04:31",
   "stocks": [
    {
     "symbol": "QQQM",
     "name": "Invesco 那斯達克100 ETF",
     "holding": false,
     "ma20_cross": null,
-    "price": 278.5,
-    "change_pct": 1.33,
+    "price": 278.31,
+    "change_pct": 1.26,
     "date": "2026-12-18",
     "is_today": true,
-    "ma5": 266.9,
-    "ma10": 266.07,
-    "ma20": 266.96,
+    "ma5": 266.87,
+    "ma10": 266.05,
+    "ma20": 266.95,
     "ma60": 283.97,
     "above_ma20_pct": 4.3,
     "rsi": 56.0,
     "k": 64.0,
     "d": 44.0,
-    "macd_hist": 1.713,
+    "macd_hist": 1.701,
     "vol_ratio": 0.54,
     "high20_prev": 278.14,
-    "vwap": 276.53,
+    "vwap": 276.57,
     "score": 5,
     "reasons": [
      "MACD 柱翻正",
@@ -46,7 +46,7 @@
      257.95,
      263.01,
      274.84,
-     278.5
+     278.31
     ]
    },
    {
@@ -54,22 +54,22 @@
     "name": "Apple",
     "holding": false,
     "ma20_cross": null,
-    "price": 337.59,
-    "change_pct": 2.7,
+    "price": 337.12,
+    "change_pct": 2.55,
     "date": "2026-12-18",
     "is_today": true,
-    "ma5": 330.65,
-    "ma10": 338.91,
-    "ma20": 344.89,
-    "ma60": 343.73,
-    "above_ma20_pct": -2.1,
+    "ma5": 330.55,
+    "ma10": 338.86,
+    "ma20": 344.87,
+    "ma60": 343.72,
+    "above_ma20_pct": -2.2,
     "rsi": 45.0,
     "k": 24.0,
     "d": 20.0,
-    "macd_hist": -2.214,
-    "vol_ratio": 1.34,
+    "macd_hist": -2.244,
+    "vol_ratio": 1.31,
     "high20_prev": 359.5,
-    "vwap": 334.59,
+    "vwap": 334.65,
     "score": 2,
     "reasons": [
      "KD 低檔黃金交叉（K=24）",
@@ -90,7 +90,7 @@
      327.68,
      326.57,
      328.73,
-     337.59
+     337.12
     ]
    },
    {
@@ -98,26 +98,26 @@
     "name": "NVIDIA",
     "holding": false,
     "ma20_cross": "up",
-    "price": 140.16,
-    "change_pct": 1.73,
+    "price": 139.86,
+    "change_pct": 1.52,
     "date": "2026-12-18",
     "is_today": true,
-    "ma5": 128.81,
-    "ma10": 129.07,
-    "ma20": 139.34,
+    "ma5": 128.75,
+    "ma10": 129.04,
+    "ma20": 139.32,
     "ma60": 183.77,
-    "above_ma20_pct": 0.6,
+    "above_ma20_pct": 0.4,
     "rsi": 45.0,
-    "k": 60.0,
-    "d": 35.0,
-    "macd_hist": 2.134,
-    "vol_ratio": 0.7,
+    "k": 59.0,
+    "d": 34.0,
+    "macd_hist": 2.115,
+    "vol_ratio": 0.69,
     "high20_prev": 171.5,
-    "vwap": 137.83,
+    "vwap": 137.84,
     "score": 3,
     "reasons": [
      "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=60）",
+     "KD 低檔黃金交叉（K=59）",
      "盤中站上均價線"
     ],
     "blockers": [
@@ -134,7 +134,7 @@
      119.22,
      123.28,
      137.77,
-     140.16
+     139.86
     ]
    },
    {
@@ -142,22 +142,22 @@
     "name": "Astera Labs",
     "holding": false,
     "ma20_cross": null,
-    "price": 236.67,
-    "change_pct": -0.48,
+    "price": 236.55,
+    "change_pct": -0.53,
     "date": "2026-12-18",
     "is_today": true,
-    "ma5": 210.81,
-    "ma10": 198.06,
-    "ma20": 202.18,
+    "ma5": 210.78,
+    "ma10": 198.05,
+    "ma20": 202.17,
     "ma60": 255.38,
-    "above_ma20_pct": 17.1,
+    "above_ma20_pct": 17.0,
     "rsi": 57.0,
     "k": 72.0,
     "d": 53.0,
-    "macd_hist": 7.022,
-    "vol_ratio": 0.55,
+    "macd_hist": 7.014,
+    "vol_ratio": 0.54,
     "high20_prev": 240.05,
-    "vwap": 237.09,
+    "vwap": 237.07,
     "score": 2,
     "reasons": [
      "KD 低檔黃金交叉（K=72）",
@@ -165,7 +165,7 @@
     ],
     "blockers": [
      "月線往下彎",
-     "離月線 17.1% 太遠，不追高"
+     "離月線 17.0% 太遠，不追高"
     ],
     "candidate": false,
     "recent_closes": [
@@ -178,7 +178,7 @@
      187.8,
      207.41,
      237.81,
-     236.67
+     236.55
     ]
    },
    {
@@ -186,26 +186,26 @@
     "name": "Texas Instruments",
     "holding": false,
     "ma20_cross": null,
-    "price": 298.42,
-    "change_pct": 2.59,
+    "price": 298.68,
+    "change_pct": 2.68,
     "date": "2026-12-18",
     "is_today": true,
-    "ma5": 276.69,
-    "ma10": 276.41,
-    "ma20": 278.53,
-    "ma60": 287.13,
-    "above_ma20_pct": 7.1,
+    "ma5": 276.74,
+    "ma10": 276.44,
+    "ma20": 278.54,
+    "ma60": 287.14,
+    "above_ma20_pct": 7.2,
     "rsi": 56.0,
-    "k": 65.0,
-    "d": 46.0,
-    "macd_hist": 1.71,
-    "vol_ratio": 0.59,
+    "k": 66.0,
+    "d": 47.0,
+    "macd_hist": 1.727,
+    "vol_ratio": 0.6,
     "high20_prev": 301.0,
-    "vwap": 293.06,
+    "vwap": 293.36,
     "score": 4,
     "reasons": [
      "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=65）",
+     "KD 低檔黃金交叉（K=66）",
      "短線多頭排列（價 > 5日線 > 10日線）",
      "盤中站上均價線"
     ],
@@ -223,7 +223,7 @@
      259.04,
      273.26,
      290.88,
-     298.42
+     298.68
     ]
    },
    {
@@ -231,22 +231,22 @@
     "name": "SpaceX",
     "holding": false,
     "ma20_cross": null,
-    "price": 151.93,
+    "price": 151.94,
     "change_pct": -0.31,
     "date": "2026-12-18",
     "is_today": true,
     "ma5": 149.55,
-    "ma10": 143.3,
+    "ma10": 143.31,
     "ma20": 138.35,
     "ma60": 144.53,
     "above_ma20_pct": 9.8,
     "rsi": 61.0,
     "k": 92.0,
     "d": 87.0,
-    "macd_hist": 2.227,
-    "vol_ratio": 0.97,
+    "macd_hist": 2.228,
+    "vol_ratio": 0.99,
     "high20_prev": 152.71,
-    "vwap": 150.9,
+    "vwap": 150.98,
     "score": 2,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）",
@@ -264,7 +264,7 @@
      149.25,
      147.21,
      152.41,
-     151.93
+     151.94
     ]
    }
   ]
