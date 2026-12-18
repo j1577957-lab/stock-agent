@@ -1,35 +1,34 @@
 {
  "us": {
   "mode": "us_intraday",
-  "time": "2026-12-18 22:46",
+  "time": "2026-12-18 23:01",
   "stocks": [
    {
     "symbol": "QQQM",
     "name": "Invesco 那斯達克100 ETF",
     "holding": false,
     "ma20_cross": null,
-    "price": 274.77,
-    "change_pct": -0.03,
+    "price": 274.17,
+    "change_pct": -0.24,
     "date": "2026-12-18",
     "is_today": true,
-    "ma5": 266.16,
-    "ma10": 265.7,
-    "ma20": 266.77,
-    "ma60": 283.91,
-    "above_ma20_pct": 3.0,
+    "ma5": 266.04,
+    "ma10": 265.64,
+    "ma20": 266.74,
+    "ma60": 283.9,
+    "above_ma20_pct": 2.8,
     "rsi": 53.0,
-    "k": 64.0,
+    "k": 62.0,
     "d": 44.0,
-    "macd_hist": 1.475,
-    "vol_ratio": 1.95,
+    "macd_hist": 1.437,
+    "vol_ratio": 1.73,
     "high20_prev": 278.14,
-    "vwap": 274.39,
-    "score": 4,
+    "vwap": 274.47,
+    "score": 3,
     "reasons": [
      "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=64）",
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "KD 低檔黃金交叉（K=62）",
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
      "月線往下彎"
@@ -45,7 +44,7 @@
      257.95,
      263.01,
      274.84,
-     274.77
+     274.17
     ]
    },
    {
@@ -53,24 +52,26 @@
     "name": "Apple",
     "holding": false,
     "ma20_cross": null,
-    "price": 327.1,
-    "change_pct": -0.5,
+    "price": 330.45,
+    "change_pct": 0.52,
     "date": "2026-12-18",
     "is_today": true,
-    "ma5": 328.55,
-    "ma10": 337.86,
-    "ma20": 344.36,
-    "ma60": 343.56,
-    "above_ma20_pct": -5.0,
-    "rsi": 34.0,
-    "k": 13.0,
-    "d": 16.0,
-    "macd_hist": -2.884,
-    "vol_ratio": 5.63,
+    "ma5": 329.22,
+    "ma10": 338.2,
+    "ma20": 344.53,
+    "ma60": 343.61,
+    "above_ma20_pct": -4.1,
+    "rsi": 37.0,
+    "k": 17.0,
+    "d": 18.0,
+    "macd_hist": -2.67,
+    "vol_ratio": 4.13,
     "high20_prev": 359.5,
-    "vwap": 328.8,
-    "score": 0,
-    "reasons": [],
+    "vwap": 328.89,
+    "score": 1,
+    "reasons": [
+     "盤中站上均價線"
+    ],
     "blockers": [
      "股價在月線之下",
      "月線往下彎"
@@ -86,7 +87,7 @@
      327.68,
      326.57,
      328.73,
-     327.1
+     330.45
     ]
    },
    {
@@ -94,26 +95,26 @@
     "name": "NVIDIA",
     "holding": false,
     "ma20_cross": null,
-    "price": 135.74,
-    "change_pct": -1.47,
+    "price": 135.8,
+    "change_pct": -1.43,
     "date": "2026-12-18",
     "is_today": true,
-    "ma5": 127.93,
+    "ma5": 127.94,
     "ma10": 128.63,
     "ma20": 139.12,
     "ma60": 183.7,
     "above_ma20_pct": -2.4,
     "rsi": 43.0,
-    "k": 55.0,
+    "k": 56.0,
     "d": 33.0,
-    "macd_hist": 1.852,
-    "vol_ratio": 3.29,
+    "macd_hist": 1.856,
+    "vol_ratio": 2.56,
     "high20_prev": 171.5,
-    "vwap": 136.44,
+    "vwap": 136.34,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=55）"
+     "KD 低檔黃金交叉（K=56）"
     ],
     "blockers": [
      "股價在月線之下",
@@ -130,7 +131,7 @@
      119.22,
      123.28,
      137.77,
-     135.74
+     135.8
     ]
    },
    {
@@ -138,31 +139,30 @@
     "name": "Astera Labs",
     "holding": false,
     "ma20_cross": null,
-    "price": 239.42,
-    "change_pct": 0.68,
+    "price": 231.51,
+    "change_pct": -2.65,
     "date": "2026-12-18",
     "is_today": true,
-    "ma5": 211.36,
-    "ma10": 198.33,
-    "ma20": 202.32,
-    "ma60": 255.43,
-    "above_ma20_pct": 18.3,
-    "rsi": 58.0,
-    "k": 75.0,
-    "d": 54.0,
-    "macd_hist": 7.197,
-    "vol_ratio": 2.31,
+    "ma5": 209.77,
+    "ma10": 197.54,
+    "ma20": 201.92,
+    "ma60": 255.3,
+    "above_ma20_pct": 14.7,
+    "rsi": 55.0,
+    "k": 71.0,
+    "d": 53.0,
+    "macd_hist": 6.692,
+    "vol_ratio": 1.9,
     "high20_prev": 240.05,
-    "vwap": 237.41,
-    "score": 3,
+    "vwap": 236.68,
+    "score": 2,
     "reasons": [
-     "KD 低檔黃金交叉（K=75）",
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "KD 低檔黃金交叉（K=71）",
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
      "月線往下彎",
-     "離月線 18.3% 太遠，不追高"
+     "離月線 14.7% 太遠，不追高"
     ],
     "candidate": false,
     "recent_closes": [
@@ -175,7 +175,7 @@
      187.8,
      207.41,
      237.81,
-     239.42
+     231.51
     ]
    },
    {
@@ -183,27 +183,26 @@
     "name": "Texas Instruments",
     "holding": false,
     "ma20_cross": null,
-    "price": 288.42,
-    "change_pct": -0.84,
+    "price": 286.89,
+    "change_pct": -1.37,
     "date": "2026-12-18",
     "is_today": true,
-    "ma5": 274.69,
-    "ma10": 275.41,
-    "ma20": 278.03,
-    "ma60": 286.97,
-    "above_ma20_pct": 3.7,
-    "rsi": 53.0,
-    "k": 63.0,
-    "d": 46.0,
-    "macd_hist": 1.072,
-    "vol_ratio": 2.46,
+    "ma5": 274.38,
+    "ma10": 275.26,
+    "ma20": 277.95,
+    "ma60": 286.94,
+    "above_ma20_pct": 3.2,
+    "rsi": 52.0,
+    "k": 62.0,
+    "d": 45.0,
+    "macd_hist": 0.974,
+    "vol_ratio": 1.82,
     "high20_prev": 301.0,
-    "vwap": 287.43,
-    "score": 3,
+    "vwap": 287.45,
+    "score": 2,
     "reasons": [
      "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=63）",
-     "盤中站上均價線"
+     "KD 低檔黃金交叉（K=62）"
     ],
     "blockers": [
      "月線往下彎"
@@ -219,7 +218,7 @@
      259.04,
      273.26,
      290.88,
-     288.42
+     286.89
     ]
    },
    {
@@ -227,29 +226,27 @@
     "name": "SpaceX",
     "holding": false,
     "ma20_cross": null,
-    "price": 152.45,
-    "change_pct": 0.03,
+    "price": 149.72,
+    "change_pct": -1.76,
     "date": "2026-12-18",
     "is_today": true,
-    "ma5": 149.65,
-    "ma10": 143.36,
-    "ma20": 138.38,
-    "ma60": 144.54,
-    "above_ma20_pct": 10.2,
-    "rsi": 62.0,
-    "k": 93.0,
-    "d": 87.0,
-    "macd_hist": 2.261,
-    "vol_ratio": 2.55,
+    "ma5": 149.11,
+    "ma10": 143.08,
+    "ma20": 138.24,
+    "ma60": 144.5,
+    "above_ma20_pct": 8.3,
+    "rsi": 58.0,
+    "k": 89.0,
+    "d": 86.0,
+    "macd_hist": 2.086,
+    "vol_ratio": 2.3,
     "high20_prev": 152.71,
-    "vwap": 152.47,
+    "vwap": 151.99,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
-    "blockers": [
-     "離月線 10.2% 太遠，不追高"
-    ],
+    "blockers": [],
     "candidate": false,
     "recent_closes": [
      128.2,
@@ -261,7 +258,7 @@
      149.25,
      147.21,
      152.41,
-     152.45
+     149.72
     ]
    }
   ]
