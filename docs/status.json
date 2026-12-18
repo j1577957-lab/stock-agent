@@ -3,17 +3,11 @@
     "eng": "idle",
     "cal": "idle",
     "mail": "idle",
-    "stock": "busy",
+    "stock": "error",
     "shop": "off",
     "crawl": "idle"
   },
   "radio": [
-    {
-      "id": 3344,
-      "who": "策略技師",
-      "tech": "stock",
-      "msg": "12/18 04:01｜美股盤中掃描 6 檔，0 檔通過初篩"
-    },
     {
       "id": 3345,
       "who": "爬蟲技師",
@@ -607,19 +601,23 @@
       "who": "策略技師",
       "tech": "stock",
       "msg": "12/19 05:01｜美股盤中掃描 6 檔，0 檔通過初篩"
+    },
+    {
+      "id": 3444,
+      "who": "策略技師",
+      "tech": "stock",
+      "msg": "12/19 05:16｜⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
     }
   ],
   "meta": {
     "stock": {
-      "last_done": "2026-12-19T05:01:18+08:00",
-      "last_msg": "美股盤中掃描 6 檔，0 檔通過初篩",
-      "since": "2026-12-19T05:15:54+08:00",
-      "task": "美股盤後報告"
+      "last_done": "2026-12-19T05:16:16+08:00",
+      "last_msg": "⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
     },
     "crawl": {
       "last_done": "2026-12-19T02:23:32+08:00",
       "last_msg": "主動ETF：28 檔，被加碼 33 檔股票（緯穎×5、世芯-KY×4、穩懋×3、台達電×3、文曄×2）"
     }
   },
-  "updated": "2026-12-19T05:15:54+08:00"
+  "updated": "2026-12-19T05:16:16+08:00"
 }
