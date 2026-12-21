@@ -273,7 +273,7 @@
  },
  "tw": {
   "mode": "tw_post",
-  "time": "2026-12-21 14:00",
+  "time": "2026-12-21 14:16",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -295,7 +295,7 @@
     "macd_hist": 0.244,
     "vol_ratio": 0.45,
     "high20_prev": 29.7,
-    "vwap": 27.52,
+    "vwap": 27.51,
     "score": 1,
     "reasons": [
      "KD 低檔黃金交叉（K=49）"
@@ -639,7 +639,7 @@
     "macd_hist": 0.708,
     "vol_ratio": 0.35,
     "high20_prev": 98.4,
-    "vwap": 83.0,
+    "vwap": 83.12,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
