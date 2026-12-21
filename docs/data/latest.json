@@ -1,7 +1,7 @@
 {
  "us": {
   "mode": "us_post",
-  "time": "2026-12-22 05:46",
+  "time": "2026-12-22 06:01",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -235,7 +235,7 @@
     "k": 87.0,
     "d": 87.0,
     "macd_hist": 2.161,
-    "vol_ratio": 0.82,
+    "vol_ratio": 0.83,
     "high20_prev": 156.97,
     "vwap": 152.66,
     "score": 1,
