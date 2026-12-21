@@ -3,17 +3,11 @@
     "eng": "idle",
     "cal": "idle",
     "mail": "idle",
-    "stock": "busy",
+    "stock": "idle",
     "shop": "off",
     "crawl": "busy"
   },
   "radio": [
-    {
-      "id": 3387,
-      "who": "策略技師",
-      "tech": "stock",
-      "msg": "12/18 12:46｜台股盤中掃描 14 檔，0 檔通過初篩"
-    },
     {
       "id": 3388,
       "who": "策略技師",
@@ -607,14 +601,18 @@
       "who": "策略技師",
       "tech": "stock",
       "msg": "12/21 12:45｜台股盤中掃描 14 檔，2 檔通過初篩；判斷：⚠️ AI 暫停（Anthropic API 金鑰無效，請檢查 GitHub Secrets）"
+    },
+    {
+      "id": 3487,
+      "who": "策略技師",
+      "tech": "stock",
+      "msg": "12/21 13:01｜台股盤中掃描 14 檔，1 檔通過初篩；判斷：⚠️ AI 暫停（Anthropic API 金鑰無效，請檢查 GitHub Secrets）"
     }
   ],
   "meta": {
     "stock": {
-      "last_done": "2026-12-21T12:45:59+08:00",
-      "last_msg": "台股盤中掃描 14 檔，2 檔通過初篩；判斷：⚠️ AI 暫停（Anthropic API 金鑰無效，請檢查 GitHub Secrets）",
-      "since": "2026-12-21T13:00:41+08:00",
-      "task": "台股盤中掃描"
+      "last_done": "2026-12-21T13:01:12+08:00",
+      "last_msg": "台股盤中掃描 14 檔，1 檔通過初篩；判斷：⚠️ AI 暫停（Anthropic API 金鑰無效，請檢查 GitHub Secrets）"
     },
     "crawl": {
       "last_done": "2026-12-21T12:08:10+08:00",
@@ -623,5 +621,5 @@
       "task": "抓台股、美股新聞"
     }
   },
-  "updated": "2026-12-21T13:00:41+08:00"
+  "updated": "2026-12-21T13:01:12+08:00"
 }
