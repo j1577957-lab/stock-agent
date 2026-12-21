@@ -273,40 +273,39 @@
  },
  "tw": {
   "mode": "tw_intraday",
-  "time": "2026-12-21 09:15",
+  "time": "2026-12-21 09:30",
   "stocks": [
    {
     "symbol": "5465.TWO",
     "name": "富驊",
     "holding": false,
     "ma20_cross": null,
-    "price": 27.4,
-    "change_pct": 0.18,
-    "date": "2026-12-18",
-    "is_today": false,
-    "ma5": 26.52,
-    "ma10": 27.08,
-    "ma20": 26.83,
-    "ma60": 31.86,
-    "above_ma20_pct": 2.1,
-    "rsi": 47.0,
-    "k": 47.0,
-    "d": 42.0,
-    "macd_hist": 0.235,
-    "vol_ratio": 0.57,
+    "price": 27.85,
+    "change_pct": 1.64,
+    "date": "2026-12-21",
+    "is_today": true,
+    "ma5": 26.84,
+    "ma10": 27.22,
+    "ma20": 27.0,
+    "ma60": 31.79,
+    "above_ma20_pct": 3.1,
+    "rsi": 49.0,
+    "k": 54.0,
+    "d": 46.0,
+    "macd_hist": 0.295,
+    "vol_ratio": 0.38,
     "high20_prev": 29.7,
-    "vwap": null,
-    "score": 1,
+    "vwap": 27.7,
+    "score": 2,
     "reasons": [
-     "KD 低檔黃金交叉（K=47）"
+     "KD 低檔黃金交叉（K=54）",
+     "盤中站上均價線"
     ],
     "blockers": [
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
-     26.45,
      28.05,
      28.0,
      29.0,
@@ -315,7 +314,8 @@
      25.6,
      26.0,
      27.35,
-     27.4
+     27.4,
+     27.85
     ]
    },
    {
@@ -323,35 +323,32 @@
     "name": "主動中信台灣收益",
     "holding": false,
     "ma20_cross": null,
-    "price": 6.34,
-    "change_pct": -2.01,
-    "date": "2026-12-18",
-    "is_today": false,
-    "ma5": 6.2,
-    "ma10": 6.3,
-    "ma20": 6.54,
-    "ma60": 8.02,
-    "above_ma20_pct": -3.0,
-    "rsi": 43.0,
-    "k": 46.0,
-    "d": 33.0,
-    "macd_hist": 0.044,
-    "vol_ratio": 0.97,
+    "price": 6.42,
+    "change_pct": 1.26,
+    "date": "2026-12-21",
+    "is_today": true,
+    "ma5": 6.26,
+    "ma10": 6.29,
+    "ma20": 6.55,
+    "ma60": 7.96,
+    "above_ma20_pct": -2.0,
+    "rsi": 45.0,
+    "k": 56.0,
+    "d": 41.0,
+    "macd_hist": 0.058,
+    "vol_ratio": 0.84,
     "high20_prev": 7.37,
-    "vwap": null,
-    "score": 2,
+    "vwap": 6.43,
+    "score": 1,
     "reasons": [
-     "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=46）"
+     "KD 低檔黃金交叉（K=56）"
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
-     6.47,
      6.51,
      6.42,
      6.56,
@@ -360,7 +357,8 @@
      5.92,
      6.16,
      6.47,
-     6.34
+     6.34,
+     6.42
     ]
    },
    {
@@ -368,34 +366,32 @@
     "name": "台玻",
     "holding": false,
     "ma20_cross": null,
-    "price": 54.1,
-    "change_pct": -7.68,
-    "date": "2026-12-18",
-    "is_today": false,
-    "ma5": 55.58,
-    "ma10": 57.92,
-    "ma20": 60.42,
-    "ma60": 63.24,
-    "above_ma20_pct": -10.5,
+    "price": 54.3,
+    "change_pct": 0.37,
+    "date": "2026-12-21",
+    "is_today": true,
+    "ma5": 54.88,
+    "ma10": 57.39,
+    "ma20": 60.23,
+    "ma60": 63.17,
+    "above_ma20_pct": -9.8,
     "rsi": 43.0,
     "k": 34.0,
-    "d": 31.0,
-    "macd_hist": -0.75,
-    "vol_ratio": 1.3,
+    "d": 32.0,
+    "macd_hist": -0.722,
+    "vol_ratio": 1.06,
     "high20_prev": 71.7,
-    "vwap": null,
+    "vwap": 54.33,
     "score": 1,
     "reasons": [
      "KD 低檔黃金交叉（K=34）"
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
-     59.6,
      58.4,
      58.8,
      64.6,
@@ -404,7 +400,8 @@
      54.1,
      53.3,
      58.6,
-     54.1
+     54.1,
+     54.3
     ]
    },
    {
@@ -412,34 +409,34 @@
     "name": "友達",
     "holding": false,
     "ma20_cross": null,
-    "price": 22.2,
-    "change_pct": -3.27,
-    "date": "2026-12-18",
-    "is_today": false,
-    "ma5": 21.95,
-    "ma10": 22.97,
-    "ma20": 24.32,
-    "ma60": 30.07,
-    "above_ma20_pct": -8.7,
-    "rsi": 40.0,
-    "k": 36.0,
-    "d": 27.0,
-    "macd_hist": -0.038,
-    "vol_ratio": 1.03,
+    "price": 22.95,
+    "change_pct": 3.38,
+    "date": "2026-12-21",
+    "is_today": true,
+    "ma5": 22.2,
+    "ma10": 22.81,
+    "ma20": 24.26,
+    "ma60": 29.84,
+    "above_ma20_pct": -5.4,
+    "rsi": 43.0,
+    "k": 44.0,
+    "d": 33.0,
+    "macd_hist": 0.05,
+    "vol_ratio": 1.09,
     "high20_prev": 27.55,
-    "vwap": null,
-    "score": 1,
+    "vwap": 22.75,
+    "score": 3,
     "reasons": [
-     "KD 低檔黃金交叉（K=36）"
+     "MACD 柱翻正",
+     "KD 低檔黃金交叉（K=44）",
+     "盤中站上均價線"
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
-     24.55,
      24.75,
      23.95,
      24.05,
@@ -448,7 +445,8 @@
      20.45,
      22.45,
      22.95,
-     22.2
+     22.2,
+     22.95
     ]
    },
    {
@@ -456,34 +454,33 @@
     "name": "聯電",
     "holding": false,
     "ma20_cross": null,
-    "price": 86.0,
-    "change_pct": -0.12,
-    "date": "2026-12-18",
-    "is_today": false,
-    "ma5": 83.38,
-    "ma10": 85.09,
-    "ma20": 88.28,
-    "ma60": 112.31,
-    "above_ma20_pct": -2.6,
-    "rsi": 43.0,
-    "k": 49.0,
-    "d": 34.0,
-    "macd_hist": 0.793,
-    "vol_ratio": 1.07,
+    "price": 86.8,
+    "change_pct": 0.93,
+    "date": "2026-12-21",
+    "is_today": true,
+    "ma5": 84.24,
+    "ma10": 85.06,
+    "ma20": 88.2,
+    "ma60": 111.09,
+    "above_ma20_pct": -1.6,
+    "rsi": 44.0,
+    "k": 58.0,
+    "d": 42.0,
+    "macd_hist": 0.985,
+    "vol_ratio": 0.67,
     "high20_prev": 99.2,
-    "vwap": null,
-    "score": 1,
+    "vwap": 86.43,
+    "score": 2,
     "reasons": [
-     "KD 低檔黃金交叉（K=49）"
+     "KD 低檔黃金交叉（K=58）",
+     "盤中站上均價線"
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
-     87.1,
      88.9,
      86.5,
      88.1,
@@ -492,7 +489,8 @@
      79.7,
      82.6,
      86.1,
-     86.0
+     86.0,
+     86.8
     ]
    },
    {
@@ -500,34 +498,32 @@
     "name": "合晶",
     "holding": false,
     "ma20_cross": null,
-    "price": 60.4,
-    "change_pct": -0.66,
-    "date": "2026-12-18",
-    "is_today": false,
-    "ma5": 57.72,
-    "ma10": 60.25,
-    "ma20": 63.41,
-    "ma60": 88.79,
-    "above_ma20_pct": -4.7,
+    "price": 60.6,
+    "change_pct": 0.33,
+    "date": "2026-12-21",
+    "is_today": true,
+    "ma5": 58.6,
+    "ma10": 60.02,
+    "ma20": 63.53,
+    "ma60": 87.82,
+    "above_ma20_pct": -4.6,
     "rsi": 42.0,
-    "k": 43.0,
-    "d": 32.0,
-    "macd_hist": 0.639,
-    "vol_ratio": 1.05,
+    "k": 50.0,
+    "d": 38.0,
+    "macd_hist": 0.807,
+    "vol_ratio": 0.86,
     "high20_prev": 75.7,
-    "vwap": null,
+    "vwap": 60.6,
     "score": 1,
     "reasons": [
-     "KD 低檔黃金交叉（K=43）"
+     "KD 低檔黃金交叉（K=50）"
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
-     62.9,
      63.4,
      62.9,
      65.6,
@@ -536,7 +532,8 @@
      54.2,
      57.0,
      60.8,
-     60.4
+     60.4,
+     60.6
     ]
    },
    {
@@ -544,34 +541,33 @@
     "name": "富鼎",
     "holding": false,
     "ma20_cross": null,
-    "price": 97.3,
-    "change_pct": -1.42,
-    "date": "2026-12-18",
-    "is_today": false,
-    "ma5": 95.02,
-    "ma10": 97.57,
-    "ma20": 101.75,
-    "ma60": 133.52,
-    "above_ma20_pct": -4.4,
-    "rsi": 42.0,
-    "k": 43.0,
-    "d": 32.0,
-    "macd_hist": 0.925,
-    "vol_ratio": 1.04,
+    "price": 100.0,
+    "change_pct": 2.77,
+    "date": "2026-12-21",
+    "is_today": true,
+    "ma5": 96.46,
+    "ma10": 97.58,
+    "ma20": 101.9,
+    "ma60": 132.25,
+    "above_ma20_pct": -1.9,
+    "rsi": 44.0,
+    "k": 54.0,
+    "d": 39.0,
+    "macd_hist": 1.237,
+    "vol_ratio": 1.36,
     "high20_prev": 118.0,
-    "vwap": null,
-    "score": 1,
+    "vwap": 99.5,
+    "score": 2,
     "reasons": [
-     "KD 低檔黃金交叉（K=43）"
+     "KD 低檔黃金交叉（K=54）",
+     "盤中站上均價線"
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
-     99.9,
      102.5,
      101.0,
      103.5,
@@ -580,7 +576,8 @@
      90.6,
      95.7,
      98.7,
-     97.3
+     97.3,
+     100.0
     ]
    },
    {
@@ -588,36 +585,33 @@
     "name": "京元電子",
     "holding": false,
     "ma20_cross": null,
-    "price": 171.0,
-    "change_pct": -0.58,
-    "date": "2026-12-18",
-    "is_today": false,
-    "ma5": 161.9,
-    "ma10": 168.7,
-    "ma20": 178.03,
-    "ma60": 231.72,
-    "above_ma20_pct": -3.9,
-    "rsi": 43.0,
-    "k": 44.0,
-    "d": 31.0,
-    "macd_hist": 0.94,
-    "vol_ratio": 2.71,
+    "price": 172.0,
+    "change_pct": 0.58,
+    "date": "2026-12-21",
+    "is_today": true,
+    "ma5": 164.5,
+    "ma10": 167.8,
+    "ma20": 178.78,
+    "ma60": 229.31,
+    "above_ma20_pct": -3.8,
+    "rsi": 44.0,
+    "k": 53.0,
+    "d": 38.0,
+    "macd_hist": 1.573,
+    "vol_ratio": 0.67,
     "high20_prev": 215.5,
-    "vwap": null,
-    "score": 3,
+    "vwap": 172.67,
+    "score": 2,
     "reasons": [
-     "量能放大 2.7 倍",
      "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=44）"
+     "KD 低檔黃金交叉（K=53）"
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
-     181.0,
      176.5,
      176.5,
      180.0,
@@ -626,7 +620,8 @@
      151.0,
      156.5,
      172.0,
-     171.0
+     171.0,
+     172.0
     ]
    },
    {
@@ -634,35 +629,33 @@
     "name": "凱美",
     "holding": false,
     "ma20_cross": null,
-    "price": 81.1,
-    "change_pct": -1.7,
-    "date": "2026-12-18",
-    "is_today": false,
-    "ma5": 78.54,
-    "ma10": 80.87,
-    "ma20": 83.35,
-    "ma60": 101.69,
-    "above_ma20_pct": -2.7,
-    "rsi": 45.0,
-    "k": 46.0,
-    "d": 34.0,
-    "macd_hist": 0.458,
-    "vol_ratio": 0.81,
+    "price": 82.7,
+    "change_pct": 1.97,
+    "date": "2026-12-21",
+    "is_today": true,
+    "ma5": 79.88,
+    "ma10": 80.8,
+    "ma20": 83.72,
+    "ma60": 101.09,
+    "above_ma20_pct": -1.2,
+    "rsi": 46.0,
+    "k": 56.0,
+    "d": 41.0,
+    "macd_hist": 0.682,
+    "vol_ratio": 0.56,
     "high20_prev": 98.4,
-    "vwap": null,
-    "score": 2,
+    "vwap": 82.43,
+    "score": 3,
     "reasons": [
      "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=46）"
+     "KD 低檔黃金交叉（K=56）",
+     "盤中站上均價線"
     ],
     "blockers": [
-     "股價在月線之下",
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "股價在月線之下"
     ],
     "candidate": false,
     "recent_closes": [
-     83.4,
      84.4,
      83.8,
      85.8,
@@ -671,7 +664,8 @@
      75.2,
      77.9,
      82.5,
-     81.1
+     81.1,
+     82.7
     ]
    },
    {
@@ -679,35 +673,33 @@
     "name": "群益臺灣加權正2",
     "holding": true,
     "ma20_cross": null,
-    "price": 7.66,
-    "change_pct": -0.26,
-    "date": "2026-12-18",
-    "is_today": false,
-    "ma5": 7.29,
+    "price": 7.91,
+    "change_pct": 3.26,
+    "date": "2026-12-21",
+    "is_today": true,
+    "ma5": 7.44,
     "ma10": 7.52,
-    "ma20": 8.02,
-    "ma60": 10.3,
-    "above_ma20_pct": -4.4,
-    "rsi": 44.0,
-    "k": 44.0,
-    "d": 31.0,
-    "macd_hist": 0.036,
-    "vol_ratio": 1.0,
+    "ma20": 8.05,
+    "ma60": 10.22,
+    "above_ma20_pct": -1.8,
+    "rsi": 46.0,
+    "k": 57.0,
+    "d": 39.0,
+    "macd_hist": 0.079,
+    "vol_ratio": 1.01,
     "high20_prev": 9.53,
-    "vwap": null,
+    "vwap": 7.92,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=44）"
+     "KD 低檔黃金交叉（K=57）"
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
-     7.98,
      8.0,
      7.82,
      8.01,
@@ -716,7 +708,8 @@
      6.83,
      7.11,
      7.68,
-     7.66
+     7.66,
+     7.91
     ]
    },
    {
@@ -724,35 +717,33 @@
     "name": "元大台灣50",
     "holding": true,
     "ma20_cross": null,
-    "price": 90.0,
-    "change_pct": 0.06,
-    "date": "2026-12-18",
-    "is_today": false,
-    "ma5": 87.7,
-    "ma10": 88.92,
-    "ma20": 91.76,
-    "ma60": 101.07,
-    "above_ma20_pct": -1.9,
-    "rsi": 45.0,
-    "k": 46.0,
-    "d": 32.0,
-    "macd_hist": 0.033,
-    "vol_ratio": 0.69,
+    "price": 91.25,
+    "change_pct": 1.39,
+    "date": "2026-12-21",
+    "is_today": true,
+    "ma5": 88.54,
+    "ma10": 88.88,
+    "ma20": 91.97,
+    "ma60": 100.73,
+    "above_ma20_pct": -0.8,
+    "rsi": 47.0,
+    "k": 59.0,
+    "d": 41.0,
+    "macd_hist": 0.279,
+    "vol_ratio": 0.81,
     "high20_prev": 100.2,
-    "vwap": null,
+    "vwap": 91.37,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=46）"
+     "KD 低檔黃金交叉（K=59）"
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
-     91.65,
      91.3,
      90.45,
      91.1,
@@ -761,43 +752,41 @@
      85.0,
      86.5,
      89.95,
-     90.0
+     90.0,
+     91.25
     ]
    },
    {
     "symbol": "0052.TW",
     "name": "富邦科技",
     "holding": true,
-    "ma20_cross": null,
-    "price": 52.5,
-    "change_pct": 0.29,
-    "date": "2026-12-18",
-    "is_today": false,
-    "ma5": 50.92,
-    "ma10": 51.56,
-    "ma20": 53.16,
-    "ma60": 58.58,
-    "above_ma20_pct": -1.2,
-    "rsi": 46.0,
-    "k": 48.0,
-    "d": 32.0,
-    "macd_hist": 0.054,
-    "vol_ratio": 0.77,
+    "ma20_cross": "up",
+    "price": 53.35,
+    "change_pct": 1.62,
+    "date": "2026-12-21",
+    "is_today": true,
+    "ma5": 51.52,
+    "ma10": 51.6,
+    "ma20": 53.32,
+    "ma60": 58.39,
+    "above_ma20_pct": 0.1,
+    "rsi": 49.0,
+    "k": 62.0,
+    "d": 42.0,
+    "macd_hist": 0.212,
+    "vol_ratio": 1.08,
     "high20_prev": 58.35,
-    "vwap": null,
+    "vwap": 53.38,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=48）"
+     "KD 低檔黃金交叉（K=62）"
     ],
     "blockers": [
-     "股價在月線之下",
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
-     53.0,
      53.0,
      52.5,
      52.8,
@@ -806,7 +795,8 @@
      49.19,
      50.2,
      52.35,
-     52.5
+     52.5,
+     53.35
     ]
    },
    {
@@ -814,35 +804,33 @@
     "name": "元大台灣50正2",
     "holding": true,
     "ma20_cross": null,
-    "price": 23.79,
-    "change_pct": 0.21,
-    "date": "2026-12-18",
-    "is_today": false,
-    "ma5": 22.58,
-    "ma10": 23.26,
-    "ma20": 24.86,
-    "ma60": 31.45,
-    "above_ma20_pct": -4.3,
-    "rsi": 44.0,
-    "k": 43.0,
-    "d": 30.0,
-    "macd_hist": 0.089,
-    "vol_ratio": 1.02,
+    "price": 24.55,
+    "change_pct": 3.19,
+    "date": "2026-12-21",
+    "is_today": true,
+    "ma5": 23.05,
+    "ma10": 23.25,
+    "ma20": 24.96,
+    "ma60": 31.21,
+    "above_ma20_pct": -1.7,
+    "rsi": 46.0,
+    "k": 57.0,
+    "d": 39.0,
+    "macd_hist": 0.226,
+    "vol_ratio": 0.95,
     "high20_prev": 29.55,
-    "vwap": null,
+    "vwap": 24.58,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
-     "KD 低檔黃金交叉（K=43）"
+     "KD 低檔黃金交叉（K=57）"
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
-     24.7,
      24.68,
      24.15,
      24.57,
@@ -851,7 +839,8 @@
      21.15,
      22.0,
      23.74,
-     23.79
+     23.79,
+     24.55
     ]
    },
    {
@@ -859,34 +848,30 @@
     "name": "國泰費城半導體",
     "holding": true,
     "ma20_cross": null,
-    "price": 71.85,
-    "change_pct": 2.72,
-    "date": "2026-12-18",
-    "is_today": false,
-    "ma5": 68.17,
-    "ma10": 66.92,
-    "ma20": 67.51,
-    "ma60": 76.64,
-    "above_ma20_pct": 6.4,
-    "rsi": 54.0,
-    "k": 64.0,
-    "d": 46.0,
-    "macd_hist": 0.853,
-    "vol_ratio": 0.74,
+    "price": 73.65,
+    "change_pct": 2.51,
+    "date": "2026-12-21",
+    "is_today": true,
+    "ma5": 69.56,
+    "ma10": 67.58,
+    "ma20": 67.93,
+    "ma60": 76.43,
+    "above_ma20_pct": 8.4,
+    "rsi": 57.0,
+    "k": 75.0,
+    "d": 55.0,
+    "macd_hist": 1.124,
+    "vol_ratio": 0.97,
     "high20_prev": 74.15,
-    "vwap": null,
+    "vwap": 73.73,
     "score": 2,
     "reasons": [
-     "KD 低檔黃金交叉（K=64）",
+     "KD 低檔黃金交叉（K=75）",
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
-    "blockers": [
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
-    ],
+    "blockers": [],
     "candidate": false,
     "recent_closes": [
-     67.05,
      66.95,
      64.25,
      66.6,
@@ -895,7 +880,8 @@
      65.75,
      66.6,
      69.95,
-     71.85
+     71.85,
+     73.65
     ]
    }
   ]
