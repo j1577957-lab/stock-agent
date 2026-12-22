@@ -1,7 +1,7 @@
 {
  "us": {
-  "mode": "us_post",
-  "time": "2026-12-22 06:46",
+  "mode": "us_pre",
+  "time": "2026-12-22 21:01",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -11,7 +11,7 @@
     "price": 279.21,
     "change_pct": 0.06,
     "date": "2026-12-21",
-    "is_today": true,
+    "is_today": false,
     "ma5": 270.81,
     "ma10": 267.52,
     "ma20": 268.39,
@@ -23,7 +23,7 @@
     "macd_hist": 2.236,
     "vol_ratio": 0.99,
     "high20_prev": 279.11,
-    "vwap": 278.14,
+    "vwap": null,
     "score": 4,
     "reasons": [
      "MACD 柱翻正",
@@ -54,7 +54,7 @@
     "price": 342.01,
     "change_pct": 1.26,
     "date": "2026-12-21",
-    "is_today": true,
+    "is_today": false,
     "ma5": 332.55,
     "ma10": 338.18,
     "ma20": 344.87,
@@ -64,9 +64,9 @@
     "k": 37.0,
     "d": 26.0,
     "macd_hist": -1.281,
-    "vol_ratio": 0.76,
+    "vol_ratio": 0.78,
     "high20_prev": 359.5,
-    "vwap": 340.95,
+    "vwap": null,
     "score": 1,
     "reasons": [
      "KD 低檔黃金交叉（K=37）"
@@ -97,7 +97,7 @@
     "price": 141.44,
     "change_pct": 0.16,
     "date": "2026-12-21",
-    "is_today": true,
+    "is_today": false,
     "ma5": 132.59,
     "ma10": 130.23,
     "ma20": 140.19,
@@ -107,9 +107,9 @@
     "k": 67.0,
     "d": 45.0,
     "macd_hist": 2.919,
-    "vol_ratio": 0.7,
+    "vol_ratio": 0.71,
     "high20_prev": 171.5,
-    "vwap": 142.41,
+    "vwap": null,
     "score": 3,
     "reasons": [
      "MACD 柱翻正",
@@ -141,7 +141,7 @@
     "price": 224.49,
     "change_pct": -6.7,
     "date": "2026-12-21",
-    "is_today": true,
+    "is_today": false,
     "ma5": 219.63,
     "ma10": 202.24,
     "ma20": 204.58,
@@ -151,9 +151,9 @@
     "k": 73.0,
     "d": 60.0,
     "macd_hist": 7.135,
-    "vol_ratio": 0.9,
+    "vol_ratio": 0.91,
     "high20_prev": 244.0,
-    "vwap": 221.41,
+    "vwap": null,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -181,7 +181,7 @@
     "price": 299.03,
     "change_pct": -0.29,
     "date": "2026-12-21",
-    "is_today": true,
+    "is_today": false,
     "ma5": 284.42,
     "ma10": 279.03,
     "ma20": 280.37,
@@ -193,7 +193,7 @@
     "macd_hist": 2.733,
     "vol_ratio": 0.52,
     "high20_prev": 300.34,
-    "vwap": 296.22,
+    "vwap": null,
     "score": 3,
     "reasons": [
      "MACD 柱翻正",
@@ -225,7 +225,7 @@
     "price": 151.77,
     "change_pct": -1.45,
     "date": "2026-12-21",
-    "is_today": true,
+    "is_today": false,
     "ma5": 150.93,
     "ma10": 145.87,
     "ma20": 139.66,
@@ -237,7 +237,7 @@
     "macd_hist": 2.161,
     "vol_ratio": 0.83,
     "high20_prev": 156.97,
-    "vwap": 152.34,
+    "vwap": null,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
