@@ -260,8 +260,8 @@
   ]
  },
  "tw": {
-  "mode": "tw_pre",
-  "time": "2026-12-22 08:46",
+  "mode": "tw_intraday",
+  "time": "2026-12-22 09:00",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -289,7 +289,8 @@
      "KD 低檔黃金交叉（K=49）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -332,7 +333,8 @@
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -375,7 +377,8 @@
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -419,7 +422,8 @@
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -461,7 +465,8 @@
      "KD 低檔黃金交叉（K=62）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -504,7 +509,8 @@
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -547,7 +553,8 @@
      "KD 低檔黃金交叉（K=61）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -591,7 +598,8 @@
     ],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -634,7 +642,8 @@
      "KD 低檔黃金交叉（K=56）"
     ],
     "blockers": [
-     "股價在月線之下"
+     "股價在月線之下",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -677,7 +686,8 @@
      "KD 低檔黃金交叉（K=62）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -720,7 +730,8 @@
      "KD 低檔黃金交叉（K=64）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -763,8 +774,10 @@
      "KD 低檔黃金交叉（K=65）",
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
-    "blockers": [],
-    "candidate": true,
+    "blockers": [
+     "今天沒有交易資料（可能休市）"
+    ],
+    "candidate": false,
     "recent_closes": [
      53.0,
      52.5,
@@ -805,7 +818,8 @@
      "KD 低檔黃金交叉（K=62）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -848,8 +862,10 @@
      "短線多頭排列（價 > 5日線 > 10日線）",
      "突破前 20 日高點"
     ],
-    "blockers": [],
-    "candidate": true,
+    "blockers": [
+     "今天沒有交易資料（可能休市）"
+    ],
+    "candidate": false,
     "recent_closes": [
      66.95,
      64.25,
