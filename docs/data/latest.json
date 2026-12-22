@@ -261,7 +261,7 @@
  },
  "tw": {
   "mode": "tw_post",
-  "time": "2026-12-22 14:01",
+  "time": "2026-12-22 14:15",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -405,7 +405,7 @@
     "macd_hist": 0.084,
     "vol_ratio": 0.47,
     "high20_prev": 27.55,
-    "vwap": 22.58,
+    "vwap": 22.6,
     "score": 1,
     "reasons": [
      "MACD 柱翻正"
@@ -448,7 +448,7 @@
     "macd_hist": 1.115,
     "vol_ratio": 0.86,
     "high20_prev": 99.2,
-    "vwap": 86.32,
+    "vwap": 86.28,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -491,7 +491,7 @@
     "macd_hist": 1.011,
     "vol_ratio": 0.76,
     "high20_prev": 75.7,
-    "vwap": 62.61,
+    "vwap": 62.6,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -534,7 +534,7 @@
     "macd_hist": 1.88,
     "vol_ratio": 1.24,
     "high20_prev": 118.0,
-    "vwap": 105.04,
+    "vwap": 105.07,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -576,7 +576,7 @@
     "macd_hist": 2.037,
     "vol_ratio": 0.54,
     "high20_prev": 215.5,
-    "vwap": 174.33,
+    "vwap": 174.44,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -619,7 +619,7 @@
     "macd_hist": 0.775,
     "vol_ratio": 0.47,
     "high20_prev": 98.4,
-    "vwap": 82.97,
+    "vwap": 83.01,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -791,7 +791,7 @@
     "macd_hist": 0.329,
     "vol_ratio": 0.7,
     "high20_prev": 29.55,
-    "vwap": 24.69,
+    "vwap": 24.68,
     "score": 2,
     "reasons": [
      "MACD 柱翻正",
