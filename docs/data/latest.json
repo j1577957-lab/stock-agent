@@ -1,7 +1,7 @@
 {
  "us": {
-  "mode": "us_intraday",
-  "time": "2026-12-23 05:01",
+  "mode": "us_post",
+  "time": "2026-12-23 05:16",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -21,13 +21,12 @@
     "k": 76.0,
     "d": 62.0,
     "macd_hist": 2.228,
-    "vol_ratio": 0.6,
+    "vol_ratio": 0.61,
     "high20_prev": 280.65,
-    "vwap": 274.76,
-    "score": 2,
+    "vwap": 274.43,
+    "score": 1,
     "reasons": [
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [],
     "candidate": false,
@@ -62,9 +61,9 @@
     "k": 46.0,
     "d": 32.0,
     "macd_hist": -0.645,
-    "vol_ratio": 0.63,
+    "vol_ratio": 0.68,
     "high20_prev": 359.5,
-    "vwap": 342.1,
+    "vwap": 341.99,
     "score": 1,
     "reasons": [
      "KD 低檔黃金交叉（K=46）"
@@ -107,7 +106,7 @@
     "macd_hist": 2.924,
     "vol_ratio": 0.63,
     "high20_prev": 171.5,
-    "vwap": 135.49,
+    "vwap": 135.48,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -146,13 +145,11 @@
     "k": 65.0,
     "d": 62.0,
     "macd_hist": 5.736,
-    "vol_ratio": 1.0,
+    "vol_ratio": 1.03,
     "high20_prev": 244.0,
-    "vwap": 206.54,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "vwap": 206.57,
+    "score": 0,
+    "reasons": [],
     "blockers": [],
     "candidate": false,
     "recent_closes": [
@@ -186,13 +183,12 @@
     "k": 78.0,
     "d": 64.0,
     "macd_hist": 2.74,
-    "vol_ratio": 0.54,
+    "vol_ratio": 0.58,
     "high20_prev": 300.34,
     "vwap": 288.63,
-    "score": 2,
+    "score": 1,
     "reasons": [
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [],
     "candidate": false,
@@ -227,13 +223,11 @@
     "k": 80.0,
     "d": 85.0,
     "macd_hist": 1.823,
-    "vol_ratio": 0.69,
+    "vol_ratio": 0.72,
     "high20_prev": 156.97,
-    "vwap": 150.15,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "vwap": 149.22,
+    "score": 0,
+    "reasons": [],
     "blockers": [],
     "candidate": false,
     "recent_closes": [
