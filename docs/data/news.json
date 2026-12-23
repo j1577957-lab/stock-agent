@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 21:08",
+ "updated": "2026-12-23 21:29",
  "tw": [
   {
    "title": "台股重挫拖累週年慶業績 11月百貨營收年減9％",
@@ -252,6 +252,18 @@
     "買超",
     "外資買",
     "提款"
+   ]
+  },
+  {
+   "title": "AI利空頻傳台股重挫　新台幣逆勢收升2.4分",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pdkxHYklsU2FMdTNTV1V0SVVWZWhrTHFFODh1MFZoQ09GNXpsZTlJOHNjSlRPX1F6bWVabzhVbHlQV3RwVHRDSEdRTkViTzBBQnJGdVNXaE1OQdIBX0FVX3lxTE56U0xlZHo1Z0s1Q0RyNC1kZ1NnMVR1M1NrTFFsMEpab2NFVmdlNWc1aTJJZFpTYk5OZlE4Q0RkWWhhVzF0aTdYYmlVVjU3UFNNalRYZ0tIRlZCajRVZ3d3?oc=5",
+   "source": "經濟日報",
+   "time": "2026-12-23T10:54:28+00:00",
+   "label": "利空",
+   "score": -4,
+   "hits": [
+    "重挫",
+    "利空"
    ]
   },
   {
@@ -827,20 +839,71 @@
     "漲停",
     "大跌"
    ]
+  }
+ ],
+ "us": [
+  {
+   "title": "【即時新聞】Kensington Premium Opportunities ETF(KPO)宣布配息，每股將發放0.367美元-川爺講美股",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGF5ODZBNl9xd245ZHJyRm1FeU9lQnZrVXRYYkhFa2lmcVU3bzk1M2dicTI5dlVMNnJ5bnBqc1gyWDlsalNic3JGUktlTVM4S0laZ2tfb0h0LVk4Nmh6b3c5S3dCR3FlbExseFJiSk4wOUNPTC1WRk94NTNMcVZLeWUtSQ?oc=5",
+   "source": "CMoney投資網誌",
+   "time": "2026-12-23T13:14:23+00:00",
+   "label": "偏多",
+   "score": 1,
+   "hits": [
+    "配息"
+   ]
   },
   {
-   "title": "【最新消息】低軌衛星訂單到手，「CCL廠」大漲重返500元！-起漲K線",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWjY0c0FBZU1TeHhxSU40ek5lajhSNF9VLXZnWjdaa2VFbW5MOWY1ZzRJWkJYMjlKVkgyYWlrazJuYzZhQktua3JJbzd6c3VkRlRFYUYzcUVNRjNFeHMxamlKRTFnWEFLNC1zR3NYc2lvMElHVkd3N3IxZi1PT21jWGczNjg?oc=5",
+   "title": "【即時新聞】半導體設備族群回檔！庫力索法(KLIC)重挫8%，花旗示警週期風險-川爺講美股",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY2F5TjBsemZRWmMxc01KVzBPeVlkdGhuR1VXUF9ta2FXOEh1ZS15Rk9abkowU2x0eVdxT0FFY3A4SjZXakNNTE5sMUZNN2NVQzhmQ3dSMDRwQVNrOVdxQ3N3TjdYMWRHRG1INDdLREZKa0o5LXNJdEJNUUVxWjd5dlA0dw?oc=5",
    "source": "CMoney投資網誌",
-   "time": "2026-12-23T08:44:03+00:00",
+   "time": "2026-12-23T13:13:36+00:00",
+   "label": "利空",
+   "score": -4,
+   "hits": [
+    "重挫",
+    "回檔",
+    "示警"
+   ]
+  },
+  {
+   "title": "Anthropic還能漲三成？花旗喊買目標價185美元 揭兩大看多理由",
+   "url": "https://news.cnyes.com/news/id/6703091",
+   "source": "鉅亨網",
+   "time": "2026-12-23T13:10:03+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": []
+  },
+  {
+   "title": "【即時新聞】KBR(KBR)獲美陸軍3億美元合約且將分拆業務，單月股價大漲近10%-川爺講美股",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTjJwMUNvcVJQYUdSV2IzMllXXzBxR1NXbGE3QVZDZjJFU2Z1X2E1TU5DR3BoUl9NS1RTWEg4TmQ5bS1CVHcwazNLdlBoWm85dE5XOFViR29RWVVObFhybEU3ZWtEYWlaelNSRDBaMUlVbV92a0hPV2RPMG5rQl9XS083dw?oc=5",
+   "source": "CMoney投資網誌",
+   "time": "2026-12-23T13:09:56+00:00",
    "label": "利多",
    "score": 2,
    "hits": [
     "大漲"
    ]
-  }
- ],
- "us": [
+  },
+  {
+   "title": "【即時新聞】KB Home(KBH)第四季營收與獲利雙輸，新屋訂單大減24%-川爺講美股",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQzVnRFpMWk9QVnppbElzUlNGM2pCYm9aNWwtOTNrckduYlZrY2o2Y3FOajB4ejZsb0VkTDhoVmw0WGJSRldudGN5LXlraUVOMVdYUEl5LUxQNjZJbTZnenMxbmxjSlQwZGtSVF9ibHZuMDFNcUl0REpJWVh5M2ZWRGx2bw?oc=5",
+   "source": "CMoney投資網誌",
+   "time": "2026-12-23T13:07:21+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": []
+  },
+  {
+   "title": "【即時新聞】大綜11月自結EPS達2.51元，聯發科訂單挹注營運成長動能強勁",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeEYwUlc4RzdoNC1vc2toa0FPaktEZVZGNExMX0NNeThudV9GOVU4R194dmxDZE14MzhZcWNpVnAxaTZRQ3BuMi1OeEdwempMV0M2UlBVUXZKTllOZzB5NUNfVTZTY0ZYVFFpeFBsZWJRZkoxQXBmTlZmNkxzeGxjYkZZSnNkaEh0Um5rdlViQ1c?oc=5",
+   "source": "CMoney投資網誌",
+   "time": "2026-12-23T13:04:12+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": []
+  },
   {
    "title": "【即時新聞】Infrastructure Dividend Split Corp.(IS:CA)宣布每月配息0.15加幣，維持前期水準！-川爺講美股",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUWQ0Y1U5YVZsN3NvNGI4NGE3bl9RbEdlVzdwNmxUajZZRmNicy11SDB0aEsxVXZBZm1FSDAtRGJyaV9ac2ktRlRseWxJXzh4V3NXVkFXd0s2TGNhV0U1QUpXSERST2ZNRlkwWEtKcDdCcjdaVV8tT242azFTa3A3UTBQOA?oc=5",
@@ -850,6 +913,18 @@
    "score": 1,
    "hits": [
     "配息"
+   ]
+  },
+  {
+   "title": "美股期指在PCE通膨數據前小幅上漲，晶片股賣壓有所緩解",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXRGTDN1NEZldTdNQnpDRXJFUzR1S2JEOXpKVTJtN2VmR2tyRzFuT045WVM5SEZWM2Nnc0pPaTB3WFRQVDh5ZzFjRFVTRnkyaE1Qa2VDYUtzSENEQ29SckctbGlTWUFzcm1KbHA5WHI3NEJpaUlHOTFWMnF4VEpUQWpHaWlMLXU3ZkhHUkwzYU90b2xXTm1OTURITGlTSTI3OEZzTWplVE1oeFo0NFR2T25NNTU2T0drTlVKVWVmM0E4RmQ2?oc=5",
+   "source": "TradingKey",
+   "time": "2026-12-23T12:59:34+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": [
+    "上漲",
+    "賣壓"
    ]
   },
   {
@@ -964,6 +1039,15 @@
    "url": "https://news.cnyes.com/news/id/6702700",
    "source": "鉅亨網",
    "time": "2026-12-23T12:30:10+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": []
+  },
+  {
+   "title": "Fed對美股影響有多大？高盛驚人試算標普500竟只剩3290點美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMllLdGpzc25XbGpYaFU3YVNfUXhiaDNaT3ljc3JFOFJOLTF3bDlWbTVlV3NnR2lpUkpDTmJRbzRIMzEwR21JakxKYU85d1V6VDVkWmdlYmxCUW1kOTVtSXFkbG50TUhfN0tzUmFhbEtSQTd4RGlhZjFLRnpkWnpndVNNNWM0ZE12?oc=5",
+   "source": "AASTOCKS.com",
+   "time": "2026-12-23T12:30:00+00:00",
    "label": "中性",
    "score": 0,
    "hits": []
@@ -1429,6 +1513,15 @@
    "hits": []
   },
   {
+   "title": "Invesco納斯達克100指數ETF - 持股 - ETF",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44RHpRZUlleU9UM0tPZW44S2Q4TkR1R2phWnJLd250ODg3MV9HeGd0UjdvaU5RR3BPeFdQeThsaHBQc1JqQUZtdXNVbUlaMDlzTHlvaWhhX3E1dldnQXQyX3A5TVVreWZfOHpxR1RzVQ?oc=5",
+   "source": "MoneyDJ理財網",
+   "time": "2026-12-23T10:48:52+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": []
+  },
+  {
    "title": "【即時新聞】摩根大通BetaBuilders美國股票ETF(BBUS)宣布每股配發0.489美元季度股息-川爺講美股",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3B1U1R6ZlpkLUgyaDFmc25aekhHRmU4bmlIdThGNlFlcGVqckFXU0hCQkpmTktoN3U5QTZmNXdqQkhIY0taNjVDTjFibDRraF9qREVDOFVVdldpZE9WUnBxVUYzcjdyQXNYcl9RYWlpNFdqV2NMbERCZkU4X3I1aDhuTQ?oc=5",
    "source": "CMoney投資網誌",
@@ -1568,95 +1661,105 @@
    "hits": [
     "升息"
    ]
-  },
-  {
-   "title": "AI算力出現變天訊號？美股調整後 資金已重新投入？｜莊主",
-   "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOUUlBY3hHeE96dlhCaUU1S2ZGV0hzdGh1bVQ0UWs3Y1RlMU9uQ0lsdU15Z0tPTVZrVXEycUlxcjQ1S0hTZW1kMlpHSTJtM2JjY25RRmZkMW14c0ZDSG1OXzFsaWF2cFVvek9wbWRySGktZDMydkl4OEdVVUNVdTRSRW5YWVNKSDNzYzRzc2xfNl9ra1VrbG16T0xDVkkyWkYtR050UktUUFRHZ3J0bndVYl9yYVVPcnA1SHdsd09FWDN1UG53R2VKYk41Y3g0MDJ2Unh6UlMzS1lvWmtMcTBwek9Qa2lXUGltZHhsekFWMWRxRlNnbUtJLUdyRlp5MjVzN0dDUlFvNm8zMGxrZHlBNDVoRVFRU1JzdEV1VlI5LUdBUUkwVFUxVnlRc0kwbjRObDNabHRXNVpER25SaXFyVXRwYmxSS3FMVGJvS240dXE2aGxIaHU3M1NJZ1JIZTNqMVpQanFTUF9CbERvQ1pyckpITTJvU05RMEkzSjNMRUtIYUtX?oc=5",
-   "source": "香港01",
-   "time": "2026-12-23T10:10:25+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": []
-  },
-  {
-   "title": "【美股快訊】美國新禁令恐延長記憶體缺貨！美光的低本益比是機會嗎？-莫紹晉",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KYXRFVnBEbzdQRnNZbXh5ZXNsTU02VFl0NkVMNzlpOUhrSWJTdzc5eWVFM3N4ckMyV1FLRk1NR3ZxWm1waDRiMEhTV092Nm4yU21nOG1KUDNTQzFIR3JOS254WDJwcDJ1VllhUG5CYy1nbGJvUGdHOHBGbw?oc=5",
-   "source": "CMoney投資網誌",
-   "time": "2026-12-23T10:08:34+00:00",
-   "label": "偏空",
-   "score": -1,
-   "hits": [
-    "禁令"
-   ]
-  },
-  {
-   "title": "通脹數據來襲，標普500指數交易員聚焦7,300點支撐位與7,210點「最大痛苦」價位 | 期權市場統計",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUpMVzBIeE1FQ1NrVzcxVnBjTzcxTVZpc3BxNExOWjNacmo1VjhvY01sc2xKbTlkYzdGZlFPVTBlaFYtbi15VlZlOERzdmZXSzRHcWlZQzBiR250S0R4NG5WYi1xOGhnZ1ZOQkhIVEd1VEFFdGZOYUppUWp6Z3RLMURISFd2SVN6QkpyZlVzOEM0WVJreEZ0ak5aZUNUMW9PMmdKYThjVGtDZHNY?oc=5",
-   "source": "Moomoo",
-   "time": "2026-12-23T10:07:11+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": []
-  },
-  {
-   "title": "白天看台股順手買美股! 券商累計成交破25億",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yeDZuWmVGaVl4X2Y0dEF5MW4wZlpOQ2pGUnlkT1Y4dTVKcVRxRHpNTWhreGFQUExQdnlWTF9KYUdtcV91U2k5UlVMT2J5aFlqdnQ4T0dHSk1TdUds?oc=5",
-   "source": "非凡新聞台",
-   "time": "2026-12-23T10:06:00+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": []
-  },
-  {
-   "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHdXcXBNQ0JjamRIdEJhcnUtVWtmdkZ5bGxRcHpzbXBlbmFiVHpiOTJBektMazVfN2dUQmtieWgxMG5VNWxuVHhTUUNXUW9xUk1xeWYxd1B6X3RxSWZnR05WemZjSXdNdXhIc2NXbEMyUkh3VXdmYWxtc3Y1TWRURGxoUUxacTkybjNZa213?oc=5",
-   "source": "CMoney投資網誌",
-   "time": "2026-12-23T10:02:43+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": []
-  },
-  {
-   "title": "急殺1,396點外資反手買超約略104億！盤面動能猶存蓄勢反彈，動能排行鎖定 中華資安 安碁資訊 浩鼎",
-   "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxNaHhkblRvN1BJWF9FZlZaLWdZRjEwMndqVk8wU1NTQXNoSmtkNm1YaC1FVnJCc0tKTlM5cnoycGJkcVVfR2NrbWF6ajdudUc3bUlXUjVrdjFFUkpQb3FVUHR3eVJSbUpCTURreVBBQnhTU1RRbUV1TDBNckgyTUF4dlQtNU5mVU9xTVRaZjJROWtGbXQwT1pGanY3ZVNKbjRiUGlESmsxSUFGYUxSUEJhNDc0TDRnRklSZXNwQWZqTWdlS05lYzlPZlZFT2JQdERzN1dCYmdPM3hCVEFTN3FqWEo2Qm5taHBBMy03QW10R3N6dk5fWHhJWUtXMTI2QjhKUnhad2F1dzRaRE1LSkt0LUM0TFJxM1VzVXk4aGpiRHlyTlc4X1hkeXJRNUNjLTBCUVBYVU9jaENyM19ETVIwd29uSER5MGFVRkw4UVRGdlpKODZMTUhDbnIyME1CTFhfZ2ZzMVdzcHRGbWxfZE1zNDZQam1FeEFfUlF0aE91eWsza3NjcUw5bWxWbnhPa1RCaFdmb1hoWHF3NkIzY3FUZUpERThTX0NNODVfRkNHaVp4YmgtSXhYb2JkQXB6NTJfLTZOX0ZoeW95N0VaMC1tQ2hSTmVTYkhXY1dnaFcwTHRfNEZhTkFwTHBpbUxidlZrTTQ4SlR2QzdNcTBBUmZTLW5fVnN1UVFYQTlrVGRZTEwtZDNXYlpMdHZZN0NmcU45dG9pU1JhRmlweDdjWlFud3JIRmQwUl9iYnhTbFE2bjlCRzBuTXAzNE5SUkJXUGZYNENnTzBOd1NGZk5kNjgyTXpySEp3UGZO?oc=5",
-   "source": "永豐金證券",
-   "time": "2026-12-23T09:57:48+00:00",
-   "label": "利多",
-   "score": 2,
-   "hits": [
-    "反彈",
-    "買超"
-   ]
-  },
-  {
-   "title": "AI熱潮續燒 2027首季投資聚焦美股與美債",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yUFVRdDNScG1MNG5saHhjOTBuVGdycFp0ei1CWlQzOHZ1NUpfX3F4RWlTM3ZvZHhsbWNYaGdUc2Z1Uy1Ld1dVaGozLW45U0R1blV3Z24xTDQ?oc=5",
-   "source": "自由時報",
-   "time": "2026-12-23T09:47:05+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": []
-  },
-  {
-   "title": "美股23小時投資新時代元大證券投資先生APP一站掌握台美股| 股市要聞| 股市",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rWlQyUlIzdXRWRlB6SzVXbkw2ZmhWaEhGNVlFaThodS1YRE5zVllFT1k5RGNETmo4UTBzWFAxYUs2TzVSS0pVQXZkdHI2dlYxZDRzcW02bzlBRFh2RUt6d0M5R1ZpSVc1MXBOTDFjcUZaZXJMSW8yamUyYXQ?oc=5",
-   "source": "UDN",
-   "time": "2026-12-23T09:44:10+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": []
-  },
-  {
-   "title": "美股23小時投資新時代 元大證券投資先生APP一站掌握台美股",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vdHNtUHYycUpWbUVNQVlmZC0xSkVaQlA2LVFad09YQ3VhWk93cUJ1UGdnTDk0N2FZeWlqb2xjZWM0ZWlSZjNucDVjWnQzdUNV0gFWQVVfeXFMUHhmN25IeEYxYWQxekRHdWk3bGc4OWliVTRkV0d6S1o1Qm1hSVctVUE4a2FvcXIteXQzaGhOOXpBWG1ySW5pY09EUDdOOVJhcExITkNQRnc?oc=5",
-   "source": "UDN",
-   "time": "2026-12-23T09:44:10+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": []
   }
  ],
  "geo": [
+  {
+   "title": "全球聊天室-伊朗無人機驚見美製晶片 美國科技封鎖失靈 1223",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3ZVJJTDY2VDNoWTBxZDl5SUhkd3NOSWsycXpqS0ZfSFBGRVBRaUhqZ3AwTEhkUktheHVfNWxxclgtLUxRMXhBLUdnUldOTWl3Y0s3cjY4dm9hNTRGdnd4NEZRN2hKb0dVSDVlWnZCYkNmQktkSVlJ?oc=5",
+   "source": "美洲台灣日報",
+   "time": "2026-12-23T13:25:03+00:00",
+   "label": "利空",
+   "score": -2,
+   "hits": [
+    "封鎖"
+   ],
+   "topic": "中東"
+  },
+  {
+   "title": "日議員示警「2028年前台海恐升溫」！曝美中頻會面內幕 籲日本強化防衛與外交布局",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sWGtzVGdRNGlKYXpvY0xWbkNKOFc0Qy1ncHlKUF9BUkpiSFlaZEVPcktNSVpBemdfc3FBcEN0cnRWbE5TeVI0QmEzcHFwSTQzblEyVTRZVXNwTlk?oc=5",
+   "source": "鏡週刊Mirror Media",
+   "time": "2026-12-23T13:22:00+00:00",
+   "label": "利空",
+   "score": -2,
+   "hits": [
+    "示警",
+    "升溫"
+   ],
+   "topic": "美中科技"
+  },
+  {
+   "title": "耶誕停火前夕俄羅斯狂轟烏克蘭 釀至少19死數十傷",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80LXN4bTZ4NWx5aGFMdU5FT3gyeU1qOTAwcnBwaFgyU1FCZDd6ZHhNSmZqWmN1clRIX0xKVHlIVjNSMmxqZllxb05uSEY2TDR3MTlKT2pNaDdpb1Q3NlVDNA?oc=5",
+   "source": "民視新聞網",
+   "time": "2026-12-23T13:20:46+00:00",
+   "label": "利多",
+   "score": 2,
+   "hits": [
+    "停火"
+   ],
+   "topic": "俄烏"
+  },
+  {
+   "title": "晶片股恐現政治折價！美出口管制升級引爆恐慌分析師：止跌只能自然靜待、「減碼拉高現金」保彈性",
+   "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOMU9JZEcxNTBJWGs0Ql9iUXFxZzY1aVgtS0swSndPYmtNV1ZxWlUxLTJ1aS1SUFFwZFlIVmkxbEtQTE5ocW4za2dLNzhDU283UnF6TEFXQTBtNXlMT3hiME5SVUJOQ1RKM0djeWlMazFGMzMwTlpvR0twSnJmNjFGeDRZdFdWMkUyN29iU3R2N0RRekU1Zi1LSFN5dGwwSlRKblItZG5Fal9mTWZTNVRXRm1BUjhrWUwxemJmV2tmZkhqRjdGVnVtaVdtdldDenlRd2R4VkRxV2NQSU9pOENsYXY1V2Q2aVl4YlRGN0k3X2NJckxNZTV5Xy1keU9VTkVGSlduOTI1MDBhVjNlbWlCT3JzdzlSeEV3cjdPcS1oZFBuNm9VWklDVjNsQ0dVQi1UbDlYSngzZ2RULXY5Wkp1aElnc0cwVHB4RjRuTVh6eXBHQTJYMF81LWFfQ0VqYlhBVmNxbDNDUHVrOXZzN0NuX0tDaGhzWXZyREtUNnZYTU5sb1RyY2xtZzRZc3pNV1JFT0FieEg4U3kzZnBnUzVKbFcxdUs5NngwajlUQ2RqOWdScTR0SE9rNFgtd0c5cTJUUlR1WG9VTjFLS3ZnMkRNSFp4TlFNd3FsS3J5QktGTlpvTFFKSzhSQVY1ZVRDeVdVdEhsWkt4NXpsdmNRbnJDaGVYWktWUFlaeGEzRi1BV0Z2RTh1dGFKMzdTQ1k?oc=5",
+   "source": "Yahoo股市",
+   "time": "2026-12-23T13:15:00+00:00",
+   "label": "偏空",
+   "score": -1,
+   "hits": [
+    "止跌",
+    "減碼",
+    "恐慌",
+    "出口管制"
+   ],
+   "topic": "美中科技"
+  },
+  {
+   "title": "基輔清晨一度超過33萬人斷電！美國斡旋俄烏耶誕停火生效前夕，俄軍猛轟烏克蘭釀至少10人喪生| 國際中心| 新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uZDRpRUVtSllrVVdobEwycWZhMzkxU2c3NmVua19aTXpmdW9uemM3NHlpZUxScGRZVmVwaVk5eEFhODRuSTJTX0hMRDBIdw?oc=5",
+   "source": "風傳媒",
+   "time": "2026-12-23T13:13:00+00:00",
+   "label": "利多",
+   "score": 2,
+   "hits": [
+    "停火"
+   ],
+   "topic": "俄烏"
+  },
+  {
+   "title": "用美國晶片打美軍！ 伊朗經中國等第3方取得輝達晶片",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jNTk0V1BnT0ZMU0czSWZaRDJSR3lKcVpqQzd3a1RXU1pNZ2lCUXE4RDEwSmQ2bkhILTZHVVZkU01HMDFkb0hXNF9iOURraHl6cFkzbS1wSWlWRDROaTNRQWFPN3NyZ9IBa0FVX3lxTFBFcDM0dGh4ejYza0NoZ25Bai1FN0cxZEdLZTF5Nm1NbjF1dGlrUlUtSEhVejlKbmJXNEtqc0JvcS15YTBoc3FJNXFuQm0yWkh1a0JBZHpiZ0VJMWhaalpJYkRMYnI5azZMNHo0?oc=5",
+   "source": "自由時報",
+   "time": "2026-12-23T13:11:38+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "topic": "中東"
+  },
+  {
+   "title": "京元電子宣布2027年資本支出392億元　擴充高效能運算測試產能",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MUHdWNnNzNFlYQ2ZlVFQ3ZnBRR0NYaFJPczRTXzdScXE3NkkxNmJ2WkdxWTRyOThWcTVoVzVUU1V1ZFZkeHZkczhHbXlDNVZXRHfSAVBBVV95cUxOOTFZOTB1bDI4cVRGY3VpazJYbmdWWTVxczJYYTc5VU5BMTRxY2dSVXVPT1ExeEhHQndmclBTd242bDA3V0VpQldfbVoyeXBZUA?oc=5",
+   "source": "ETtoday財經雲",
+   "time": "2026-12-23T13:08:00+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "topic": "綜合"
+  },
+  {
+   "title": "美加嚴晶片出口管制 施振榮：全球AI晶片都要靠台灣",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpamR5VFVEMEdtd0lRb0E0RjFJNDJ2djFHSm9OZ3oyWEFoNHAtdHc0T0JpWFl6M3JoTWlGR1RYcGNWTDV6QU11NE1DSElndUxvaXVoN0w3WmRuVFNSdEpUc2530gFnQVVfeXFMUFVHeEZrQjZrZWdza1cwU2wzRUdudnRzM082WTVWWEd5bVNESWZITnBySHZuWlZ0THZTb3FlT1B5MG9EcjFZZE1OSFZuNGtyLWpoeThvYzN0c3NMb09JZ3VqRERQZjRkMA?oc=5",
+   "source": "大紀元",
+   "time": "2026-12-23T13:06:00+00:00",
+   "label": "偏空",
+   "score": -1,
+   "hits": [
+    "出口管制"
+   ],
+   "topic": "美中科技"
+  },
   {
    "title": "晤以總理 川普：對伊朗無立即計畫",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeEQ4bDhfQ2FISktPc1B3ZHZnOVpPWldHSnFvanZST29paXBsOTU0TGlCWTdZbG9LWXFKR3REMlhObjRtb2ktM3VBa0JUWGRXYWJRZnc5dkJEcXNIZFAtV3NVU3IyOUgtRXN3RDJLeUlHVFljQWpWNEhSSkkwS0NkaWt6QkdOcHhsRmpfQXRualMxa3Q3c2NuSGpyVVpVQ0pnUERLTE1tNzdyOWwydzh6dTZkQnZNV3ZxVDBfc0stMEtUeXlnUFZ4bHZ4Z05MaXFqN1ViaW43NndsSzhrU09ZTXg2NXBmY3lyakEwa2EyTzNURk9lSzQxdW16eTlJUQ?oc=5",
@@ -1705,6 +1808,26 @@
    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxObFBHdUd2bmZlLUJaZjFJMTFFU0l6Q3hScFNzTWNzTWkzNFF1V2IxclhhcHRqQ0NEN1ZzRTRTdjVhekpzX3ZfdU9tRGVIRXkxRkRJWlVtOUZVWnhDX3M5QXptaHhOT2d6SFhBNi00WFNnT0F6X2hIM0dqZDVwemRIVURvQ1k2UVNfMEZUTlNBRF9lU0hpUGRVeVN5NkNMdHRSa2VRVDZuTFE1TGkzOUNtdldzeDRwYnpKZFZKcjdZY3lPNWRqWldRMXdHNVN1TkJ4dTlqVnBtZnBsVUxTNlJOVndHMmNDZTVKZHdBRnNobDloUjBPVFNpanBMSGJ5SEpkZW55Q3RYWjBYUWZSZXVVdXZwTjFvZ0tsZ2hPYXE4VmVUM3lLVXRFd0gxLW44d2FrNXc?oc=5",
    "source": "新唐人亞太電視台",
    "time": "2026-12-23T12:51:18+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "topic": "美中科技"
+  },
+  {
+   "title": "反制美晶片法？傳北京擬祭稀土新規含中稀土外國設備也恐受限| 全球財經| 全球",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5feS00RDRaY255d3hhSzNrNHZRWFFwSkVkZmxlalZ1bmZKZHhsWlpYaUVMdHhzSWdYS3BYaVhBZ2h1QzU4dEFmaThZSjByc3Vo?oc=5",
+   "source": "UDN",
+   "time": "2026-12-23T12:49:58+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "topic": "美中科技"
+  },
+  {
+   "title": "工信部：進一步規範稀土領域相關行政處罰裁量工作",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LQXMtUUtodmNrNzZWN3UtanE3ZjZTUFJpRktvcFNVbnNaNHlzTEZFZlhxWk5Eb05UOS1FcHllX3puS2xqX3loOVpuWmVSYXFGTE9pZWI1NmliVFAyMVdzTWpBZGg3Q3FXRnMzSW5Xbw?oc=5",
+   "source": "AASTOCKS.com",
+   "time": "2026-12-23T12:49:00+00:00",
    "label": "中性",
    "score": 0,
    "hits": [],
@@ -1870,6 +1993,16 @@
    "topic": "中東"
   },
   {
+   "title": "以色列新總理會川普談中東局勢同意就敘利亞議題展開對話| 中東戰火連綿| 全球",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DejZMOFVaTG9PdDJQVGhnbHZmSmNXRWtrT2RHUl8xby1ZdWRMMHhqdzRLMjdGZXlEZGx1WERCMG9qbFNwYjBzM3QtOVRJR2c2ek00?oc=5",
+   "source": "UDN",
+   "time": "2026-12-23T12:09:51+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "topic": "中東"
+  },
+  {
    "title": "中東將重返「影子戰爭」？美軍據報擊殺聖城旅軍官、伊朗化武科學家遇害",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wY2lnZjFpUzk4YUlxUWluMW9oNjYybTM4cVQyeHRaSXRuWDJKUEdpNndsbFdHX0duMm5semlvUmxTR0hzaE1meVBsanVpdGM0cVVIYg?oc=5",
    "source": "TNL The News Lens 關鍵評論網",
@@ -2023,6 +2156,18 @@
    "score": 0,
    "hits": [],
    "topic": "美中科技"
+  },
+  {
+   "title": "川普表態暫緩對伊朗動武，國際油價應聲回落、美股期貨直線拉昇",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rZFpDUF9BTVJacnFrSmRPYjd4MXg5V3VBZzM5SVcyTHY5M05lQWFDNG43M1lxTFo1Sl8wekdHTURkMVZVMkN5R1RqWG9pVlpPcjRyaVBsdzFZVE8zZDd6TFd0LTJpV1ZhV1pPTFd2WmdTSnRoOVh5Nmpn?oc=5",
+   "source": "BigGo 財經",
+   "time": "2026-12-23T11:55:00+00:00",
+   "label": "偏空",
+   "score": -1,
+   "hits": [
+    "動武"
+   ],
+   "topic": "中東"
   },
   {
    "title": "俄軍聖誕停火前夕空襲烏克蘭多城 釀10 死數十傷",
@@ -2279,6 +2424,16 @@
    "topic": "美中科技"
   },
   {
+   "title": "大摩經濟學家：中美科技博弈 北京「稀土牌」有用",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVzRpOGxvTzgxN25jYmhLS2FzSDNiMG1mV2lmWl9QU2hneHV0TkpxcXc2ZWFTdEdzRXdrdkNaSUdRVlJaME1FeFJPeTBodi1ZZ2ZIaUV5bWhTUDRmZnBpV3I5cndBODRINU9sWjBZUmFaTW9CVW12RGw2ZjQwWWRNdw?oc=5",
+   "source": "UDN",
+   "time": "2026-12-23T10:42:32+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "topic": "美中科技"
+  },
+  {
    "title": "停火還沒開始就遭轟炸 俄軍空襲烏克蘭釀12死",
    "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNS3JjTXZMajdJYWhFMEpGcWRhaWNHS1JpMzN3US1FS3pVMnRrZkFvSzlyZ05wLUpZWmZqMFVIZ0RBenhqQTYyTk9sQmtkSWlIVTRRYVRYR3ZJYmY3SkhXRFJGUXNWdWtsRW9oOGVObmY2VVNHdU5LWFVMTDBsd0dVM1NvQ2cySXhvMXBzQkw2dUJyZmE0ZE9URjBaTTRWSkZBZjF0Y2h5MHpZWllhcmJoeXFscHVBSkF6N1NQcjhmX0gxUjB1VTZlMG5hZXV4NHdHNDZvaU5RT2RWYl9LSkZrdndkcEczLXN6anJsMzlkRjBmVjRnSGJvSlRZT2hPajF2S3FMMGt1RXctb19MMUR3dU50U1J5enNkOTd0NU5fRlZTWTVScjRIZVlqdWZsbERYMXdEZDNvRElFbTg?oc=5",
    "source": "Yahoo新聞",
@@ -2407,144 +2562,6 @@
     "出口管制"
    ],
    "topic": "美中科技"
-  },
-  {
-   "title": "中國對兩家日商開罰金額破紀錄 指違規出口關鍵礦物「鎵」",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZWTVyNUFPVVhLcDFMcXFSOXdaQ2EtZWE1djI1ZzkzM3N4azAwbEM0Vm95M2RVZXdFbERPSGM1TUc5ZnFDcWNhZWhlZm9MeE9peThEbG12aTJJczdrQ0NzUVBWcWpiekk?oc=5",
-   "source": "上報Up Media",
-   "time": "2026-12-23T10:17:00+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "topic": "東亞"
-  },
-  {
-   "title": "美升級晶片管制 傳中國正考慮全面禁運稀土進行反制",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsZ3RFU1lKS3YxU01VaHRpdi1ESkVvYjlqUllDdlpObi1oSThEMHlJdS1Sd2dpVDhFSEJHUTVmbnZMT2FjWDFScW5PWQ?oc=5",
-   "source": "鉅亨網",
-   "time": "2026-12-23T10:16:07+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "topic": "美中科技"
-  },
-  {
-   "title": "美通膨數據前夕全球股市走升 美中晶片戰持續牽動AI股",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RZEpndVA5TmI1ZThtaUhLbjdrdXZIQnlkVl9STVpMWHZpblZFaVRzb2RPZVpaeFB5cmVKOTF6dV9FdlZjSXRDQUFKWFd0aFZWcmQ0b3R4YlIzVzRvSGRlclFWSXRjZw?oc=5",
-   "source": "民視財經網",
-   "time": "2026-12-23T10:15:26+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "topic": "美中科技"
-  },
-  {
-   "title": "國會通過AI晶片出口管制法案 川普稱再評估憂引發貿易戰",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fTWFkWnh2WFdYM1BNNGxhRWU1U1lLZE94dmM2TWNxZDh4OGV1TFJIZFNCWTQzLXVmQXpyaWFHQWtqU1Q5ZmlWMHUtc2dEeWpMRmtVQnJueTBlVkJLWkhxZzR2WnZIdw?oc=5",
-   "source": "民視財經網",
-   "time": "2026-12-23T10:10:25+00:00",
-   "label": "偏空",
-   "score": -1,
-   "hits": [
-    "出口管制"
-   ],
-   "topic": "美中科技"
-  },
-  {
-   "title": "美晶片出口管制法案逼近生效！北京研議稀土反制 恐連外國製設備也納管",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wYVAwOGVTX0hPNXdqclZLeTJ1aGF4aW1kdzcwWDhuUTkwSERmbHM0SDZKNWt6aFcwM3hRVnBpV2R5N2ZyTU5TOVJXZ29oQlBadlE?oc=5",
-   "source": "蕃新聞",
-   "time": "2026-12-23T10:10:00+00:00",
-   "label": "偏空",
-   "score": -1,
-   "hits": [
-    "出口管制"
-   ],
-   "topic": "美中科技"
-  },
-  {
-   "title": "中國考慮禁止稀土出口、限制晶片設備出口- 路透社",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSlNxdDFacVltX3pFUS1nZFBtMFpyMjJPazJVRGlQell3T1RKR2QwNTBLT3FGNGpWX1h4LUFvWHNfSlZVUGxpcmV5U1M2TmVhVmx5bTVmWkpPcUpZWlJfS3FsU2YzSlZyWVY2cTEyeWUtQVhzNzhabko0eV9IZzllVU9CWnRtSkRzT01UNXRJX19pYnBzYllOT1hGcmI1T1VTNXhTaTNZTmZVdWlmLVhGM2dhNEppem1hNlN5dFVZczdrUXVR?oc=5",
-   "source": "FXStreet",
-   "time": "2026-12-23T10:09:54+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "topic": "美中科技"
-  },
-  {
-   "title": "加強先進晶片等出口管制的法案在美國國會眾議院也獲通過| NHK WORLD-JAPAN News",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NWmVzMmctSHRIZ1NLall5akYxam9BTjZCUk5DR0lrTjBjOGh5MDNRRzBuWHJfZURpcVZoZi15Y3FIaUx4NWZFVkp6Vl9xS24tamZSalpwWVRVbFplVTRERWw5TmxkUWRTeWZj?oc=5",
-   "source": "NHKニュース",
-   "time": "2026-12-23T10:07:06+00:00",
-   "label": "偏空",
-   "score": -1,
-   "hits": [
-    "出口管制"
-   ],
-   "topic": "美中科技"
-  },
-  {
-   "title": "重磅快評／出口管制法案來勢洶洶 美中誰是紙老虎？",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wam1HOHJxZEVNUGxhamhJQ3hZelpSZENZZWQySDc2bUhRTE9tcUVwOFRhR0hUczhzX05WQy1INm1ua213bHhZdkVKcVBTTjJ5eVA3Slh5b3BZcUhTRDlQS2o1cW9vcW_SAWdBVV95cUxNMGptRzhycWRFTVBsYWpoSUN4WXpaUmRDWWVkMkg3Nm1IUUxPbXFFcDhUYUdIVHM4c19OVkMtSDZtbmttd2x4WXZFSnFQU04yeXlQN0pYeW9wWXFIU0Q5UEtqNXFvb3Fv?oc=5",
-   "source": "世界新聞網",
-   "time": "2026-12-23T10:03:27+00:00",
-   "label": "偏空",
-   "score": -1,
-   "hits": [
-    "出口管制"
-   ],
-   "topic": "美中科技"
-  },
-  {
-   "title": "東南網架(002135.SZ)：前三季度化纖業務累計銷量30.76萬噸",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIcEhyTjU5ZUk5ZTVkcy1scEoycHFaT3pEN19Kbm4tQ2JBTnV4aEI3SmVQQmtrdHRTNHB6RTIzUHFxSU95RVBhLVNjaUpOaVE0eVBMQXNIU190d2x3cVh2LXVuWjJ0ZVBDOGc?oc=5",
-   "source": "TradingView",
-   "time": "2026-12-23T10:03:18+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "topic": "綜合"
-  },
-  {
-   "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHdXcXBNQ0JjamRIdEJhcnUtVWtmdkZ5bGxRcHpzbXBlbmFiVHpiOTJBektMazVfN2dUQmtieWgxMG5VNWxuVHhTUUNXUW9xUk1xeWYxd1B6X3RxSWZnR05WemZjSXdNdXhIc2NXbEMyUkh3VXdmYWxtc3Y1TWRURGxoUUxacTkybjNZa213?oc=5",
-   "source": "CMoney投資網誌",
-   "time": "2026-12-23T10:02:43+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "topic": "美中科技"
-  },
-  {
-   "title": "川普主張僅管制輝達Blackwell及未來頂尖晶片 憂新法引爆貿易戰",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjQmdtODJFQWtuYWpCWHlhZ1VuNG5sQWw5YmNnY1ppNzJDWFE5Vmllbndla2RJY3BJQWVhdnZDbDRzRnJCZGRhdHdXREdadjZZeTVyN2V3?oc=5",
-   "source": "優分析 UAnalyze",
-   "time": "2026-12-23T10:02:00+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "topic": "美中科技"
-  },
-  {
-   "title": "（影）烏克蘭挨轟！澤連斯基：俄羅斯正展現其極其愚蠢的邪惡",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sT3Exd2JPNlpMUVBJdUh3R2JJaFYxbENZWUdtVS1yTFQwS1BiUE4wRTVwSFBGWnB3MHZqek9JR1NXODNGYW9ROC11ZEgwUng3OW0yd3l1Nk5uM1E?oc=5",
-   "source": "Newtalk新聞",
-   "time": "2026-12-23T10:01:37+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "topic": "俄烏"
-  },
-  {
-   "title": "美台2028大選牽動台海！日議員揭北京盤算：2028年前恐有動作",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52RTVLTV94azVQTG15M2h2ZVZ1RTVNWmEyb1JPZVVHVEdyUXIyUlJBOHZFSXVwd2Y2OXlMUDN0QjNQY3NTTW9YcnRlQ1hOZw?oc=5",
-   "source": "TVBS新聞",
-   "time": "2026-12-23T09:57:00+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "topic": "東亞"
   }
  ],
  "holdings": {
@@ -2701,6 +2718,15 @@
     ]
    },
    {
+    "title": "006208分割日、分割價出爐！20萬「1拆6」變3萬多一定漲？能複製0050吸金效應？停牌到何時日程先看",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZGdQU0FFSmJlMDlkMGdpVElpRkUzMU1aSDdWS3QwLTlkTGJ6NkpPa0dWMVhpOW9NVUhHc3h3Vm1PcmFTdHZla3c0aVc3allxRFk1MDFiSDNDbmpra3FTclNfSUhpenB0R3hvTUFoeGFwMUt1R2JzS0JzTEh1aEwzaw?oc=5",
+    "source": "今周刊",
+    "time": "2026-12-23T07:17:11+00:00",
+    "label": "中性",
+    "score": 0,
+    "hits": []
+   },
+   {
     "title": "1表看》0050、006208、0056、00878、00919持股重疊超出你的想像？達人點有2檔是「同樣菜點了2盤」",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Rd3dlQ2dLT3hTNno0T1ZLSDRqeU85VXBFZVpYNHBfUEEyQ0NteUpzekpHRFNsLUpSd0RXOXNFa1Y3bU1aanNmWUFHS0JWRS13NGRpOE1fQnZZX1A5MkNJTmlXNkZJMTdRNWc?oc=5",
     "source": "旺得富理財網",
@@ -2824,15 +2850,6 @@
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1dEZVBtMThRbVc2NGM5SzVtN0czMkc4Q3RFNnNHanF2NmpuLTRTXzJtaW14Y1paWlh5TUFsaXlFQ0pZbDVmdEp2SV9ueUZOMER2SXRWWnpuZW1EVzVpRWg3MXhmd0k5Y21iWE45OGtaNDhrU05CemJUR1JTX0JPMGFSNkRmWTZQ?oc=5",
     "source": "富聯網",
     "time": "2026-12-22T23:16:00+00:00",
-    "label": "中性",
-    "score": 0,
-    "hits": []
-   },
-   {
-    "title": "0050等站回月線再買更安全？以為躲過股災、卻恐少賺500萬 清流君揭擇時5大盲點",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YWUhSaTJ6VDdMQnhjUkRuSW55OTNjQ1pHRXZmUHprdGYyYlFJbUx1UVVWWDRacUxXMTQzZkdhUzNQVUZjaFFXcEl6RnA?oc=5",
-    "source": "聚財網",
-    "time": "2026-12-22T23:00:22+00:00",
     "label": "中性",
     "score": 0,
     "hits": []
@@ -3552,6 +3569,15 @@
   ],
   "00830.TW": [
    {
+    "title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXZ1Y1k0UV9TaG1zN2lMMTBmQXo1cUNidTFxRUtmazVHWXo1OElMOHFUamRMcEZTZkxTZUV1WjFEM0VNLWFNYkhmcy1KUnRPbXBtY01GUTZOaS1tODlHV3BhWkxxZ3lOTGhDLTdrZW1HY0owQ21JWEZtbEwzOEJKeVZjcGZVRzlFQ3AydExSSlY?oc=5",
+    "source": "CMoney投資網誌",
+    "time": "2026-12-23T12:08:43+00:00",
+    "label": "中性",
+    "score": 0,
+    "hits": []
+   },
+   {
     "title": "【美股盤前1223】 費半還能漲嗎？從科技巨頭看市場｜豐雲學堂 2026 年 12 月",
     "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOSThNTlhvNmRyN2hfek5lZlhKUlkxZk1FbjdUYkx0Vkl4c1JBUTBrbkRsNnNzT2hiMzJOYjJYMzBKNC1BYXpBRGFQZjBveFAyM1c5a3VMWXZJRzRXLXVjZGtXa0RnOVkzSGFwVmMwR2Q0a01iem5vbTRER3lmZ1AxcTNpczZ6YjRneEprVW5BbUw4bDZwdGdyMXNPVXJYZUw2cmhCcHZRZUUyV29WaUQ4V05SeXQ4Ylc3VlJIeU1mYjZTai1MUkd3RHluN1JxcG1UOXNaaWxqOWtkdFVnbUNZa0ZsNXhXcmxQclVaMi1GbVM5VUk5NUY0RkxwWjlxaDAwS25XNGJLLVQ5TkhjTlRzUHRRZS1MdlJLMXJVQmxiMDJ5QTlpVVRaeFo0LW05d2RFMlZzNXFVSFZkYkhoU2lBSF8ybGh0TzFLeDdWb25sZWdUZkhBUUd4alljNkh4ZUU?oc=5",
     "source": "永豐金證券",
@@ -3889,18 +3915,6 @@
     "label": "中性",
     "score": 0,
     "hits": []
-   },
-   {
-    "title": "美股收盤／四大指數收黑費半指數重挫4.5% 輝達等晶片股帶頭挫跌| 全球財經| 全球",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2QXh6U3h4ak1PQUxCUkRDaXpjRDBVTGdDdVFoYUlNWGNyc0NqVkVHZDNiR0tCZ1FfaFRFcmVPWVBOZWM3ZVRaclBQRm54TS02?oc=5",
-    "source": "UDN",
-    "time": "2026-12-22T23:10:33+00:00",
-    "label": "利空",
-    "score": -3,
-    "hits": [
-     "重挫",
-     "收黑"
-    ]
    }
   ]
  },
