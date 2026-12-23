@@ -1,7 +1,7 @@
 {
  "us": {
   "mode": "us_pre",
-  "time": "2026-12-23 22:01",
+  "time": "2026-12-23 22:16",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -48,19 +48,19 @@
     "name": "Apple",
     "holding": false,
     "ma20_cross": null,
-    "price": 341.6,
-    "change_pct": -0.12,
+    "price": 341.55,
+    "change_pct": -0.13,
     "date": "2026-12-22",
     "is_today": false,
-    "ma5": 335.33,
-    "ma10": 336.94,
-    "ma20": 344.5,
+    "ma5": 335.32,
+    "ma10": 336.93,
+    "ma20": 344.49,
     "ma60": 343.8,
-    "above_ma20_pct": -0.8,
+    "above_ma20_pct": -0.9,
     "rsi": 49.0,
     "k": 46.0,
     "d": 32.0,
-    "macd_hist": -0.641,
+    "macd_hist": -0.644,
     "vol_ratio": 0.46,
     "high20_prev": 359.5,
     "vwap": null,
@@ -83,7 +83,7 @@
      328.73,
      337.76,
      342.01,
-     341.6
+     341.55
     ]
    },
    {
