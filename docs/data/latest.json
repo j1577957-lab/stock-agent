@@ -1,7 +1,7 @@
 {
  "us": {
   "mode": "us_post",
-  "time": "2026-12-24 05:16",
+  "time": "2026-12-24 05:31",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -23,7 +23,7 @@
     "macd_hist": 2.339,
     "vol_ratio": 0.45,
     "high20_prev": 280.65,
-    "vwap": 277.05,
+    "vwap": 276.86,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -49,10 +49,10 @@
     "holding": false,
     "ma20_cross": null,
     "price": 342.43,
-    "change_pct": 0.24,
+    "change_pct": 0.26,
     "date": "2026-12-23",
     "is_today": true,
-    "ma5": 338.51,
+    "ma5": 338.5,
     "ma10": 335.95,
     "ma20": 343.91,
     "ma60": 344.02,
@@ -60,10 +60,10 @@
     "rsi": 50.0,
     "k": 59.0,
     "d": 41.0,
-    "macd_hist": -0.13,
+    "macd_hist": -0.132,
     "vol_ratio": 0.53,
     "high20_prev": 359.5,
-    "vwap": 342.11,
+    "vwap": 342.34,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -82,7 +82,7 @@
      328.73,
      337.76,
      342.01,
-     341.6,
+     341.55,
      342.43
     ]
    },
@@ -106,7 +106,7 @@
     "macd_hist": 3.265,
     "vol_ratio": 0.69,
     "high20_prev": 159.98,
-    "vwap": 137.91,
+    "vwap": 138.06,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -148,7 +148,7 @@
     "macd_hist": 4.867,
     "vol_ratio": 0.52,
     "high20_prev": 244.0,
-    "vwap": 207.24,
+    "vwap": 207.91,
     "score": 0,
     "reasons": [],
     "blockers": [],
@@ -224,7 +224,7 @@
     "macd_hist": 1.791,
     "vol_ratio": 0.97,
     "high20_prev": 156.97,
-    "vwap": 156.41,
+    "vwap": 156.64,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"

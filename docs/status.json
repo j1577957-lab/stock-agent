@@ -3,17 +3,11 @@
     "eng": "idle",
     "cal": "idle",
     "mail": "idle",
-    "stock": "busy",
+    "stock": "error",
     "shop": "off",
     "crawl": "idle"
   },
   "radio": [
-    {
-      "id": 3651,
-      "who": "策略技師",
-      "tech": "stock",
-      "msg": "12/23 05:46｜⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
-    },
     {
       "id": 3652,
       "who": "策略技師",
@@ -607,19 +601,23 @@
       "who": "策略技師",
       "tech": "stock",
       "msg": "12/24 05:16｜⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
+    },
+    {
+      "id": 3751,
+      "who": "策略技師",
+      "tech": "stock",
+      "msg": "12/24 05:31｜⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
     }
   ],
   "meta": {
     "stock": {
-      "last_done": "2026-12-24T05:16:21+08:00",
-      "last_msg": "⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets",
-      "since": "2026-12-24T05:30:53+08:00",
-      "task": "美股盤後報告"
+      "last_done": "2026-12-24T05:31:17+08:00",
+      "last_msg": "⚠️ us_post 執行失敗：Anthropic API 金鑰無效，請檢查 GitHub Secrets"
     },
     "crawl": {
       "last_done": "2026-12-24T05:08:07+08:00",
       "last_msg": "新聞掃描：台股新增 0 則（近 30 則 多3／空11），美股新增 13 則（近 30 則 多13／空3），地緣政治新增 24 則（近 30 則 多3／空11），持股：元大台灣50 多1／空6、富邦科技 多1／空3、元大台灣50正2 多0／空5、群益臺灣加權正2 多1／空5、國泰費城半導體 多1／空4"
     }
   },
-  "updated": "2026-12-24T05:30:53+08:00"
+  "updated": "2026-12-24T05:31:17+08:00"
 }
