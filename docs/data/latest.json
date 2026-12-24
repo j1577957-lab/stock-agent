@@ -1,7 +1,7 @@
 {
  "us": {
-  "mode": "us_intraday",
-  "time": "2026-12-25 05:01",
+  "mode": "us_post",
+  "time": "2026-12-25 05:16",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -23,7 +23,7 @@
     "macd_hist": 2.41,
     "vol_ratio": 0.44,
     "high20_prev": 280.65,
-    "vwap": 280.84,
+    "vwap": 280.91,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -63,12 +63,11 @@
     "macd_hist": 0.425,
     "vol_ratio": 0.28,
     "high20_prev": 359.5,
-    "vwap": 344.62,
-    "score": 3,
+    "vwap": 344.6,
+    "score": 2,
     "reasons": [
      "MACD 柱翻正",
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
      "月線往下彎"
@@ -107,7 +106,7 @@
     "macd_hist": 3.483,
     "vol_ratio": 0.42,
     "high20_prev": 159.98,
-    "vwap": 142.38,
+    "vwap": 142.39,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -225,7 +224,7 @@
     "macd_hist": 1.675,
     "vol_ratio": 0.38,
     "high20_prev": 159.9,
-    "vwap": 155.99,
+    "vwap": 156.13,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
