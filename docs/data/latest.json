@@ -248,7 +248,7 @@
  },
  "tw": {
   "mode": "tw_post",
-  "time": "2026-12-24 14:01",
+  "time": "2026-12-24 14:15",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -270,7 +270,7 @@
     "macd_hist": 0.153,
     "vol_ratio": 0.63,
     "high20_prev": 29.7,
-    "vwap": 26.7,
+    "vwap": 26.57,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -596,7 +596,7 @@
     "macd_hist": 0.349,
     "vol_ratio": 0.33,
     "high20_prev": 98.4,
-    "vwap": 76.89,
+    "vwap": 76.83,
     "score": 0,
     "reasons": [],
     "blockers": [
@@ -718,7 +718,7 @@
     "macd_hist": 0.242,
     "vol_ratio": 0.35,
     "high20_prev": 58.35,
-    "vwap": 52.02,
+    "vwap": 52.1,
     "score": 0,
     "reasons": [],
     "blockers": [
