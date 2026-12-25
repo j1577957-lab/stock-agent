@@ -1,7 +1,7 @@
 {
  "us": {
-  "mode": "us_pre",
-  "time": "2026-12-25 22:16",
+  "mode": "us_intraday",
+  "time": "2026-12-25 22:31",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -28,7 +28,9 @@
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
-    "blockers": [],
+    "blockers": [
+     "今天沒有交易資料（可能休市）"
+    ],
     "candidate": false,
     "recent_closes": [
      263.72,
@@ -70,7 +72,8 @@
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -112,7 +115,8 @@
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
-     "月線往下彎"
+     "月線往下彎",
+     "今天沒有交易資料（可能休市）"
     ],
     "candidate": false,
     "recent_closes": [
@@ -151,7 +155,9 @@
     "vwap": null,
     "score": 0,
     "reasons": [],
-    "blockers": [],
+    "blockers": [
+     "今天沒有交易資料（可能休市）"
+    ],
     "candidate": false,
     "recent_closes": [
      187.07,
@@ -189,7 +195,9 @@
     "vwap": null,
     "score": 0,
     "reasons": [],
-    "blockers": [],
+    "blockers": [
+     "今天沒有交易資料（可能休市）"
+    ],
     "candidate": false,
     "recent_closes": [
      275.85,
@@ -229,7 +237,9 @@
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
     ],
-    "blockers": [],
+    "blockers": [
+     "今天沒有交易資料（可能休市）"
+    ],
     "candidate": false,
     "recent_closes": [
      144.76,
