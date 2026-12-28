@@ -12,6 +12,11 @@ class_name = "ChatStore"
 tag = "v1"
 new_sqlite_classes = ["ChatStore"]
 
+# 後台紀錄（Workers Logs）：出錯時可以在 Cloudflare 後台 → pit-garage → Logs 看到原因
+# 免費方案每天 20 萬筆、保留 3 天，不收費
+[observability]
+enabled = true
+
 # 準時鬧鐘（UTC 時間）：GitHub 內建排程不準，改由 Cloudflare 準時啟動
 # 注意：Cloudflare 的星期數字 1 = 星期日，所以用 MON-FRI 英文寫法
 [triggers]

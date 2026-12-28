@@ -18,6 +18,8 @@ import { roomInit, roomOp, roomAlarm, handleRoomRoute } from "./room.js";
 
 /* ---------- 通訊紀錄資料庫（電腦、手機共用同一份） ---------- */
 const CHAT_KEEP = 500; // 最多保留幾筆
+const AUTH_MAX_FAILS = 10;               // 通關密碼最多試幾種不同的錯誤答案
+const AUTH_WINDOW_MS = 15 * 60 * 1000;   // 在幾分鐘內算（也是被擋住的時間）
 export class ChatStore extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env);
@@ -26,6 +28,7 @@ export class ChatStore extends DurableObject {
       "CREATE TABLE IF NOT EXISTS chat (id INTEGER PRIMARY KEY AUTOINCREMENT, t TEXT, who TEXT, msg TEXT, cls TEXT)"
     );
     this.sql.exec("CREATE TABLE IF NOT EXISTS kv (key TEXT PRIMARY KEY, value TEXT)");
+    this.sql.exec("CREATE TABLE IF NOT EXISTS auth_guess (ip TEXT NOT NULL, guess TEXT NOT NULL, at INTEGER NOT NULL, PRIMARY KEY (ip, guess))");
     roomInit(this.sql); // AI 會議室的資料表
   }
   /* AI 會議室（程式在 room.js） */
@@ -34,6 +37,18 @@ export class ChatStore extends DurableObject {
   }
   alarm() {
     return roomAlarm(this);
+  }
+  /* 防猜密碼：同一個網路位址 15 分鐘內試過 10 種不同的錯密碼，就先擋住，直到最早那次滿 15 分鐘。
+     同一個錯密碼重複送（例如網頁記著舊密碼一直自動更新）只算一次，不會把自己鎖在外面。
+     guess 只存雜湊，不存原文。ok＝這次密碼對不對；回傳 blocked＝現在是不是被擋住 */
+  authCheck(ip, guess, ok) {
+    const now = Date.now();
+    this.sql.exec("DELETE FROM auth_guess WHERE at < ?", now - AUTH_WINDOW_MS);
+    const n = this.sql.exec("SELECT COUNT(*) AS n FROM auth_guess WHERE ip = ?", ip).one().n;
+    if (n >= AUTH_MAX_FAILS) return { blocked: true };
+    if (ok) this.sql.exec("DELETE FROM auth_guess WHERE ip = ?", ip);
+    else this.sql.exec("INSERT OR IGNORE INTO auth_guess (ip, guess, at) VALUES (?, ?, ?)", ip, guess, now);
+    return { blocked: false };
   }
   /* 私人資料（例如持股股數、成本），用 key 存一份 JSON */
   getValue(key) {
@@ -69,6 +84,19 @@ export class ChatStore extends DurableObject {
   }
 }
 
+/* 比對密碼時不因為「前面幾個字對」而比較快回應，避免被一個字一個字猜出來 */
+function sameSecret(a, b) {
+  if (typeof a !== "string" || typeof b !== "string" || a.length !== b.length) return false;
+  let d = 0;
+  for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return d === 0;
+}
+
+async function shortHash(text) {
+  const d = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode("pit-guess:" + text)));
+  return [...d.slice(0, 12)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
 function taipeiStamp() {
   const f = (o) => new Date().toLocaleString("zh-TW", { ...o, hour12: false, timeZone: "Asia/Taipei" });
   return f({ month: "2-digit", day: "2-digit" }) + " " + f({ hour: "2-digit", minute: "2-digit" });
@@ -81,6 +109,9 @@ const MODEL = "claude-haiku-5-5";          // 執行者：平常做事的便宜�
 const ADVISOR_MODEL = "claude-opus-5-5";     // 顧問：執行者遇到難題時才問；改成 "" 就關閉
 const ADVISOR_MAX_USES = 2;                  // 每次任務最多問顧問幾次
 const ADVISOR_BETA = "advisor-tool-2026-03-01";
+const CLAUDE_TIMEOUT_MS = 120000;            // 單次呼叫 Claude 最多等 2 分鐘
+const RETRY_STATUS = new Set([429, 500, 502, 503, 504, 529]);
+const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
 
 const CREW = {
   eng:   { name: "賽車工程師", job: "總指揮。一般問題你自己回答；也可以幫忙規劃、解釋、整理想法。" },
@@ -235,35 +266,57 @@ async function askClaude(env, member, task) {
   if (ADVISOR_MODEL) tools.push({ type: "advisor_20260301", name: "advisor", model: ADVISOR_MODEL, max_uses: ADVISOR_MAX_USES });
   if (tools.length) body.tools = tools;
 
-  const call = (b) =>
-    fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: {
-        "x-api-key": env.ANTHROPIC_API_KEY,
-        "anthropic-version": "2023-06-01",
-        "content-type": "application/json",
-        ...(ADVISOR_MODEL ? { "anthropic-beta": ADVISOR_BETA } : {}),
-      },
-      body: JSON.stringify(b),
-    });
+  const call = async (b) => {
+    // Claude 太忙（429/529）或暫時故障（5xx）、連線逾時：等一下再試，最多 3 次
+    for (let i = 0; ; i++) {
+      let r;
+      try {
+        r = await fetch("https://api.anthropic.com/v1/messages", {
+          method: "POST",
+          headers: {
+            "x-api-key": env.ANTHROPIC_API_KEY,
+            "anthropic-version": "2023-06-01",
+            "content-type": "application/json",
+            ...(ADVISOR_MODEL ? { "anthropic-beta": ADVISOR_BETA } : {}),
+          },
+          body: JSON.stringify(b),
+          signal: AbortSignal.timeout(CLAUDE_TIMEOUT_MS),
+        });
+      } catch (e) {
+        if (i < 2) { console.warn(`連 Claude 失敗（${e.name}），重試第 ${i + 1} 次`); await sleep(1500 * (i + 1)); continue; }
+        throw new Error(e.name === "TimeoutError" ? "Claude 太久沒回應，請再試一次" : "連不上 Claude：" + e.message);
+      }
+      if (RETRY_STATUS.has(r.status) && i < 2) {
+        console.warn(`Claude API ${r.status}，重試第 ${i + 1} 次`);
+        await sleep(Math.min(Number(r.headers.get("retry-after")) || 1.5 * (i + 1), 10) * 1000);
+        continue;
+      }
+      return r;
+    }
+  };
 
   // 工具迴圈：Claude 要查資料 → 後台去查 → 結果交回 Claude，最多 6 輪
   for (let round = 0; round < 6; round++) {
     let r = await call(body);
-    if (!r.ok && body.tools?.some((t) => t.type)) {   // 上網工具出問題時，拿掉上網再試一次
+    // 上網或顧問功能本身不能用（400）時，拿掉它們再試一次；只在第一輪做，之後的對話裡已經有它們的結果
+    if (r.status === 400 && round === 0 && body.tools?.some((t) => t.type)) {
+      console.warn("Claude API 400，拿掉上網／顧問再試：" + (await r.text()).slice(0, 300));
       body.tools = body.tools.filter((t) => !t.type);
       if (!body.tools.length) delete body.tools;
       r = await call(body);
     }
-    if (!r.ok) throw new Error(`Claude API ${r.status}: ${(await r.text()).slice(0, 200)}`);
+    if (!r.ok) {
+      const err = (await r.text()).slice(0, 300);
+      console.error(`Claude API ${r.status}: ${err}`);
+      throw new Error(r.status === 429 || r.status === 529 ? "Claude 現在太忙，等一下再試" : `Claude API ${r.status}: ${err.slice(0, 200)}`);
+    }
     const data = await r.json();
     const text = data.content.filter((b) => b.type === "text").map((b) => b.text).join("").trim();
     if (data.stop_reason === "tool_use") {
       messages.push({ role: "assistant", content: data.content });
-      const results = [];
-      for (const b of data.content.filter((b) => b.type === "tool_use")) {
-        results.push({ type: "tool_result", tool_use_id: b.id, content: await runTool(env, b.name, b.input) });
-      }
+      // 一次要查好幾筆資料時同時查，比較快
+      const results = await Promise.all(data.content.filter((b) => b.type === "tool_use").map(async (b) =>
+        ({ type: "tool_result", tool_use_id: b.id, content: await runTool(env, b.name, b.input) })));
       messages.push({ role: "user", content: results });
       continue;
     }
@@ -391,9 +444,20 @@ async function dispatchWorkflow(env, file) {
     },
     body: JSON.stringify({ ref: "main" }),
   });
-  if (!r.ok) console.log(`啟動 ${file} 失敗：${r.status} ${await r.text()}`);
+  if (!r.ok) console.error(`啟動 ${file} 失敗：${r.status} ${(await r.text()).slice(0, 300)}`);
+  // 記下每個排程最後一次叫醒的結果，打開後台網址就看得到（GITHUB_TOKEN 過期時會一直顯示 401）
+  if (env.CHAT) {
+    try {
+      const store = chatStore(env);
+      const log = (await store.getValue("dispatch_log")) || {};
+      log[file] = { at: taipeiStamp(), ok: r.ok, status: r.status, ...(r.ok ? {} : { last_fail: taipeiStamp() }),
+                    ...(r.ok && log[file]?.last_fail ? { last_fail: log[file].last_fail } : {}) };
+      await store.setValue("dispatch_log", log);
+    } catch (e) { console.error("記錄鬧鐘結果失敗：" + e.message); }
+  }
   return r.ok;
 }
+const DISPATCH_HINT = { 401: "GITHUB_TOKEN 過期或打錯，要到 GitHub 重新產生", 403: "GITHUB_TOKEN 權限不夠（需要 Actions 讀寫）", 404: "找不到排程檔，或權杖沒有包含 stock-agent" };
 
 /* 省執行次數：沒事做的時段（盤前前、盤後報告已送出後）就不叫醒策略技師。
    時段和 agent/clock.py 一樣；真正要做什麼仍由 GitHub 那邊的程式判斷。
@@ -624,13 +688,21 @@ export default {
     if (request.method !== "POST") {
       // 打開後台網址就能自我檢查：只顯示「有沒有設定」，不會顯示任何密鑰內容
       const has = (k) => (env[k] ? "✅ 已設定" : "❌ 沒有");
+      let alarms = null;
+      try {
+        const log = env.CHAT ? await chatStore(env).getValue("dispatch_log") : null;
+        if (log) alarms = Object.fromEntries(Object.entries(log).map(([f, x]) =>
+          [f, x.ok ? `✅ ${x.at} 叫醒成功` + (x.last_fail ? `（上次失敗 ${x.last_fail}）` : "")
+                   : `❌ ${x.at} 叫醒失敗（${x.status}）${DISPATCH_HINT[x.status] ? "：" + DISPATCH_HINT[x.status] : ""}`]));
+      } catch {}
       return json({
-        ok: true, msg: "Pit Garage 後台運作中", version: "2026-12-11-room",
+        ok: true, msg: "Pit Garage 後台運作中", version: "2026-12-14-reliability",
         密鑰檢查: {
           ANTHROPIC_API_KEY: has("ANTHROPIC_API_KEY"), PASSCODE: has("PASSCODE"), FINMIND_TOKEN: has("FINMIND_TOKEN"),
           GITHUB_TOKEN: has("GITHUB_TOKEN"), CF_API_TOKEN: has("CF_API_TOKEN"), CF_ACCOUNT_ID: has("CF_ACCOUNT_ID"),
           ANTHROPIC_ADMIN_KEY: has("ANTHROPIC_ADMIN_KEY"), GEMINI_API_KEY: has("GEMINI_API_KEY"),
         },
+        準時鬧鐘: alarms || "還沒有紀錄",
       }, 200, origin);
     }
     if (!ALLOWED_ORIGINS.includes(origin) && !origin.startsWith("http://localhost"))
@@ -640,7 +712,15 @@ export default {
     try { input = await request.json(); } catch { return json({ error: "格式錯誤" }, 400, origin); }
     const { task, crew = "eng", passcode, action = "task" } = input || {};
 
-    if (!env.PASSCODE || passcode !== env.PASSCODE) return json({ error: "通關密碼錯誤" }, 401, origin);
+    const passOk = Boolean(env.PASSCODE) && sameSecret(passcode, env.PASSCODE);
+    if (env.CHAT) {
+      try {
+        const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+        const { blocked } = await chatStore(env).authCheck(ip, await shortHash(String(passcode ?? "")), passOk);
+        if (blocked) return json({ error: "通關密碼錯太多次，請 15 分鐘後再試" }, 429, origin);
+      } catch (e) { console.error("防猜密碼檢查失敗：" + e.message); }   // 檢查壞掉時不擋人
+    }
+    if (!passOk) return json({ error: "通關密碼錯誤" }, 401, origin);
 
     // 看盤：即時報價、K 線（公開行情，一樣要通關密碼，避免被亂刷用光免費額度）
     if (action === "quote") {
