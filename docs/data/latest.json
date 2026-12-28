@@ -1,7 +1,7 @@
 {
  "us": {
   "mode": "us_post",
-  "time": "2026-12-29 05:31",
+  "time": "2026-12-29 05:46",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -23,7 +23,7 @@
     "macd_hist": 2.287,
     "vol_ratio": 0.64,
     "high20_prev": 281.43,
-    "vwap": 278.38,
+    "vwap": 278.63,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -106,7 +106,7 @@
     "macd_hist": 3.54,
     "vol_ratio": 0.53,
     "high20_prev": 159.98,
-    "vwap": 140.12,
+    "vwap": 140.24,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -226,7 +226,7 @@
     "macd_hist": 1.449,
     "vol_ratio": 0.54,
     "high20_prev": 159.9,
-    "vwap": 154.36,
+    "vwap": 154.0,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
