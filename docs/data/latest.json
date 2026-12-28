@@ -1,7 +1,7 @@
 {
  "us": {
-  "mode": "us_intraday",
-  "time": "2026-12-29 05:01",
+  "mode": "us_post",
+  "time": "2026-12-29 05:16",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -24,10 +24,9 @@
     "vol_ratio": 0.64,
     "high20_prev": 281.43,
     "vwap": 278.38,
-    "score": 2,
+    "score": 1,
     "reasons": [
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [],
     "candidate": false,
@@ -62,7 +61,7 @@
     "k": 76.0,
     "d": 60.0,
     "macd_hist": 0.653,
-    "vol_ratio": 0.46,
+    "vol_ratio": 0.51,
     "high20_prev": 359.5,
     "vwap": 344.21,
     "score": 2,
@@ -105,13 +104,12 @@
     "k": 79.0,
     "d": 69.0,
     "macd_hist": 3.54,
-    "vol_ratio": 0.51,
+    "vol_ratio": 0.53,
     "high20_prev": 159.98,
     "vwap": 140.12,
-    "score": 2,
+    "score": 1,
     "reasons": [
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [
      "月線往下彎"
@@ -148,13 +146,11 @@
     "k": 49.0,
     "d": 56.0,
     "macd_hist": 3.138,
-    "vol_ratio": 0.47,
+    "vol_ratio": 0.48,
     "high20_prev": 244.0,
     "vwap": 204.96,
-    "score": 1,
-    "reasons": [
-     "盤中站上均價線"
-    ],
+    "score": 0,
+    "reasons": [],
     "blockers": [],
     "candidate": false,
     "recent_closes": [
@@ -188,13 +184,12 @@
     "k": 83.0,
     "d": 76.0,
     "macd_hist": 2.493,
-    "vol_ratio": 0.33,
+    "vol_ratio": 0.4,
     "high20_prev": 300.34,
     "vwap": 293.35,
-    "score": 2,
+    "score": 1,
     "reasons": [
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [],
     "candidate": false,
@@ -229,13 +224,12 @@
     "k": 73.0,
     "d": 78.0,
     "macd_hist": 1.449,
-    "vol_ratio": 0.51,
+    "vol_ratio": 0.54,
     "high20_prev": 159.9,
     "vwap": 154.36,
-    "score": 2,
+    "score": 1,
     "reasons": [
-     "短線多頭排列（價 > 5日線 > 10日線）",
-     "盤中站上均價線"
+     "短線多頭排列（價 > 5日線 > 10日線）"
     ],
     "blockers": [],
     "candidate": false,
