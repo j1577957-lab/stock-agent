@@ -250,7 +250,7 @@
  },
  "tw": {
   "mode": "tw_post",
-  "time": "2026-12-29 14:30",
+  "time": "2026-12-29 14:45",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -607,7 +607,7 @@
     "macd_hist": 0.399,
     "vol_ratio": 0.66,
     "high20_prev": 98.4,
-    "vwap": 79.29,
+    "vwap": 79.23,
     "score": 1,
     "reasons": [
      "KD 低檔黃金交叉（K=54）"
@@ -650,7 +650,7 @@
     "macd_hist": 0.106,
     "vol_ratio": 0.65,
     "high20_prev": 9.53,
-    "vwap": 7.79,
+    "vwap": 7.78,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -736,7 +736,7 @@
     "macd_hist": 0.314,
     "vol_ratio": 0.57,
     "high20_prev": 58.35,
-    "vwap": 52.99,
+    "vwap": 52.93,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
@@ -821,7 +821,7 @@
     "macd_hist": 0.774,
     "vol_ratio": 0.59,
     "high20_prev": 74.75,
-    "vwap": 71.9,
+    "vwap": 71.96,
     "score": 1,
     "reasons": [
      "短線多頭排列（價 > 5日線 > 10日線）"
