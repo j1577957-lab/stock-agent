@@ -248,7 +248,7 @@
  },
  "tw": {
   "mode": "tw_post",
-  "time": "2026-12-30 15:15",
+  "time": "2026-12-30 15:31",
   "stocks": [
    {
     "symbol": "5465.TWO",
@@ -726,7 +726,7 @@
     "macd_hist": 0.365,
     "vol_ratio": 0.29,
     "high20_prev": 58.35,
-    "vwap": 53.1,
+    "vwap": 53.27,
     "score": 0,
     "reasons": [],
     "blockers": [
