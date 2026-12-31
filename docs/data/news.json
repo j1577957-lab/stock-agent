@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 02:07",
+ "updated": "2027-01-01 02:34",
  "tw": [
   {
    "title": "台股2026飆漲近萬點 2027挑戰連五紅",
@@ -819,6 +819,26 @@
  ],
  "us": [
   {
+   "title": "小摩示警AI風潮反轉：恐致美股崩25%",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2VmEwZjE2X2p1OVJaRzVQSzNrTmNoamRUazl1TC0tc1l6OVR0U00wb1c4U0RxUWNCNnVHa1h5RDZFalNRSWlzWmIxdkJLT0pLd2xjMHVOdUM0Nk5w?oc=5",
+   "source": "鏡週刊Mirror Media",
+   "time": "2026-12-31T18:10:00+00:00",
+   "label": "偏空",
+   "score": -1,
+   "hits": [
+    "示警"
+   ]
+  },
+  {
+   "title": "川普封殺中國車15年！全球車廠誰是贏家、誰是輸家？一次看",
+   "url": "https://news.cnyes.com/news/id/6710802",
+   "source": "鉅亨網",
+   "time": "2026-12-31T18:08:12+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": []
+  },
+  {
    "title": "彌合週末交易缺口：長橋與Bruce Markets推動美股交易邁入全天候時代",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TczBRQkY0bm5CbER2YWJWd0ZkNklydmltX1BLUEhyTzh6aENYWnFCNHBvRVQ5WWV2ZzFOb2pyTXdwdWwwYUFHc0VUZVRoUkN0SHhTYWhqSmdxOGh20gFiQVVfeXFMTl9xLUpRbEJKall6LUF0LWdCNWNWV1VDcGxPYVFKOHphQXlid0U3V1U1VDdManpoRkZXMmxCeGdRbXM2TGU4YWNSZERrNUI5R3ZfNllfM3VXT2cwWUdmVVdWWFE?oc=5",
    "source": "經濟日報",
@@ -918,6 +938,28 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNnllU2VfVVZKa2FRcFgxTEpwWWhwdk0xZndzbW1WR2dfbExoRmF6eWh0d0N3MDRORWpIR1U0UUR2OF9sakNNQzk2S3JUUm9UWXVRWURfRUxETDRlQWZsNW56SkZtQUs2ZVJ5aTJpRjJZNkNzMW5uaTdjTEhkT0lQV3NJSzE2OUNRblJLY2M0WmlSc3FHYzNYVXlqWGs?oc=5",
    "source": "台視全球資訊網",
    "time": "2026-12-31T17:05:19+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": []
+  },
+  {
+   "title": "道瓊一度重挫逾500點，伊朗再遭攻擊報導與升息預期掀波",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CV1c1Z3RZN2JYVUo2SV9CWmdNR2QwVzJ3SExndWtCUEQzYzdmOUhreVBYcmptUk9wcVZFazZ1VlpvXzhuWXV1NUlQNWp1STYycW5Na2ktUE5GLXJnWjJidVUyZTg3ZU04RE1SMUFaZ0VOUXVFWVpqTlhB?oc=5",
+   "source": "BigGo 財經",
+   "time": "2026-12-31T16:55:00+00:00",
+   "label": "利空",
+   "score": -5,
+   "hits": [
+    "重挫",
+    "升息",
+    "攻擊"
+   ]
+  },
+  {
+   "title": "12月31日美國重要經濟數據每日摘要美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNm4wNW5qUXN5ZUd4SlpoMV9fa3p2STZxcWR6dVhsNHBnN0VjZzVwRXVnaWJGVDU3LUduOXUydFRvUGZCWUhURGtrM0hMUnZoTS1XYktfeHNtazJRa0VOY3d0WFdVUG8xem4tZlVETnpZeFNxdXVZanRLamtTVkRLdjBUYnZVcHlyU2hJ?oc=5",
+   "source": "AASTOCKS.com",
+   "time": "2026-12-31T16:45:00+00:00",
    "label": "中性",
    "score": 0,
    "hits": []
@@ -1617,51 +1659,77 @@
    "hits": [
     "升息"
    ]
-  },
-  {
-   "title": "美國經濟2027年面臨4大考驗！市場押注Fed連續升息 AI投資熱潮能撐多久？",
-   "url": "https://news.cnyes.com/news/id/6710688",
-   "source": "鉅亨網",
-   "time": "2026-12-31T12:47:14+00:00",
-   "label": "利空",
-   "score": -2,
-   "hits": [
-    "升息"
-   ]
-  },
-  {
-   "title": "2026美股風雲：利率、AI與傳奇謝幕",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYZmg4YVJrdi1mNHZCelMtSUMxbHVEMW5nY01lNU5lWGFOQUZfMEROX2VfZGlIMFVrdGRZX2VXcmFJZHVRSW9GdGp4b3Y0MnViNkhPdzg0b29KWmp6cEw0R05uWG00RG0zQUE?oc=5",
-   "source": "TradingView",
-   "time": "2026-12-31T12:32:19+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": []
-  },
-  {
-   "title": "多隻美股下跌，CRML下跌11%、IREN下跌10%",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jdnhnSlo3VHl3RjQxbm03cVpWR3oyMGozcjBveXhYWGRnOUVNa3V2c2lhTTQtdnUwaVdwVnp5Y0xZeEE2c1N0STZHYw?oc=5",
-   "source": "鉅亨網",
-   "time": "2026-12-31T12:30:08+00:00",
-   "label": "偏空",
-   "score": -1,
-   "hits": [
-    "下跌"
-   ]
-  },
-  {
-   "title": "2026年道瓊五大贏家出爐 思科飆逾八成奪冠、Nike重挫近五成墊底",
-   "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPc2p6SFB5aDhCZmFYNHRHRzh5eTFMVU5OS3NOV21TeWFKdTdNeWVLX3lnc2Z1WUVNdmVmWDFrOVRQTGhoczZEUVJobVpBSUVBczdaOVVfbWU2OFc3MVFGcFBHOUllelFId051UFgxNklrV2FaRFp6QnBsOWd0cTNHNkZnWUpxY3NsTGt0MkIxSlFEQ2o1aW9jYlowaU8xNXp3bHhzci1iUU4tV3ZZRy11RGpZNkVBT3F3ZlZmcnpJYmxkdjJVVXA3NTN5YUpSZi12b3V2emNpOEZnMGxWOWNTLWhpRVRWUFJoUnNNU3RGcnR2dnRsQ2ZIbHdPUER3WWktRTB2RUM5M01XMjNMUGJSTlNfam5reTcwOWs0cU8xMmo1WUNVUEFZbGxRSThvRzRXSnJEVEM5eXoxNlZBSjZrR3lvd0pXMU9VVTRWd0tTZ0FiTi1iS191X25rMWFpRnJrcnlNMGJrdzJCMnlzeW1RakY3cExLZ0FaYTRtQTY3VmlobGwxc0lLWUdOWmhyWXdUb0Z5N2JRZU14Zw?oc=5",
-   "source": "商傳媒 - SUN MEDIA",
-   "time": "2026-12-31T12:26:25+00:00",
-   "label": "利空",
-   "score": -2,
-   "hits": [
-    "重挫"
-   ]
   }
  ],
  "geo": [
+  {
+   "title": "美中關係2026年回顧：特朗普與習近平四度會面 貿易休戰難掩戰略分歧",
+   "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQNWxSd2lNNzVCeHJ6bS1nUWpLQmlfeV94RndyM20tYUpNOXY2dDNTUEpwZV9LRFdsWFIyYmEycFdPZVk2ODRSQWE3OWx4b3I0RGNwbl9YOGNVRE1qZUgyUXB0NWVxRWJzWkVxbElPYS10cnNLQzBMakRpak85SEtQNWxMQzExSms5dE1ldTUwb3l2UmVjU0NSZXFFZEN2M3VncGsyMWtzZkQ2cmdaUGtkbFg5NTFiU3EtQ19zMm14OUhSY3FKVi02N0QxdDZVWmFhakI2RGlpMFVhRldmREhrM1g3bVppOE9WcmJ1dHRBd3BYZkZ4WHJjczdmRkRjUWpVaXlyV0lNQWZieFBXdWwyNHNjNldnNGZHaUhfZGdNZjZXaVUyampJV3RralVfd1c1SUs2STlNYnJ6eU9Pb1NEQ3ExWTlnVHFpY2pBWFBueEp1N0lmRUNhSzFzckgwVHI0ZGdnNVRMZ0dZbk5Mek8tLU9GNzJJYWxfMWlITkNlWWQ1WnYwLUFXU2pNM1pEMWQydEJiODJSZ1JTMnk5V25YdEczR2dtV0JlTFlBM245QzJfcVpfakVB?oc=5",
+   "source": "RFI",
+   "time": "2026-12-31T18:30:17+00:00",
+   "label": "利多",
+   "score": 2,
+   "hits": [
+    "休戰"
+   ],
+   "topic": "美中科技"
+  },
+  {
+   "title": "瑞典股市2026年漲逾17% 伊朗戰火衝擊油價與AI動盪成焦點",
+   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOd0RjU3BOaTNqRW5RMXh1R0s4WnY5TjlIbzl4WnpNa2I2U1FLdF9xTDg3ZUl5aFA0QWFHbXQtU1FlQTlWSW41YWhyRkRtS0VJVUhRbHY5QUM5UFBfdnY1eDE2TFNFWUFBY0hPTXFueDB1azBRM3ZwaGdIaUdONDdldE1XQVA3V0lKdUpJN0pWQ0ktQ1UxaUNONzFTUkphdHotRGlVOEUxWW1ZQjluaEN0NWRjRnAwMjZGZXY3cVpFS0hodlFwNG5qandveDdFV2lvUGFoMlU2NDMtQnpfbFlVQlhTM2owSURHb0pzMTM4RXptek41cHcyYm5FOVVtdzk0NXFldy1OeGFET0JzbzVFMEpfMHFYeVJZTmZUc3FpSW8tNGFqa0wxZ3FCUnFvWlM4Q3RzWlByeXh0VWw4LVNJSkZ3WkVMcmd3amVITWljcnNsYm1jcTh4Q2FWT3lkTklmSl9yNXBvUFFNRzB3OFE?oc=5",
+   "source": "商傳媒 - SUN MEDIA",
+   "time": "2026-12-31T18:25:32+00:00",
+   "label": "偏多",
+   "score": 1,
+   "hits": [
+    "漲逾"
+   ],
+   "topic": "中東"
+  },
+  {
+   "title": "中共政治局委員陳吉寧等6人遭罷免全國人大代表！公告未宣布撤銷其政治局委員職務| 德國之聲| 新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04SW9waXROTGQ5bE5jTG5IQzJTZkRjUHhVOVBsZnJoZUt6bkRwb2hRbXJETG1Qc0RkUFE3Y25BamtkeW9paDVFX1AyeVVCQQ?oc=5",
+   "source": "風傳媒",
+   "time": "2026-12-31T18:20:00+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "topic": "台海"
+  },
+  {
+   "title": "以色列男硬闖機場管制區！安檢人員開槍擊中腿部壓制",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ueGhfWm94Z25wMTJ1UzRMYU05MzhhMzIzdTRsZzBtMDVGZTVmbUJ2RENSMWFQYklwZWdNZTNlandBZVNyVm9DdjVGOUNoRnBPVWZzNnpIeUM0VDJZX0ZHMw?oc=5",
+   "source": "民視新聞網",
+   "time": "2026-12-31T18:12:20+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "topic": "中東"
+  },
+  {
+   "title": "美核電原料九成靠進口 能源商押注猶他州重啟提煉廠",
+   "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOSFBFLWF4b1pCcGJfdm9fRFJBc0ZVRFRSOE5iczBVeXNzYnpVMTdiaElxc1NHVkh3dWp1S0E0S2FiTUdtSFRSc3E5SnpESWRjWGJKSVlvVkFrT1g1MUswbmx4SkVBNmtXV1hQcllGT0N4WXR6c0NncXYwXzFQY1I1MVNENmFIR0xXam1ucnU2VzgydjdMb3E5Wk90VzBFRldkV0EzaVB1bXM2akpLRjROaWFhdUpxcEVYUVF3VW11LTlKYjdyNU8wZ08tckRHYkZGNVVsRjU1d0V0alY3U2dSS0VxR1RSNHdteEo5NERTbVhwWTFiLU51bTFpaTM0ZDdDbTZoOEVzcVlFcVhHcHQ4RjZnMTd4SkNsUnd2d3hRWFVNYkQ1c2RZSC1JMmp0TDNmR0RoQmF4cGEyTzAtd1FZQklXVmhtaFBTY204djRjR3RhV3pwTC01Um9GRVA?oc=5",
+   "source": "LIFE 生活網",
+   "time": "2026-12-31T18:09:26+00:00",
+   "label": "中性",
+   "score": 0,
+   "hits": [],
+   "topic": "綜合"
+  },
+  {
+   "title": "華爾街年終收黑：AI疑雲、升息與地緣風險交織，逼近自2022以來最差表現",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWpQZS1WcDQtUXB2TDh6SGZEWnotcWMyeHVzRHhGY1hjSEJya1dUZTJlUzBRalhNUnZ1ZGpYT0JaSVhHN0FDNkd6akJKaFozWV9oUGlhbENqc1BTV196ZW1GZ3RJeG1HdjJ1TnpSU3k5U0hGR0xhMGpSUzQ2X2h6Nkd1Q0dEU3VOUEd6Ulp3?oc=5",
+   "source": "CMoney投資網誌",
+   "time": "2026-12-31T18:07:02+00:00",
+   "label": "利空",
+   "score": -4,
+   "hits": [
+    "收黑",
+    "升息",
+    "地緣"
+   ],
+   "topic": "綜合"
+  },
   {
    "title": "特朗普傳年底前再襲伊朗 油價飆升",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVTVMZUpKZzBaME9STHI2bElEYTdVcE9GV25qcFBsQVFyRHYzZ2FKcEZibnczOHBFbDVUT1dqY0RhTjhJVlNoS1ppZ0xmOWJNbk90bUFhRXdad1pwdE9pbXBZbGxPdmlSTm5tMWJackZMc212N01DQjNzbHQxMFFUN2NDbHd4NnBGbThxdDdnUU5lVVZ1VGZaczRkcnRPRzQwM19TSjZR?oc=5",
@@ -2506,72 +2574,6 @@
    "label": "中性",
    "score": 0,
    "hits": [],
-   "topic": "俄烏"
-  },
-  {
-   "title": "俄軍新年停火期襲哈爾科夫 無人機擊中車輛釀1童亡",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LaXhvcm1zN0pXc1Q1WlVBZFd0MFY3VFlSNTJabS1hRDBLY1ZSSEV1QnhMMVlCWk12MkdUT0ZjUDVUM2lIZWdOYVVYOEI5QTZqM0hqd01xbm95bGZsTHBaWA?oc=5",
-   "source": "民視新聞網",
-   "time": "2026-12-31T13:42:02+00:00",
-   "label": "利多",
-   "score": 2,
-   "hits": [
-    "停火"
-   ],
-   "topic": "俄烏"
-  },
-  {
-   "title": "傳川普擬打擊伊朗油價飆近6% 全球股市封關台股年漲34%",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxdVAyMFk2cTFTN0tTa0sxUm03UlVzYTZfV01oUFV0VnpDSUFobXNpa3RORE5WanRBeHhxR050VE80N2xOdU83dGJTTkNGN0VfTUNzNzEtaFVKUFctZWlWajkyYmdHZw?oc=5",
-   "source": "民視財經網",
-   "time": "2026-12-31T13:42:01+00:00",
-   "label": "利空",
-   "score": -3,
-   "hits": [
-    "油價飆"
-   ],
-   "topic": "綜合"
-  },
-  {
-   "title": "告別2026烽火赤馬年！中東戰事不斷、AI引發憂慮全球盼2027成療癒之年| 上報",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00MTBvNm5QaXFMS2VaYVlqWk1ZX2xkUzV5QTJ3LWVqdV9lRXBiajVUdWZrbk44eFF5YWstbVlwSnI4bGVsc21PS1dWVVFsamJtQmFiUEVOV3ZDUU92Nm1PSnVIeldGdWZaanRfaTFmWDV6YnZI?oc=5",
-   "source": "LINE TODAY",
-   "time": "2026-12-31T13:40:40+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "topic": "中東"
-  },
-  {
-   "title": "告別2026烽火赤馬年！中東戰事不斷、AI引發憂慮 全球盼2027成療癒之年",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KNjVrVVo3RXc3WnJ1RmMyWmZSdm51TTIybTZCazY4QXNHN2Z2UU5yRDlFMzhMQUdjVWtZS2xydng2VnZRLVZ6QnhvRUUwWE9pZldUUmJ4cXAwQURpanVlM2lKUEZOa0E?oc=5",
-   "source": "上報Up Media",
-   "time": "2026-12-31T13:40:00+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "topic": "中東"
-  },
-  {
-   "title": "傳川普研擬重啟軍事打擊 伊朗強硬回擊：已做好開戰準備 | 民視新聞網",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sSm5hTk5ENTZMQ09OTHJPMmc1bjlmdWgyQ1Z5WldTc2ttN0dMTE9QWGJTbGNpMk9pS1hNb1RVd3psN1hWREo0bURSRFJOTE15VWxJMmhn?oc=5",
-   "source": "LINE TODAY",
-   "time": "2026-12-31T13:39:08+00:00",
-   "label": "中性",
-   "score": 0,
-   "hits": [],
-   "topic": "中東"
-  },
-  {
-   "title": "俄烏新一輪節日停火 俄強調將嚴守",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZHVJWEhXUlFuNEtjSWlDenFuNXc2UGZoNUJadFpUTXF0aXJsWHBfa0JobUZzanBwMnVSbzMzeVlnem9NVEFxRnFMM0NGMXdBSnhBN3hFNFZGQ25lUjE1Tl92ZFdNZElVYlg0MTB3ZUVuODF5U3pQTjJLb1NhMXBOaUhkQUdNVEZwT0tPWHRkQmtLZURhY0M2c01FbTFHY095?oc=5",
-   "source": "TDM",
-   "time": "2026-12-31T13:37:46+00:00",
-   "label": "利多",
-   "score": 2,
-   "hits": [
-    "停火"
-   ],
    "topic": "俄烏"
   }
  ],
