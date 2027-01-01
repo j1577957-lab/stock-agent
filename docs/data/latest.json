@@ -1,7 +1,7 @@
 {
  "us": {
-  "mode": "us_intraday",
-  "time": "2027-01-02 05:01",
+  "mode": "us_post",
+  "time": "2027-01-02 05:16",
   "stocks": [
    {
     "symbol": "QQQM",
@@ -26,9 +26,7 @@
     "vwap": null,
     "score": 0,
     "reasons": [],
-    "blockers": [
-     "今天沒有交易資料（可能休市）"
-    ],
+    "blockers": [],
     "candidate": false,
     "recent_closes": [
      274.84,
@@ -68,8 +66,7 @@
     "reasons": [],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
@@ -109,8 +106,7 @@
     "score": 0,
     "reasons": [],
     "blockers": [
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
@@ -151,8 +147,7 @@
     "reasons": [],
     "blockers": [
      "股價在月線之下",
-     "月線往下彎",
-     "今天沒有交易資料（可能休市）"
+     "月線往下彎"
     ],
     "candidate": false,
     "recent_closes": [
@@ -192,8 +187,7 @@
     "score": 0,
     "reasons": [],
     "blockers": [
-     "股價在月線之下",
-     "今天沒有交易資料（可能休市）"
+     "股價在月線之下"
     ],
     "candidate": false,
     "recent_closes": [
@@ -232,9 +226,7 @@
     "vwap": null,
     "score": 0,
     "reasons": [],
-    "blockers": [
-     "今天沒有交易資料（可能休市）"
-    ],
+    "blockers": [],
     "candidate": false,
     "recent_closes": [
      152.41,
